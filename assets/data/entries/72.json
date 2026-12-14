@@ -1,0 +1,4119 @@
+[
+    {
+        "w": "reverence",
+        "uk": "/ˈrevərəns/",
+        "us": "/ˈrevərəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "hürmet; huşu",
+                "en": "Deep respect and admiration for someone or something."
+            }
+        ],
+        "ex": [
+            {
+                "en": "She handled her grandmother's old violin with quiet reverence.",
+                "zh": "Büyükannesinin eski kemanını derin bir saygıyla usulca eline aldı."
+            },
+            {
+                "en": "Reverence for traditional craftsmanship can encourage communities to preserve skills that might otherwise disappear.",
+                "zh": "Geleneksel zanaatlara duyulan derin saygı, toplulukları kaybolma riski taşıyan becerileri korumaya teşvik edebilir."
+            }
+        ],
+        "col": [
+            "reverence for｜… karşı hürmet",
+            "deep reverence｜derin saygı",
+            "treat with reverence｜saygıyla muamele etmek"
+        ],
+        "fam": [
+            "revere (v.)",
+            "reverent (adj.)",
+            "reverently (adv.)"
+        ],
+        "syn": [
+            "respect",
+            "veneration"
+        ],
+        "ant": [
+            "disrespect"
+        ],
+        "tip": "Genellikle sayılamaz; birine duyulan derin saygı için reverence for kullanılır.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "reverence",
+        "m": 15
+    },
+    {
+        "w": "mumps",
+        "uk": "/mʌmps/",
+        "us": "/mʌmps/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "kabakulak",
+                "en": "A viral illness causing painful swelling near the jaw"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The doctor checked her swollen cheeks for signs of mumps.",
+                "zh": "Doktor, kabakulak belirtisi olup olmadığını anlamak için şişmiş yanağını muayene etti."
+            },
+            {
+                "en": "Routine vaccination helps prevent mumps and reduces the likelihood of outbreaks in schools and other crowded settings.",
+                "zh": "Rutin aşılama kabakulağı önlemeye yardımcı olur ve okullarda ve diğer kalabalık yerlerde salgın olasılığını azaltır."
+            }
+        ],
+        "col": [
+            "catch mumps｜kabakulak olmak",
+            "mumps vaccine｜kabakulak aşısı",
+            "mumps outbreak｜kabakulak salgını"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "S ile bitse de hastalık adı olarak tekil kullanılır: mumps is.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "mumps",
+        "m": 15
+    },
+    {
+        "w": "urbane",
+        "uk": "/ɜːˈbeɪn/",
+        "us": "/ɝːˈbeɪn/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "kibar; sosyal",
+                "en": "Polite, confident, and comfortable in social situations."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our urbane host welcomed everyone with a warm smile.",
+                "zh": "Nazik ve kibar ev sahibimiz her konuğu sıcak bir gülümsemeyle karşıladı."
+            },
+            {
+                "en": "An urbane manner can help diplomats build trust, although successful negotiations also require substantial expertise.",
+                "zh": "Kibar ve incelikli davranışlar diplomatların güven kurmasına yardımcı olabilir, ancak başarılı müzakereler sağlam uzmanlık bilgisi de gerektirir."
+            }
+        ],
+        "col": [
+            "urbane manner｜kibar tavırlar",
+            "urbane charm｜zarif çekicilik",
+            "urbane host｜sosyal ev sahibi"
+        ],
+        "fam": [
+            "urbanely (adv.)",
+            "urbanity (n.)"
+        ],
+        "syn": [
+            "suave",
+            "sophisticated",
+            "polished"
+        ],
+        "ant": [
+            "uncouth"
+        ],
+        "tip": "urbane, kibar ve sosyal açıdan incelikli kişiyi belirtir; urban ise şehirle ilgili demektir.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "urbane",
+        "m": 15
+    },
+    {
+        "w": "ostensible",
+        "uk": "/ɒˈstensəbl/",
+        "us": "/ɑːˈstensəbl/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "sözde; iddia edilen",
+                "en": "Stated or appearing to be true, but possibly not genuine"
+            }
+        ],
+        "ex": [
+            {
+                "en": "His ostensible reason for visiting was to return my umbrella.",
+                "zh": "Ziyaretinin görünürdeki nedeni şemsiyemi geri vermekti."
+            },
+            {
+                "en": "The ostensible purpose of the policy was environmental protection, although it also benefited domestic manufacturers.",
+                "zh": "Politika çevreyi korumayı amaçladığını iddia ediyor, ancak yerli üreticilere de yarar sağlıyor."
+            }
+        ],
+        "col": [
+            "ostensible reason｜sözde gerekçe",
+            "ostensible purpose｜iddia edilen amaç",
+            "ostensible aim｜sözde hedef"
+        ],
+        "fam": [
+            "ostensibly (adv.)"
+        ],
+        "syn": [
+            "apparent",
+            "professed"
+        ],
+        "ant": [],
+        "tip": "Görünenin gerçek olmayabileceğini ima eder, ancak bunun kanıtlanmış bir sahtelik olduğu anlamına gelmez.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "ostensible",
+        "m": 15
+    },
+    {
+        "w": "quagmire",
+        "uk": "/ˈkwɒɡmaɪə/",
+        "us": "/ˈkwæɡmaɪr/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "çıkmaz; zor durum",
+                "en": "A complicated, unpleasant situation that is difficult to escape."
+            },
+            {
+                "pos": "n.",
+                "zh": "bataklık; çamurlu arazi",
+                "en": "An area of soft wet ground that can trap you."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our simple kitchen renovation became a quagmire of unexpected expenses.",
+                "zh": "Başlangıçta basit olan mutfak tadilatımız, beklenmedik masraflarla dolu bir çıkmaza dönüştü."
+            },
+            {
+                "en": "Without clear regulations, major infrastructure projects can become trapped in a quagmire of legal disputes and financial uncertainty.",
+                "zh": "Açık düzenlemelerin yokluğunda büyük altyapı projeleri, hukuki anlaşmazlıklar ve finansal belirsizliklerin iç içe geçtiği bir çıkmaza sürüklenebilir."
+            }
+        ],
+        "col": [
+            "a legal quagmire｜hukuki çıkmaz",
+            "a political quagmire｜siyasi bataklık",
+            "be mired in a quagmire｜bataklığa saplanmış"
+        ],
+        "fam": [],
+        "syn": [
+            "predicament"
+        ],
+        "ant": [],
+        "tip": "Genellikle karmaşık ve içinden çıkılması zor bir çıkmazı mecazen anlatır; sıradan zorlukları genel olarak kastetmez.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "quagmire",
+        "m": 15
+    },
+    {
+        "w": "plenary",
+        "uk": "/ˈpliːnəri/",
+        "us": "/ˈpliːnəri/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "tam katılımlı",
+                "en": "Involving all members of a group or meeting."
+            },
+            {
+                "pos": "n.",
+                "zh": "genel kurul",
+                "en": "A meeting attended by all participants in a larger event."
+            },
+            {
+                "pos": "adj.",
+                "zh": "tam; sınırsız",
+                "en": "Complete or unrestricted, especially concerning official power."
+            }
+        ],
+        "ex": [
+            {
+                "en": "All workshop groups joined the plenary session after lunch.",
+                "zh": "Öğle yemeğinden sonra tüm çalıştay grupları genel oturuma katıldı."
+            },
+            {
+                "en": "During the plenary debate, delegates discussed how international cooperation could improve access to clean drinking water.",
+                "zh": "Genel kurul tartışmasında delegeler, uluslararası işbirliğinin temiz içme suyuna erişimi nasıl iyileştirebileceğini ele aldı."
+            }
+        ],
+        "col": [
+            "plenary session｜genel kurul",
+            "plenary debate｜genel kurul tartışması",
+            "plenary powers｜tam yetki"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Toplantı bağlamında herkesin katıldığı anlamına gelir; plenary powers tam yetki demektir.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "plenary",
+        "m": 15
+    },
+    {
+        "w": "maim",
+        "uk": "/meɪm/",
+        "us": "/meɪm/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "ağır yaralayıp sakat bırakmak",
+                "en": "To injure someone severely, causing lasting damage to their body."
+            }
+        ],
+        "ex": [
+            {
+                "en": "This machine could maim someone without its safety guard.",
+                "zh": "Bu makine güvenlik koruyucusu olmadan birini ağır şekilde yaralayıp sakat bırakabilir."
+            },
+            {
+                "en": "Strict workplace inspections are essential because unguarded machinery can maim workers and leave them with lifelong disabilities.",
+                "zh": "Sıkı iş yeri denetimleri hayati önem taşır, çünkü koruyucusu olmayan makineler işçileri ağır yaralayıp kalıcı sakatlığa yol açabilir."
+            }
+        ],
+        "col": [
+            "maim workers｜işçiyi ağır yaralayıp sakat bırakmak",
+            "maimed in an accident｜kazada ağır yaralanıp sakat kalmak"
+        ],
+        "fam": [
+            "maimed (adj.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "injure'den daha ağırdır; kalıcı bedensel hasara yol açmayı vurgular.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "maim",
+        "m": 15
+    },
+    {
+        "w": "coefficient",
+        "uk": "/ˌkəʊɪˈfɪʃənt/",
+        "us": "/ˌkoʊɪˈfɪʃənt/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "katsayı",
+                "en": "A numerical factor multiplying a variable or measuring a property."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our teacher explained how the coefficient changes the curve.",
+                "zh": "Öğretmen katsayının eğrinin şeklini nasıl değiştirdiğini açıkladı."
+            },
+            {
+                "en": "A high correlation coefficient indicates a strong statistical relationship, but it does not necessarily establish causation.",
+                "zh": "Daha yüksek bir korelasyon katsayısı güçlü bir istatistiksel ilişkiye işaret eder, ancak nedensellik kanıtladığı söylenemez."
+            }
+        ],
+        "col": [
+            "correlation coefficient｜korelasyon katsayısı",
+            "coefficient of friction｜sürtünme katsayısı",
+            "thermal expansion coefficient｜termal genleşme katsayısı"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Matematikte katsayı anlamına gelir; yüksek korelasyon katsayısı nedensellik olduğu anlamına gelmez.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "coefficient",
+        "m": 15
+    },
+    {
+        "w": "baroness",
+        "uk": "/ˈbærənəs/",
+        "us": "/ˈbærənəs/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "barones; baron eşi",
+                "en": "A woman holding a baron's rank, or a baron's wife."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The baroness welcomed visitors into her family's old castle.",
+                "zh": "Barones, ziyaretçileri ailesinin eski kalesinde karşıladı."
+            },
+            {
+                "en": "The portrait of the baroness illustrates how clothing once communicated social rank and wealth.",
+                "zh": "Bu barones portresi, kıyafetlerin geçmişte sosyal statüyü ve zenginliği nasıl ilettiğini gösteriyor."
+            }
+        ],
+        "col": [
+            "a life baroness｜ömür boyu barones",
+            "the title of baroness｜barones unvanı"
+        ],
+        "fam": [
+            "baron (n.)",
+            "barony (n.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Kendi unvanına sahip bir kadını veya bir baronun eşini belirtebilir.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "baroness",
+        "m": 15
+    },
+    {
+        "w": "reflexion",
+        "uk": "/rɪˈflekʃən/",
+        "us": "/rɪˈflekʃən/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "yansıma; akis",
+                "en": "an image in a shiny surface, or light bouncing back"
+            },
+            {
+                "pos": "n.",
+                "zh": "derin düşünme; tefekkür",
+                "en": "careful thought about an experience or idea"
+            }
+        ],
+        "ex": [
+            {
+                "en": "She caught her reflexion in the still pond.",
+                "zh": "Durgun gölette kendi yansımasını gördü."
+            },
+            {
+                "en": "Regular reflexion on classroom experiences can help teachers identify more effective ways to support individual learners.",
+                "zh": "Sınıf deneyimleri üzerine düzenli olarak düşünmek, öğretmenlerin farklı öğrencileri desteklemek için daha etkili yollar bulmasına yardımcı olabilir."
+            }
+        ],
+        "col": [
+            "reflexion of light｜ışığın yansıması",
+            "on reflexion｜dikkatle düşündükten sonra",
+            "careful reflexion｜ciddi düşünme"
+        ],
+        "fam": [
+            "reflect (v.)",
+            "reflective (adj.)"
+        ],
+        "syn": [
+            "reflection"
+        ],
+        "ant": [],
+        "tip": "reflexion daha az kullanılan bir varyanttır; sınav yazılarında reflection tercih edilmelidir.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "reflexion",
+        "m": 15
+    },
+    {
+        "w": "poliomyelitis",
+        "uk": "/ˌpəʊliəʊˌmaɪəˈlaɪtɪs/",
+        "us": "/ˌpoʊlioʊˌmaɪəˈlaɪtɪs/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "çocuk felci; poliomiyelit",
+                "en": "A viral disease that can damage nerves and cause paralysis."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The nurse explained how vaccination protects children against poliomyelitis.",
+                "zh": "Hemşire, aşılamanın çocukları çocuk felcinden nasıl koruduğunu açıkladı."
+            },
+            {
+                "en": "International vaccination programmes have greatly reduced poliomyelitis, although continued monitoring remains essential to prevent further outbreaks.",
+                "zh": "Uluslararası aşılama programları çocuk felci vakalarını büyük ölçüde azalttı, ancak yeniden salgınları önlemek için sürekli izleme hâlâ hayati önem taşıyor."
+            }
+        ],
+        "col": [
+            "vaccination against poliomyelitis｜çocuk felci aşısı",
+            "eradicate poliomyelitis｜çocuk felcini ortadan kaldırma",
+            "poliomyelitis outbreak｜çocuk felci salgını"
+        ],
+        "fam": [],
+        "syn": [
+            "polio"
+        ],
+        "ant": [],
+        "tip": "Günlük dilde çoğunlukla polio kullanılır; halk arasında çocuk felci dense de yetişkinler de enfekte olabilir.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "poliomyelitis",
+        "m": 15
+    },
+    {
+        "w": "venerate",
+        "uk": "/ˈvenəreɪt/",
+        "us": "/ˈvenəreɪt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "derin saygı duymak; hürmet etmek",
+                "en": "To regard someone or something with deep respect."
+            }
+        ],
+        "ex": [
+            {
+                "en": "People here venerate the elder who founded this school.",
+                "zh": "Buradaki insanlar, okulu kuran yaşlı adama büyük saygı duyuyor."
+            },
+            {
+                "en": "Many societies venerate historic buildings because they represent shared cultural achievements and a connection with the past.",
+                "zh": "Birçok toplum tarihi yapılara büyük saygı duyar, çünkü bunlar ortak kültürel başarıları ve geçmişle bağı temsil eder."
+            }
+        ],
+        "col": [
+            "venerate ancestors｜atalara hürmet etmek",
+            "venerate as a hero｜kahraman saymak",
+            "widely venerated｜çok saygı duyulan"
+        ],
+        "fam": [
+            "veneration (n.)",
+            "venerable (adj.)"
+        ],
+        "syn": [
+            "revere",
+            "honour"
+        ],
+        "ant": [
+            "despise"
+        ],
+        "tip": "Resmî bir sözcüktür ve respect'ten daha güçlü bir ton taşır; doğrudan nesne alır.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "venerate",
+        "m": 15
+    },
+    {
+        "w": "herculean",
+        "uk": "/ˌhɜːkjəˈliːən/",
+        "us": "/ˌhɝːkjəˈliːən/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "büyük güç veya çaba gerektiren",
+                "en": "Requiring an exceptionally large amount of strength or effort."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Moving that enormous sofa upstairs was a herculean task.",
+                "zh": "O devasa kanapeyi üst kata çıkarmak gerçekten çetin bir işti."
+            },
+            {
+                "en": "Restoring transport networks after widespread flooding requires a herculean effort from engineers, local authorities and volunteers.",
+                "zh": "Geniş çaplı sel felaketinden sonra ulaşım ağını yeniden kurmak, mühendisler, yerel yönetimler ve gönüllülerden büyük çaba gerektirir."
+            }
+        ],
+        "col": [
+            "a herculean task｜zorlu görev",
+            "a herculean effort｜muazzam çaba"
+        ],
+        "fam": [],
+        "syn": [
+            "arduous",
+            "formidable"
+        ],
+        "ant": [
+            "effortless"
+        ],
+        "tip": "Hercules'ten (Herkül) gelir; sıklıkla Herculean şeklinde de yazılır.",
+        "cefr": "C2",
+        "topic": "work",
+        "note": "",
+        "id": "herculean",
+        "m": 15
+    },
+    {
+        "w": "oscillation",
+        "uk": "/ˌɒsɪˈleɪʃən/",
+        "us": "/ˌɑːsɪˈleɪʃən/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "salınım; titreşim",
+                "en": "Repeated movement backwards and forwards around a central position."
+            },
+            {
+                "pos": "n.",
+                "zh": "dalgalanma; sallanma",
+                "en": "Repeated change between different values, states, or opinions."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We watched the slow oscillation of the clock's pendulum.",
+                "zh": "Sarkacın yavaşça ileri geri sallanmasını izledik."
+            },
+            {
+                "en": "Regular oscillations in ocean temperatures can influence rainfall patterns and agricultural productivity across large regions.",
+                "zh": "Okyanus sıcaklıklarındaki dönemsel dalgalanmalar, geniş bölgelerde yağış düzenlerini ve tarımsal verimliliği etkileyebilir."
+            }
+        ],
+        "col": [
+            "pendulum oscillation｜sarkaç salınımı",
+            "frequency of oscillation｜salınım frekansı",
+            "temperature oscillations｜sıcaklık dalgalanması"
+        ],
+        "fam": [
+            "oscillate (v.)",
+            "oscillator (n.)",
+            "oscillatory (adj.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Hem bir nesnenin ileri geri hareketini hem de değerlerin veya görüşlerin tekrarlanan değişimini belirtir.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "oscillation",
+        "m": 15
+    },
+    {
+        "w": "countenance",
+        "uk": "/ˈkaʊntənəns/",
+        "us": "/ˈkaʊntənəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "yüz; ifade",
+                "en": "A person's face or facial expression."
+            },
+            {
+                "pos": "v.",
+                "zh": "onaylamak; izin vermek",
+                "en": "To accept or approve of something."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Her calm countenance reassured the children during the storm.",
+                "zh": "Fırtına sırasında sakin ifadesi çocukları rahatlattı."
+            },
+            {
+                "en": "Governments should not countenance discriminatory practices that prevent qualified candidates from accessing employment opportunities.",
+                "zh": "Hükümet, nitelikli iş arayanların istihdam fırsatlarına erişmesini engelleyen ayrımcı uygulamalara göz yummamalıdır."
+            }
+        ],
+        "col": [
+            "a calm countenance｜sakin ifade",
+            "a stern countenance｜ciddi yüz ifadesi",
+            "refuse to countenance｜kabul etmeyi reddetmek"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "İsim hali daha edebîdir; fiil hali genellikle olumsuz cümlelerde 'göz yummak, izin vermek' anlamında kullanılır.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "countenance",
+        "m": 15
+    },
+    {
+        "w": "prerogative",
+        "uk": "/prɪˈrɒɡətɪv/",
+        "us": "/prɪˈrɑːɡətɪv/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "özel hak; ayrıcalık",
+                "en": "a special right belonging to a particular person or group"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Choosing the final design is the team leader's prerogative.",
+                "zh": "Nihai tasarımı seçmek grup liderinin münhasır hakkıdır."
+            },
+            {
+                "en": "Decisions about public spending should not be the exclusive prerogative of a small group of officials.",
+                "zh": "Kamu harcamalarına ilişkin kararlar, az sayıda yetkilinin tekeline giren bir ayrıcalık olmamalıdır."
+            }
+        ],
+        "col": [
+            "royal prerogative｜kraliyet ayrıcalığı",
+            "exclusive prerogative｜özel ayrıcalık",
+            "exercise a prerogative｜ayrıcalığı kullanmak"
+        ],
+        "fam": [],
+        "syn": [
+            "privilege",
+            "entitlement"
+        ],
+        "ant": [],
+        "tip": "Belirli bir konuma özgü hakkı belirtir; herkesin sahip olduğu sıradan bir hak değildir.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "prerogative",
+        "m": 15
+    },
+    {
+        "w": "slag",
+        "uk": "/slæɡ/",
+        "us": "/slæɡ/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "cüruf; maden cürufu",
+                "en": "Waste material separated from metal during smelting"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Dark heaps of slag stood beside the old factory.",
+                "zh": "Eski fabrikanın yanında yığın yığın siyah cüruf vardı."
+            },
+            {
+                "en": "Reusing slag in road construction can reduce industrial waste and demand for newly quarried materials.",
+                "zh": "Cürufun yol yapımında yeniden kullanılması, endüstriyel atıkları ve yeni çıkarılan malzemelere olan ihtiyacı azaltabilir."
+            }
+        ],
+        "col": [
+            "blast furnace slag｜yüksek fırın cürufu",
+            "slag heap｜cüruf yığını",
+            "steel slag｜çelik cürufu"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Endüstriyel anlamı genellikle sayılamaz; kadınları aşağılayan bir İngiliz argo anlamı da vardır, kullanılmamalıdır.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "Kadınları aşağılayan bir İngiliz argo anlamı da vardır; burada yalnızca endüstriyel anlamı verilmiştir.",
+        "id": "slag",
+        "m": 15
+    },
+    {
+        "w": "sluice",
+        "uk": "/sluːs/",
+        "us": "/sluːs/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "savak; kapaklı su yolu",
+                "en": "A water channel with a gate that controls flow."
+            },
+            {
+                "pos": "v.",
+                "zh": "suyla yıkamak",
+                "en": "To wash something with a strong flow of water."
+            },
+            {
+                "pos": "v.",
+                "zh": "hızla akmak; fışkırmak",
+                "en": "To flow quickly and in large amounts."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We sluiced the mud off our boots outside.",
+                "zh": "Dışarıda çizmelerimizdeki çamuru suyla yıkadık."
+            },
+            {
+                "en": "Engineers opened the sluice to release excess water and reduce pressure on the reservoir walls.",
+                "zh": "Mühendisler, rezervuar duvarındaki basıncı azaltmak için savak kapaklarını açıp fazla suyu tahliye etti."
+            }
+        ],
+        "col": [
+            "sluice gate｜savak kapağı",
+            "open the sluice｜savağı açmak",
+            "sluice down the floor｜zemini suyla yıkamak"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Fiil olarak yıkama anlamına gelebilir; sluice gate su akışını kontrol eden savak kapağı demektir.",
+        "cefr": "C2",
+        "topic": "environment",
+        "note": "",
+        "id": "sluice",
+        "m": 15
+    },
+    {
+        "w": "neurosis",
+        "uk": "/njʊəˈrəʊsɪs/",
+        "us": "/nʊˈroʊsɪs/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "nevroz",
+                "en": "An older term for psychological difficulties involving anxiety or distress."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The old psychology book devoted a chapter to neurosis.",
+                "zh": "O eski psikoloji kitabı nevroza bir bölüm ayırıyor."
+            },
+            {
+                "en": "Although neurosis appears frequently in older research, modern clinicians generally use more specific diagnostic terms.",
+                "zh": "Nevroz terimi erken dönem araştırmalarında yaygın olsa da modern klinisyenler genellikle daha spesifik tanı terimleri kullanır."
+            }
+        ],
+        "col": [
+            "anxiety neurosis｜anksiyete nevrozu",
+            "obsessional neurosis｜obsesif nevroz"
+        ],
+        "fam": [
+            "neurotic (adj.)",
+            "neurotically (adv.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Eski bir psikoloji terimidir; nevrasteni ile aynı şey değildir; çoğulu neuroses'tir.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "neurosis",
+        "m": 15
+    },
+    {
+        "w": "hairdress",
+        "uk": "/ˈheədres/",
+        "us": "/ˈherdres/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "saç taramak; saç şekillendirmek",
+                "en": "Arrange or style hair."
+            }
+        ],
+        "ex": [
+            {
+                "en": "She learned to hairdress by practising on a mannequin.",
+                "zh": "Saç modeli yapmayı, manken kafa üzerinde pratik yaparak öğrendi."
+            },
+            {
+                "en": "People who learn to hairdress professionally may develop practical skills that support employment in local service industries.",
+                "zh": "Profesyonel kuaförlük eğitimi alanlar, yerel hizmet sektöründe iş bulmalarını sağlayacak pratik beceriler geliştirebilir."
+            }
+        ],
+        "col": [
+            "hairdress professionally｜profesyonel kuaförlük yapmak",
+            "learn to hairdress｜kuaförlük öğrenmek"
+        ],
+        "fam": [
+            "hairdresser (n.)",
+            "hairdressing (n.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Günlük dilde saç yapmak için style hair denir; kuaförlük sektörü için hairdressing kullanılır.",
+        "cefr": "C2",
+        "topic": "work",
+        "note": "Nadir bir fiildir, yaygın bir isim olarak kullanılmamalıdır; 'kuaförlük' için genellikle hairdressing kullanılır.",
+        "id": "hairdress",
+        "m": 15
+    },
+    {
+        "w": "inalienable",
+        "uk": "/ɪnˈeɪliənəbl/",
+        "us": "/ɪnˈeɪliənəbl/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "devredilemez veya vazgeçilemez",
+                "en": "impossible to take away or transfer to someone else"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our teacher explained why everyone has certain inalienable rights.",
+                "zh": "Öğretmen, herkesin neden bazı devredilemez haklara sahip olduğunu açıkladı."
+            },
+            {
+                "en": "Access to basic education should be recognised as an inalienable right, regardless of a child's background.",
+                "zh": "Çocuğun geçmişi ne olursa olsun, temel eğitim alma hakkı devredilemez bir hak olarak tanınmalıdır."
+            }
+        ],
+        "col": [
+            "inalienable rights｜devredilemez hak",
+            "an inalienable right to freedom｜devredilemez özgürlük hakkı"
+        ],
+        "fam": [
+            "inalienably (adv.)",
+            "alienable (adj.)"
+        ],
+        "syn": [],
+        "ant": [
+            "alienable"
+        ],
+        "tip": "Resmî bir ifadedir, çoğunlukla rights ile kullanılır ve hakların elinden alınamaz veya devredilemez olduğunu vurgular.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "inalienable",
+        "m": 15
+    },
+    {
+        "w": "tare",
+        "uk": "/teə/",
+        "us": "/ter/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "dara; kap ağırlığı",
+                "en": "the weight of packaging or a container without its contents"
+            },
+            {
+                "pos": "v.",
+                "zh": "darasını alarak tartmak; teraziyi sıfırlamak",
+                "en": "adjust a scale to exclude the weight of a container"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Tare the scale before adding flour to the bowl.",
+                "zh": "Kaseye un eklemeden önce teraziyi daraya alıp sıfırlayın."
+            },
+            {
+                "en": "Accurate tare measurements allow food producers to calculate product weight without including the packaging.",
+                "zh": "Dara ağırlığını doğru ölçmek, gıda üreticilerinin ürünün ambalajsız ağırlığını hesaplamasını sağlar."
+            }
+        ],
+        "col": [
+            "tare weight｜dara",
+            "tare the scale｜teraziyi daraya alıp sıfırlamak",
+            "deduct the tare｜darayı düşmek"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Dara, kabın ağırlığıdır; net ağırlık brüt ağırlıktan daranın çıkarılmasıyla bulunur.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "tare",
+        "m": 15
+    },
+    {
+        "w": "ingot",
+        "uk": "/ˈɪŋɡət/",
+        "us": "/ˈɪŋɡət/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "metal külçe",
+                "en": "A solid block of metal cast for storage or processing."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The worker lifted a shiny ingot with heavy tongs.",
+                "zh": "İşçi ağır bir maşayla parlak bir metal külçesi kaldırdı."
+            },
+            {
+                "en": "Recycled aluminium can be cast into ingots before being processed into components for vehicles and buildings.",
+                "zh": "Geri dönüştürülen alüminyum önce külçe halinde dökülebilir, sonra araçlar ve binalar için gereken parçalara işlenebilir."
+            }
+        ],
+        "col": [
+            "a gold ingot｜altın külçe",
+            "an aluminium ingot｜alüminyum külçe",
+            "cast into ingots｜metal külçe halinde dökmek"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Külçe haline getirilmiş metali belirtir; özellikle demir veya saf demir anlamına gelmez.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "ingot",
+        "m": 15
+    },
+    {
+        "w": "promissory",
+        "uk": "/ˈprɒmɪsəri/",
+        "us": "/ˈprɑːmɪsɔːri/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "taahhüt edilmiş; ödenmesi kararlaştırılmış",
+                "en": "containing a promise, especially a written promise to pay"
+            }
+        ],
+        "ex": [
+            {
+                "en": "She signed a promissory note before borrowing the money.",
+                "zh": "Borç para almadan önce bir bono imzaladı."
+            },
+            {
+                "en": "A promissory note provides written evidence of debt, helping lenders establish their legal right to repayment.",
+                "zh": "Bono, yazılı bir borç kanıtı sunarak borç verenin yasal olarak geri ödeme alma hakkını tesis etmesine yardımcı olur."
+            }
+        ],
+        "col": [
+            "promissory note｜bono; emre yazılı senet",
+            "promissory obligation｜taahhüt yükümlülüğü"
+        ],
+        "fam": [
+            "promise (n.)",
+            "promise (v.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Çoğunlukla hukuk ve finans bağlamında kullanılır; yaygın eşdizimi promissory note'tur.",
+        "cefr": "C2",
+        "topic": "economy",
+        "note": "",
+        "id": "promissory",
+        "m": 15
+    },
+    {
+        "w": "mercenary",
+        "uk": "/ˈmɜːsənəri/",
+        "us": "/ˈmɝːsəneri/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "çıkarcı; para düşkünü",
+                "en": "Caring mainly about money rather than other considerations"
+            },
+            {
+                "pos": "n.",
+                "zh": "paralı asker",
+                "en": "A soldier paid to fight for a foreign army or group"
+            }
+        ],
+        "ex": [
+            {
+                "en": "His mercenary attitude spoiled our plans for the charity.",
+                "zh": "Onun para odaklı tutumu hayır planımızı bozdu."
+            },
+            {
+                "en": "A purely mercenary approach to healthcare risks placing financial returns above the needs of patients.",
+                "zh": "Sağlık hizmetlerine tamamen kâr odaklı yaklaşmak, ekonomik getiriyi hastaların ihtiyaçlarının üstüne çıkarabilir."
+            }
+        ],
+        "col": [
+            "mercenary motives｜çıkarcı güdü",
+            "mercenary attitude｜çıkarcı tutum",
+            "mercenary soldiers｜paralı asker"
+        ],
+        "fam": [],
+        "syn": [
+            "money-minded"
+        ],
+        "ant": [
+            "altruistic"
+        ],
+        "tip": "Sıfat olarak olumsuz bir anlam taşır ve yalnızca parayı önemsemeyi vurgular; isim olarak paralı asker anlamına gelir.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "mercenary",
+        "m": 15
+    },
+    {
+        "w": "haughty",
+        "uk": "/ˈhɔːti/",
+        "us": "/ˈhɔːti/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "kibirli; tepeden bakan",
+                "en": "Acting as though you are better than other people."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The customer gave the waiter a haughty look.",
+                "zh": "Müşteri garsona tepeden bakan bir bakış attı."
+            },
+            {
+                "en": "A haughty attitude among senior managers can discourage employees from sharing ideas and reporting problems openly.",
+                "zh": "Üst yönetimin kibirli tutumu, çalışanların fikirlerini paylaşma veya sorunları açıkça dile getirme isteğini azaltabilir."
+            }
+        ],
+        "col": [
+            "haughty expression｜kibirli ifade",
+            "haughty attitude｜kibirli tutum",
+            "haughty tone｜kibirli ton"
+        ],
+        "fam": [
+            "haughtily (adv.)",
+            "haughtiness (n.)"
+        ],
+        "syn": [
+            "arrogant",
+            "disdainful",
+            "supercilious"
+        ],
+        "ant": [
+            "humble",
+            "modest"
+        ],
+        "tip": "Olumsuz bir anlam taşır, kişinin kendini başkalarından üstün görmesini vurgular; özgüvenle aynı şey değildir.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "haughty",
+        "m": 15
+    },
+    {
+        "w": "loll",
+        "uk": "/lɒl/",
+        "us": "/lɑːl/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "tembelce uzanmak veya yaslanmak",
+                "en": "To sit or lie in a relaxed, lazy way."
+            },
+            {
+                "pos": "v.",
+                "zh": "güçsüzce sarkmak; sarkmak",
+                "en": "To hang loosely, especially the head or tongue."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We lolled on the sofa after our long walk.",
+                "zh": "Uzun bir yürüyüşten sonra kanepede tembel tembel uzandık."
+            },
+            {
+                "en": "Comfortable public seating encourages visitors to loll in the shade rather than leave parks during hot weather.",
+                "zh": "Rahat kamusal oturma yerleri, ziyaretçilerin sıcak havada parktan ayrılmak yerine gölgede tembelce yayılıp oturmasını sağlar."
+            }
+        ],
+        "col": [
+            "loll about｜tembelce yatıp durmak",
+            "loll on the sofa｜kanepede tembelce uzanmak",
+            "tongue lolling out｜dil dışarıda sarkmış"
+        ],
+        "fam": [],
+        "syn": [
+            "lounge",
+            "sprawl"
+        ],
+        "ant": [],
+        "tip": "Sıklıkla about veya around ile kullanılır; gevşek, tembel bir duruşu vurgular.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "loll",
+        "m": 15
+    },
+    {
+        "w": "diction",
+        "uk": "/ˈdɪkʃən/",
+        "us": "/ˈdɪkʃən/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "ifade; sözcük seçimi",
+                "en": "The choice and style of words in speech or writing."
+            },
+            {
+                "pos": "n.",
+                "zh": "boğumlama; telaffuz",
+                "en": "The way someone pronounces words, especially how clearly."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Her formal diction sounded strange at our relaxed picnic.",
+                "zh": "Rahat piknik buluşmamızda onun resmî ifadeleri kulağa çok uyumsuz geldi."
+            },
+            {
+                "en": "Writers often adapt their diction to make complex scientific ideas accessible to a wider audience.",
+                "zh": "Yazarlar, karmaşık bilimsel kavramları daha geniş bir okuyucu kitlesinin anlayabilmesi için ifadelerini sıklıkla uyarlar."
+            }
+        ],
+        "col": [
+            "formal diction｜resmi ifade",
+            "poetic diction｜şiirsel dil",
+            "clear diction｜net telaffuz"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Hem sözcük seçimi üslubunu hem de telaffuzun/artikülasyonun netliğini belirtebilir.",
+        "cefr": "C2",
+        "topic": "arts",
+        "note": "",
+        "id": "diction",
+        "m": 15
+    },
+    {
+        "w": "rapture",
+        "uk": "/ˈræptʃə/",
+        "us": "/ˈræptʃɚ/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "vecd; coşkunluk",
+                "en": "An extremely strong feeling of joy and delight."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The children watched the dancing dolphins in rapture.",
+                "zh": "Çocuklar yunusların sıçrayışlarını büyük bir sevinçle izledi."
+            },
+            {
+                "en": "The rapture experienced during live performances helps explain why audiences continue to value shared cultural events.",
+                "zh": "Canlı performansın yarattığı yoğun sevinç, izleyicilerin neden hâlâ birlikte katılım gerektiren kültürel etkinliklere değer verdiğini açıklamaya yardımcı olur."
+            }
+        ],
+        "col": [
+            "in rapture｜vecd içinde; coşkuyla",
+            "go into raptures over｜… karşısında coşkuya kapılmak",
+            "sheer rapture｜eşsiz sevinç"
+        ],
+        "fam": [
+            "rapturous (adj.)",
+            "rapturously (adv.)"
+        ],
+        "syn": [
+            "ecstasy",
+            "elation",
+            "delight"
+        ],
+        "ant": [
+            "despair"
+        ],
+        "tip": "Anlam tonu happiness'ten daha güçlüdür ve sıklıkla edebi bir renk taşır.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "rapture",
+        "m": 15
+    },
+    {
+        "w": "delusive",
+        "uk": "/dɪˈluːsɪv/",
+        "us": "/dɪˈluːsɪv/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "yanıltıcı; aldatıcı",
+                "en": "Making something false seem true or something unreal seem real."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The mirror created a delusive impression of extra space.",
+                "zh": "Bu ayna, mekânın daha geniş olduğu yanılsamasını yarattı."
+            },
+            {
+                "en": "Early economic gains may create a delusive sense of security if governments ignore underlying weaknesses in public finances.",
+                "zh": "Hükümet kamu maliyesindeki potansiyel zayıflıkları görmezden gelirse, erken ekonomik kazanımlar sahte bir güvenlik hissi yaratabilir."
+            }
+        ],
+        "col": [
+            "delusive hopes｜boş umut",
+            "delusive appearance｜aldatıcı görünüş",
+            "delusive sense of security｜sahte güvenlik duygusu"
+        ],
+        "fam": [
+            "delude (v.)",
+            "delusion (n.)",
+            "delusory (adj.)"
+        ],
+        "syn": [
+            "misleading",
+            "deceptive",
+            "illusory"
+        ],
+        "ant": [],
+        "tip": "Daha resmi ve daha az yaygındır; günlük dilde çoğunlukla misleading veya deceptive kullanılır.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "delusive",
+        "m": 15
+    },
+    {
+        "w": "flabby",
+        "uk": "/ˈflæbi/",
+        "us": "/ˈflæbi/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "kasları gevşemiş",
+                "en": "having soft, loose flesh rather than firm muscles"
+            },
+            {
+                "pos": "adj.",
+                "zh": "güçsüz; gevşek",
+                "en": "lacking strength, effectiveness, or clear structure"
+            }
+        ],
+        "ex": [
+            {
+                "en": "He felt his muscles had grown flabby during recovery.",
+                "zh": "İyileşme sürecinde kaslarının gevşediğini hissetti."
+            },
+            {
+                "en": "An essay with flabby arguments may fail to persuade readers, even when its topic is important.",
+                "zh": "Konu önemli olsa bile, gevşek ve zayıf bir argümantasyona sahip bir makale okuyucuları ikna edemeyebilir."
+            }
+        ],
+        "col": [
+            "flabby muscles｜gevşek kaslar",
+            "flabby arms｜kasları gevşemiş kol",
+            "flabby prose｜dağınık ve sürükleyici metin"
+        ],
+        "fam": [
+            "flab (n.)",
+            "flabbiness (n.)"
+        ],
+        "syn": [],
+        "ant": [
+            "firm",
+            "toned"
+        ],
+        "tip": "Çoğunlukla kas gevşekliğini belirtir; bir makaleyi nitelendirdiğinde dağınık ve zayıf anlamına gelir ve olumsuz bir ton taşır.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "flabby",
+        "m": 15
+    },
+    {
+        "w": "odometer",
+        "uk": "/əʊˈdɒmɪtə/",
+        "us": "/oʊˈdɑːmɪtər/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "araç kilometre sayacı",
+                "en": "a device measuring the total distance a vehicle has travelled"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The odometer showed how far we had driven.",
+                "zh": "Odometre kat ettiğimiz mesafeyi gösterdi."
+            },
+            {
+                "en": "When purchasing a used vehicle, consumers should check its odometer reading alongside its maintenance records.",
+                "zh": "İkinci el araç alırken tüketiciler odometre okumasını bakım kayıtlarıyla birlikte kontrol etmelidir."
+            }
+        ],
+        "col": [
+            "odometer reading｜kilometre sayacı okuması",
+            "check the odometer｜kilometre sayacına bakmak"
+        ],
+        "fam": [],
+        "syn": [
+            "mileometer"
+        ],
+        "ant": [],
+        "tip": "Kümülatif mesafeyi kaydeder; speedometer anlık araç hızını gösterir.",
+        "cefr": "C2",
+        "topic": "travel",
+        "note": "",
+        "id": "odometer",
+        "m": 15
+    },
+    {
+        "w": "exhort",
+        "uk": "/ɪɡˈzɔːt/",
+        "us": "/ɪɡˈzɔːrt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "şiddetle tavsiye etmek; ısrar etmek",
+                "en": "To strongly urge someone to do something."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our coach exhorted us to keep trying until the end.",
+                "zh": "Antrenör bizi sonuna kadar çabalamaya şiddetle teşvik etti."
+            },
+            {
+                "en": "Public health campaigns exhort citizens to exercise regularly, but affordable facilities are also needed to support lasting change.",
+                "zh": "Halk sağlığı kampanyaları vatandaşları düzenli egzersiz yapmaya teşvik eder, ancak kalıcı değişimi desteklemek için uygun fiyatlı tesisler de gerekir."
+            }
+        ],
+        "col": [
+            "exhort someone to act｜birini harekete geçmeye teşvik etmek",
+            "exhort citizens to vote｜vatandaşları oy vermeye çağırmak"
+        ],
+        "fam": [
+            "exhortation (n.)",
+            "exhortative (adj.)"
+        ],
+        "syn": [
+            "urge",
+            "encourage"
+        ],
+        "ant": [
+            "discourage",
+            "dissuade"
+        ],
+        "tip": "Resmi bir ifadedir: exhort sb to do; yalnızca tavsiye vermekten fazlasıdır.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "exhort",
+        "m": 15
+    },
+    {
+        "w": "lexicography",
+        "uk": "/ˌleksɪˈkɒɡrəfi/",
+        "us": "/ˌleksɪˈkɑːɡrəfi/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "sözlükçülük; leksikografi",
+                "en": "The practice or study of writing and editing dictionaries."
+            }
+        ],
+        "ex": [
+            {
+                "en": "My aunt works in lexicography and loves discussing words.",
+                "zh": "Teyzem sözlükbilimle uğraşıyor ve kelimeler hakkında konuşmayı çok seviyor."
+            },
+            {
+                "en": "Digital lexicography allows dictionary editors to track changes in language through large collections of authentic examples.",
+                "zh": "Dijital sözlükbilim, editörlerin çok sayıda gerçek kullanım örneği üzerinden dil değişimini izlemesini sağlar."
+            }
+        ],
+        "col": [
+            "digital lexicography｜dijital sözlükçülük",
+            "practical lexicography｜sözlükçülük uygulaması",
+            "a career in lexicography｜sözlükbilim mesleği"
+        ],
+        "fam": [
+            "lexicographer (n.)",
+            "lexicographic (adj.)",
+            "lexicographical (adj.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Sözlük yazımını veya bu alandaki araştırmayı belirtir; genellikle sayılamayan bir isimdir.",
+        "cefr": "C2",
+        "topic": "education",
+        "note": "",
+        "id": "lexicography",
+        "m": 15
+    },
+    {
+        "w": "illusive",
+        "uk": "/ɪˈluːsɪv/",
+        "us": "/ɪˈluːsɪv/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "hayali; aldatıcı",
+                "en": "appearing real but based on illusion"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The desert shimmered with illusive pools of water.",
+                "zh": "Çölde hayali su birikintileri parıldıyordu."
+            },
+            {
+                "en": "Advertising may create an illusive sense of happiness by linking personal fulfilment exclusively to material possessions.",
+                "zh": "Reklamlar kişisel tatmini tamamen maddi zenginliğe bağlayarak yanıltıcı bir mutluluk duygusu yaratabilir."
+            }
+        ],
+        "col": [
+            "illusive appearance｜aldatıcı görünüş",
+            "illusive happiness｜hayali mutluluk"
+        ],
+        "fam": [
+            "illusion (n.)",
+            "illusory (adj.)"
+        ],
+        "syn": [
+            "illusory",
+            "deceptive"
+        ],
+        "ant": [
+            "real"
+        ],
+        "tip": "Daha az kullanılır; yaygın olarak illusory kullanılır; elusive ise yakalanması zor anlamına gelir.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "illusive",
+        "m": 15
+    },
+    {
+        "w": "subsequence",
+        "uk": "/ˈsʌbsɪkwəns/",
+        "us": "/ˈsʌbsɪkwəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "alt dizi",
+                "en": "A sequence formed by selecting elements without changing their original order."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We selected alternate beads to create a subsequence.",
+                "zh": "Boncukları birer atlayarak seçtik ve bir alt dizi oluşturduk."
+            },
+            {
+                "en": "Researchers can analyse a subsequence of genetic data to identify patterns associated with inherited diseases.",
+                "zh": "Araştırmacılar, genetik hastalıklarla ilişkili örüntüleri belirlemek için genetik verilerin alt dizilerini analiz edebilir."
+            }
+        ],
+        "col": [
+            "common subsequence｜ortak alt dizi",
+            "convergent subsequence｜yakınsak alt dizi",
+            "increasing subsequence｜artan alt dizi"
+        ],
+        "fam": [
+            "sequence (n.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Çoğunlukla matematik ve bilgisayar terimidir; 'sonuç' için consequence kullanılır.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "subsequence",
+        "m": 15
+    },
+    {
+        "w": "toddle",
+        "uk": "/ˈtɒdəl/",
+        "us": "/ˈtɑːdəl/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "tıpış tıpış yürümek",
+                "en": "To walk with short, unsteady steps, especially as a young child."
+            },
+            {
+                "pos": "v.",
+                "zh": "ağır ağır yürümek",
+                "en": "To walk somewhere casually and without hurrying."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The baby toddled across the rug towards her father.",
+                "zh": "Bebek halının üzerinde sallanarak babasına doğru yürüdü."
+            },
+            {
+                "en": "As children begin to toddle, safe spaces allow them to develop balance and explore their surroundings independently.",
+                "zh": "Çocuklar yeni yeni yürümeye başladığında, güvenli alanlar denge pratiği yapmalarına ve çevrelerini bağımsızca keşfetmelerine olanak tanır."
+            }
+        ],
+        "col": [
+            "toddle across the room｜odada sendeleyerek yürümek",
+            "toddle towards someone｜birine doğru sendeleyerek yürümek",
+            "toddle off｜ağır ağır uzaklaşmak"
+        ],
+        "fam": [
+            "toddler (n.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Çoğunlukla geçişsiz fiil olarak kullanılır; yeni yürümeye başlayan çocuğa toddler denir.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "toddle",
+        "m": 15
+    },
+    {
+        "w": "repent",
+        "uk": "/rɪˈpent/",
+        "us": "/rɪˈpent/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "tövbe etmek; pişmanlık duymak",
+                "en": "To regret wrongdoing deeply and intend to behave better."
+            }
+        ],
+        "ex": [
+            {
+                "en": "He came to repent of lying to his closest friend.",
+                "zh": "Daha sonra en yakın arkadaşına yalan söylediği için derin bir pişmanlık duydu."
+            },
+            {
+                "en": "Some argue that justice should allow offenders to repent and rebuild their lives through education and community service.",
+                "zh": "Bazılarına göre adalet sistemi, suç işleyenlere tövbe etme ve eğitim ile toplum hizmeti yoluyla hayatlarını yeniden inşa etme fırsatı vermelidir."
+            }
+        ],
+        "col": [
+            "repent of wrongdoing｜hatasından pişmanlık duymak",
+            "sincerely repent｜samimi pişmanlık"
+        ],
+        "fam": [
+            "repentance (n.)",
+            "repentant (adj.)",
+            "unrepentant (adj.)"
+        ],
+        "syn": [
+            "feel remorse"
+        ],
+        "ant": [],
+        "tip": "Genellikle repent of sth kalıbıyla kullanılır; regret'ten daha çok tövbe/pişmanlık anlamını vurgular.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "repent",
+        "m": 15
+    },
+    {
+        "w": "glycerin",
+        "uk": "/ˈɡlɪsərɪn/",
+        "us": "/ˈɡlɪsərɪn/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "gliserin; gliserol",
+                "en": "a thick clear liquid used in medicines, foods, and skincare products"
+            }
+        ],
+        "ex": [
+            {
+                "en": "This hand cream contains glycerin to keep skin soft.",
+                "zh": "Bu el kremi, cildi yumuşak tutan gliserin içerir."
+            },
+            {
+                "en": "Manufacturers often add glycerin to skincare products because it helps retain moisture and prevent dryness.",
+                "zh": "Üreticiler, nemi korumaya ve kuruluğu önlemeye yardımcı olduğu için cilt bakım ürünlerine sıklıkla gliserin ekler."
+            }
+        ],
+        "col": [
+            "vegetable glycerin｜bitkisel gliserin",
+            "pure glycerin｜saf gliserin",
+            "glycerin soap｜gliserin sabunu"
+        ],
+        "fam": [],
+        "syn": [
+            "glycerol",
+            "glycerine"
+        ],
+        "ant": [],
+        "tip": "Sayılamayan bir isimdir; glycerine olarak da yazılır; kimyasal adı glycerol'dür.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "glycerin",
+        "m": 15
+    },
+    {
+        "w": "drowse",
+        "uk": "/draʊz/",
+        "us": "/draʊz/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "uyuklamak; yarı uykulu olmak",
+                "en": "To sleep lightly or be almost asleep."
+            },
+            {
+                "pos": "n.",
+                "zh": "uyuklama; yarı uyku hali",
+                "en": "A state of being partly asleep."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Grandfather drowsed in his chair beside the sunny window.",
+                "zh": "Büyükbabam güneş ışığının girdiği pencerenin yanında sandalyede kestiriyordu."
+            },
+            {
+                "en": "Passengers may drowse during long journeys, making comfortable seating an important consideration for transport providers.",
+                "zh": "Yolcular uzun yolculuklarda kestirebildiği için konforlu koltuklar ulaşım hizmeti sağlayıcıları için önemli bir husustur."
+            }
+        ],
+        "col": [
+            "drowse in a chair｜sandalyede uyuklamak",
+            "drowse off｜dalıp uyuyakalmak",
+            "in a drowse｜yarı uyku halinde olmak"
+        ],
+        "fam": [
+            "drowsy (adj.)",
+            "drowsiness (n.)",
+            "drowsily (adv.)"
+        ],
+        "syn": [
+            "doze"
+        ],
+        "ant": [],
+        "tip": "Daha yazılı bir ifadedir; günlük dilde kestirmek için daha sık doze kullanılır.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "drowse",
+        "m": 15
+    },
+    {
+        "w": "lest",
+        "uk": "/lest/",
+        "us": "/lest/",
+        "senses": [
+            {
+                "pos": "conj.",
+                "zh": "olmasın diye; korkusuyla",
+                "en": "To prevent something unwanted, or because of fearing it"
+            }
+        ],
+        "ex": [
+            {
+                "en": "She whispered lest she wake the sleeping baby.",
+                "zh": "Uyuyan bebeği uyandırmamak için alçak sesle konuştu."
+            },
+            {
+                "en": "Policymakers should assess new technologies carefully lest short-term economic gains create lasting environmental problems.",
+                "zh": "Politika yapıcılar, kısa vadeli ekonomik kazanımların uzun vadeli çevre sorunlarına yol açmaması için yeni teknolojileri dikkatle değerlendirmelidir."
+            }
+        ],
+        "col": [
+            "lest we forget｜unutmamamız için",
+            "lest someone should｜birinin yapmasından korkarak"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Daha resmidir; yan cümlede genellikle fiilin yalın hâli veya should + yalın hâl kullanılır.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "lest",
+        "m": 15
+    },
+    {
+        "w": "wring",
+        "uk": "/rɪŋ/",
+        "us": "/rɪŋ/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "sıkmak; burmak; suyunu çıkarmak",
+                "en": "To twist and squeeze something, especially to remove liquid."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Wring out the wet towel before hanging it up.",
+                "zh": "Islak havluyu sıktıktan sonra asın."
+            },
+            {
+                "en": "Where washing machines are unavailable, residents must wring out heavy clothes by hand after washing.",
+                "zh": "Çamaşır makinesinin olmadığı yerlerde, sakinler ağır çamaşırları yıkadıktan sonra elle sıkmak zorundadır."
+            }
+        ],
+        "col": [
+            "wring out a towel｜havluyu sıkmak",
+            "wring your hands｜endişeyle ellerini burmak",
+            "wring water from clothes｜giysideki suyu sıkmak"
+        ],
+        "fam": [],
+        "syn": [
+            "twist",
+            "squeeze"
+        ],
+        "ant": [],
+        "tip": "Geçmiş zaman ve geçmiş zaman ortacı wrung'dur; sıkmak için genellikle wring out kullanılır.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "wring",
+        "m": 15
+    },
+    {
+        "w": "misappropriate",
+        "uk": "/ˌmɪsəˈprəʊprieɪt/",
+        "us": "/ˌmɪsəˈproʊprieɪt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "zimmete geçirmek; kötüye kullanmak",
+                "en": "To dishonestly take entrusted money or property for your own use."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The treasurer misappropriated club funds to pay personal bills.",
+                "zh": "Mali işler sorumlusu, kişisel faturalarını ödemek için kulübün parasını zimmetine geçirdi."
+            },
+            {
+                "en": "Independent audits help prevent officials from misappropriating public funds intended for essential services such as healthcare and education.",
+                "zh": "Bağımsız denetim, yetkililerin sağlık, eğitim gibi temel hizmetlere ayrılması gereken kamu kaynaklarını zimmetine geçirmesini önlemeye yardımcı olur."
+            }
+        ],
+        "col": [
+            "misappropriate funds｜fonları zimmete geçirmek",
+            "misappropriate public money｜kamu parasını zimmete geçirmek",
+            "misappropriate assets｜varlıkları zimmete geçirmek"
+        ],
+        "fam": [
+            "misappropriation (n.)"
+        ],
+        "syn": [
+            "embezzle"
+        ],
+        "ant": [],
+        "tip": "Resmi bir ifadedir; sıklıkla funds ile kullanılır ve izinsizce kişisel amaçla kullanmayı vurgular.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "misappropriate",
+        "m": 15
+    },
+    {
+        "w": "ungainly",
+        "uk": "/ʌnˈɡeɪnli/",
+        "us": "/ʌnˈɡeɪnli/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "hantal; zarafetsiz",
+                "en": "Awkward in movement, shape or appearance."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The young camel rose slowly on its ungainly legs.",
+                "zh": "Küçük deve, hantal uzun bacaklarıyla yavaşça ayağa kalktı."
+            },
+            {
+                "en": "Although early electric vehicles appeared ungainly, improvements in design have made them more attractive to consumers.",
+                "zh": "İlk elektrikli otomobiller hantal görünse de tasarımdaki iyileştirmeler onları tüketiciler için daha çekici hale getirdi."
+            }
+        ],
+        "col": [
+            "an ungainly movement｜hantal hareket",
+            "an ungainly figure｜hantal vücut",
+            "an ungainly shape｜uyumsuz görünüm"
+        ],
+        "fam": [
+            "ungainliness (n.)"
+        ],
+        "syn": [
+            "awkward",
+            "clumsy"
+        ],
+        "ant": [
+            "graceful"
+        ],
+        "tip": "-ly ile bitse de günümüzde yaygın olarak kullanılan sözcük türü sıfattır.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "ungainly",
+        "m": 15
+    },
+    {
+        "w": "metallurgy",
+        "uk": "/məˈtælədʒi/",
+        "us": "/ˈmetəlɜːrdʒi/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "metalurji; metal işleme",
+                "en": "The science of extracting metals and studying their properties."
+            }
+        ],
+        "ex": [
+            {
+                "en": "My cousin studies metallurgy and tests metals in a laboratory.",
+                "zh": "Kuzenim metalurji okuyor ve laboratuvarda metalleri test ediyor."
+            },
+            {
+                "en": "Advances in metallurgy have enabled manufacturers to develop lighter materials for more fuel-efficient vehicles.",
+                "zh": "Metalurjideki ilerlemeler, üreticilerin daha az enerji tüketen araçlar yapmak için daha hafif malzemeler geliştirmesini sağladı."
+            }
+        ],
+        "col": [
+            "physical metallurgy｜fiziksel metalurji",
+            "powder metallurgy｜toz metalurjisi",
+            "advances in metallurgy｜metalurjideki ilerlemeler"
+        ],
+        "fam": [
+            "metallurgical (adj.)",
+            "metallurgist (n.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Sayılamayan bir isimdir; bu alanda çalışan uzmana metallurgist denir.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "metallurgy",
+        "m": 15
+    },
+    {
+        "w": "obliterate",
+        "uk": "/əˈblɪtəreɪt/",
+        "us": "/əˈblɪtəreɪt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "tamamen yok etmek; silmek",
+                "en": "Destroy or remove something completely, leaving little or no trace."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Heavy snowfall had obliterated every footprint on the garden path.",
+                "zh": "Yoğun kar, bahçe yolundaki tüm ayak izlerini tamamen örtmüştü."
+            },
+            {
+                "en": "Rapid urban development can obliterate historic neighbourhoods unless effective conservation measures are introduced early in the planning process.",
+                "zh": "Hızlı kentsel gelişme, planlamanın başında etkili koruma önlemleri getirilmedikçe tarihi mahalleleri tamamen yok edebilir."
+            }
+        ],
+        "col": [
+            "obliterate all traces｜tüm izleri silmek",
+            "completely obliterate｜tamamen yok etmek",
+            "obliterate evidence｜kanıtları yok etmek"
+        ],
+        "fam": [
+            "obliteration (n.)"
+        ],
+        "syn": [
+            "eradicate",
+            "erase",
+            "destroy"
+        ],
+        "ant": [
+            "preserve"
+        ],
+        "tip": "Bir fiildir; tamamen ortadan kaldırmayı vurgular ve sıradan remove'dan daha güçlü bir tondadır.",
+        "cefr": "C2",
+        "topic": "environment",
+        "note": "",
+        "id": "obliterate",
+        "m": 15
+    },
+    {
+        "w": "vindicate",
+        "uk": "/ˈvɪndɪkeɪt/",
+        "us": "/ˈvɪndɪkeɪt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "aklamak; haklı çıkarmak",
+                "en": "To prove someone innocent or show that something was justified."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The security footage vindicated the cleaner accused of stealing.",
+                "zh": "Güvenlik kamerası görüntüleri, hırsızlıkla suçlanan temizlikçinin masum olduğunu kanıtladı."
+            },
+            {
+                "en": "The significant decline in road accidents appears to vindicate the council's decision to introduce lower speed limits.",
+                "zh": "Trafik kazalarındaki belirgin düşüş, belediye meclisinin hız sınırını düşürme kararını haklı çıkarıyor gibi görünüyor."
+            }
+        ],
+        "col": [
+            "vindicate a decision｜kararı haklı çıkarmak",
+            "vindicate an approach｜yöntemi haklı çıkarmak",
+            "feel vindicated｜haklı çıktığını hissetmek"
+        ],
+        "fam": [
+            "vindication (n.)"
+        ],
+        "syn": [
+            "justify",
+            "exonerate"
+        ],
+        "ant": [],
+        "tip": "Kanıtın veya sonucun doğruluğu kanıtlamasını vurgular; yalnızca sözlü savunma değildir.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "vindicate",
+        "m": 15
+    },
+    {
+        "w": "benzene",
+        "uk": "/ˈbenziːn/",
+        "us": "/ˈbenziːn/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "benzen",
+                "en": "A toxic, flammable liquid hydrocarbon used in chemical manufacturing."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The technician tested the water for traces of benzene.",
+                "zh": "Teknisyenler suda eser miktarda benzen olup olmadığını test etti."
+            },
+            {
+                "en": "Strict controls on industrial emissions can reduce workers' exposure to benzene and other harmful chemicals.",
+                "zh": "Endüstriyel emisyonların sıkı kontrolü, işçilerin benzen ve diğer zararlı kimyasallara maruz kalma olasılığını azaltabilir."
+            }
+        ],
+        "col": [
+            "benzene exposure｜benzene maruz kalma",
+            "benzene emissions｜benzen emisyonu",
+            "benzene ring｜benzen halkası"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Benzen zehirli bir bileşiktir; benzinin İngilizce'deki adı olan petrol ile karıştırılmamalıdır.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "benzene",
+        "m": 15
+    },
+    {
+        "w": "exalt",
+        "uk": "/ɪɡˈzɔːlt/",
+        "us": "/ɪɡˈzɔːlt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "övmek; yüceltmek",
+                "en": "To praise someone or something very highly."
+            },
+            {
+                "pos": "v.",
+                "zh": "statüsünü yükseltmek",
+                "en": "To raise someone to a higher rank or position."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Her songs exalt the beauty of ordinary life.",
+                "zh": "Şarkıları sıradan hayatın güzelliğini yüceltir."
+            },
+            {
+                "en": "Public monuments often exalt national heroes while overlooking the contributions of ordinary citizens.",
+                "zh": "Kamusal anıtlar çoğu zaman ulusal kahramanları yüceltir, ancak sıradan vatandaşların katkılarını görmezden gelir."
+            }
+        ],
+        "col": [
+            "exalt the virtues of｜… erdemlerini övmek",
+            "exalt someone to a position｜birini bir göreve yükseltmek"
+        ],
+        "fam": [
+            "exalted (adj.)",
+            "exaltation (n.)"
+        ],
+        "syn": [
+            "glorify",
+            "extol"
+        ],
+        "ant": [
+            "debase"
+        ],
+        "tip": "Resmi bir ifadedir; sıradan bir övgü değil, yüksek düzeyde yüceltmeyi belirtir.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "exalt",
+        "m": 15
+    },
+    {
+        "w": "bosom",
+        "uk": "/ˈbʊzəm/",
+        "us": "/ˈbʊzəm/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "göğüs; kucak",
+                "en": "The chest, especially a woman's, or the embrace it provides."
+            },
+            {
+                "pos": "adj.",
+                "zh": "samimi; sırdaş",
+                "en": "Very close and trusted, used mainly before friend."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The grandmother held the sleepy child to her bosom.",
+                "zh": "Büyükanne uykulu çocuğu göğsüne bastırdı."
+            },
+            {
+                "en": "Traditional paintings often depict a parent holding a child to their bosom, symbolising protection and affection.",
+                "zh": "Geleneksel resimler, ebeveynlerin çocuklarını göğüslerine bastırdığı sahneleri sıkça betimler; bu koruma ve şefkati simgeler."
+            }
+        ],
+        "col": [
+            "hold someone to one's bosom｜birini bağrına basmak",
+            "bosom friend｜sırdaş arkadaş",
+            "in the bosom of the family｜ailenin sıcak kucağında"
+        ],
+        "fam": [],
+        "syn": [
+            "chest"
+        ],
+        "ant": [],
+        "tip": "Daha edebi veya eskimiş bir kullanımdır; bosom friend yakın sırdaş anlamına gelir.",
+        "cefr": "C2",
+        "topic": "arts",
+        "note": "",
+        "id": "bosom",
+        "m": 15
+    },
+    {
+        "w": "gaily",
+        "uk": "/ˈɡeɪli/",
+        "us": "/ˈɡeɪli/",
+        "senses": [
+            {
+                "pos": "adv.",
+                "zh": "neşeyle",
+                "en": "In a cheerful and lively way."
+            },
+            {
+                "pos": "adv.",
+                "zh": "rengarenk",
+                "en": "With bright, cheerful colours."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The children laughed gaily as they chased bubbles outside.",
+                "zh": "Çocuklar dışarıda baloncukları kovalayarak neşeyle gülüyordu."
+            },
+            {
+                "en": "Gaily decorated streets can attract visitors during local festivals and encourage spending in nearby shops.",
+                "zh": "Yerel festival sırasında rengârenk süslenmiş sokaklar turistleri çekebilir ve çevredeki dükkânlarda harcamayı artırabilir."
+            }
+        ],
+        "col": [
+            "laugh gaily｜neşeyle gülmek",
+            "gaily decorated｜canlı renklerle süslenmiş",
+            "gaily coloured｜canlı renkli"
+        ],
+        "fam": [
+            "gaiety (n.)"
+        ],
+        "syn": [
+            "cheerfully",
+            "merrily"
+        ],
+        "ant": [
+            "sadly"
+        ],
+        "tip": "Hafif edebi bir tını taşır; ayrıca süslemelerin canlı renklerini nitelendirmek için de kullanılabilir.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "gaily",
+        "m": 15
+    },
+    {
+        "w": "turbot",
+        "uk": "/ˈtɜːbət/",
+        "us": "/ˈtɝːbət/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "kalkan balığı; kalkan eti",
+                "en": "a broad, flat sea fish, or its edible flesh"
+            }
+        ],
+        "ex": [
+            {
+                "en": "We shared grilled turbot with potatoes by the harbour.",
+                "zh": "Limanın yanında birlikte patatesli ızgara kalkan balığı yedik."
+            },
+            {
+                "en": "Farming turbot can supply seafood markets, but producers must carefully manage water quality and waste.",
+                "zh": "Kalkan balığı yetiştiriciliği deniz ürünleri pazarına ürün sağlayabilir, ancak üreticiler su kalitesini ve atıkları dikkatle yönetmelidir."
+            }
+        ],
+        "col": [
+            "grilled turbot｜fırında kalkan balığı",
+            "farmed turbot｜yetiştirilmiş kalkan balığı",
+            "turbot fillets｜kalkan balığı filetosu"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Balık eti anlamında sayılamaz; balığın kendisi için çoğul genellikle yine turbot'tur.",
+        "cefr": "C2",
+        "topic": "nature",
+        "note": "",
+        "id": "turbot",
+        "m": 15
+    },
+    {
+        "w": "learned",
+        "uk": "/ˈlɜːnɪd/",
+        "us": "/ˈlɝːnɪd/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "bilgili; akademik",
+                "en": "having or showing knowledge gained through extensive study"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our learned neighbour can explain almost any historical mystery.",
+                "zh": "Bilgili komşumuz neredeyse her tarihsel gizemi açıklayabilir."
+            },
+            {
+                "en": "Learned societies play an important role in sharing research findings and encouraging debate across academic disciplines.",
+                "zh": "Akademik topluluklar, araştırma sonuçlarını paylaşmada ve disiplinler arası akademik tartışmayı teşvik etmede önemli bir rol oynar."
+            }
+        ],
+        "col": [
+            "a learned scholar｜bilgili akademisyen",
+            "a learned society｜akademik topluluk",
+            "a learned journal｜akademik dergi"
+        ],
+        "fam": [
+            "learn (v.)",
+            "learner (n.)",
+            "learning (n.)"
+        ],
+        "syn": [
+            "scholarly",
+            "erudite"
+        ],
+        "ant": [],
+        "tip": "'Bilgili' anlamına geldiğinde iki heceli okunur; learn fiilinin geçmiş zamanı olarak tek heceli okunur.",
+        "cefr": "C2",
+        "topic": "education",
+        "note": "",
+        "id": "learned",
+        "m": 15
+    },
+    {
+        "w": "annuity",
+        "uk": "/əˈnjuːəti/",
+        "us": "/əˈnuːəti/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "yıllık ödeme; rant",
+                "en": "An investment providing regular payments, often throughout retirement."
+            }
+        ],
+        "ex": [
+            {
+                "en": "My grandfather receives an annuity to cover his living costs.",
+                "zh": "Büyükbabam yaşam masraflarını karşılamak için yıllık ödeme alıyor."
+            },
+            {
+                "en": "An annuity can provide retirees with a predictable income, although inflation may reduce its purchasing power.",
+                "zh": "Yıllık ödemeler emeklilere öngörülebilir bir gelir sağlayabilir, ancak enflasyon satın alma gücünü azaltabilir."
+            }
+        ],
+        "col": [
+            "buy an annuity｜yıllık gelir sigortası satın almak",
+            "annuity payments｜yıllık ödeme",
+            "a lifetime annuity｜ömür boyu yıllık gelir"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Yıllık ödemeler aylık gibi düzenli aralıklarla yapılabilir; yılda yalnızca bir kez alınması gerekmez.",
+        "cefr": "C2",
+        "topic": "economy",
+        "note": "",
+        "id": "annuity",
+        "m": 15
+    },
+    {
+        "w": "conveyance",
+        "uk": "/kənˈveɪəns/",
+        "us": "/kənˈveɪəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "taşıma; nakliye",
+                "en": "the act of transporting people or goods"
+            },
+            {
+                "pos": "n.",
+                "zh": "taşıt; ulaşım aracı",
+                "en": "a vehicle used for carrying people or goods"
+            },
+            {
+                "pos": "n.",
+                "zh": "mülkiyet devri",
+                "en": "the legal transfer of property from one owner to another"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The hotel arranged conveyance of our luggage by boat.",
+                "zh": "Otel, bagajımızın tekneyle taşınmasını ayarladı."
+            },
+            {
+                "en": "Efficient conveyance of agricultural goods depends on reliable roads, suitable vehicles, and accessible regional markets.",
+                "zh": "Tarım ürünlerinin verimli taşınması güvenilir yollara, uygun araçlara ve elverişli bölgesel pazarlara bağlıdır."
+            }
+        ],
+        "col": [
+            "conveyance of goods｜yük taşımacılığı",
+            "means of conveyance｜ulaşım aracı",
+            "conveyance of property｜mülkiyet devri"
+        ],
+        "fam": [
+            "convey (v.)",
+            "conveyancing (n.)",
+            "conveyancer (n.)"
+        ],
+        "syn": [
+            "transport",
+            "transportation"
+        ],
+        "ant": [],
+        "tip": "Resmi bir ifadedir; günlük dilde taşıma için çoğunlukla transport kullanılır; hukukta mülkiyet devrini de belirtebilir.",
+        "cefr": "C2",
+        "topic": "travel",
+        "note": "",
+        "id": "conveyance",
+        "m": 15
+    },
+    {
+        "w": "woodside",
+        "uk": "/ˈwʊdsaɪd/",
+        "us": "/ˈwʊdsaɪd/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "orman kenarı; ağaçlık sınırı",
+                "en": "The edge of a wood or the land beside it."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We rested at the woodside, just beyond the meadow.",
+                "zh": "Çayırı geçtikten sonra ormanın kenarında dinlendik."
+            },
+            {
+                "en": "Preserving vegetation along the woodside can provide shelter for wildlife moving between forests and open farmland.",
+                "zh": "Orman kenarındaki bitki örtüsünü korumak, orman ile açık tarım arazileri arasında hareket eden yaban hayatına barınak sağlayabilir."
+            }
+        ],
+        "col": [
+            "at the woodside｜orman kenarında",
+            "along the woodside｜ağaçlık kenarı boyunca"
+        ],
+        "fam": [],
+        "syn": [
+            "woodland edge"
+        ],
+        "ant": [],
+        "tip": "Nadir bir sözcüktür; günlük dilde daha sık the edge of the woods denir.",
+        "cefr": "C2",
+        "topic": "nature",
+        "note": "",
+        "id": "woodside",
+        "m": 15
+    },
+    {
+        "w": "mildew",
+        "uk": "/ˈmɪldjuː/",
+        "us": "/ˈmɪlduː/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "küf; küf mantarı; küf hastalığı",
+                "en": "A thin fungal growth on damp surfaces or plants."
+            },
+            {
+                "pos": "v.",
+                "zh": "küflenmek; küflendirmek",
+                "en": "Develop mildew, or cause something to develop mildew."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We found mildew on the bathroom ceiling after our holiday.",
+                "zh": "Tatilden döndüğümüzde banyo tavanının küflendiğini fark ettik."
+            },
+            {
+                "en": "Improved ventilation in poorly maintained housing can limit mildew growth and create healthier living conditions for residents.",
+                "zh": "Bakımı kötü yapılmış konutlarda havalandırmayı iyileştirmek, küf oluşumunu engelleyebilir ve sakinler için daha sağlıklı bir yaşam ortamı yaratabilir."
+            }
+        ],
+        "col": [
+            "powdery mildew｜külleme",
+            "mildew growth｜küf büyümesi",
+            "prevent mildew｜küf önleyici"
+        ],
+        "fam": [
+            "mildewed (adj.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "İsim olarak genellikle sayılamaz; sıklıkla nemli yüzeylerdeki küfü veya bitki küfü hastalığını belirtir.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "mildew",
+        "m": 15
+    },
+    {
+        "w": "inexorable",
+        "uk": "/ɪnˈeksərəbl/",
+        "us": "/ɪnˈeksərəbl/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "durdurulamaz; değiştirilemez",
+                "en": "impossible to stop or prevent"
+            }
+        ],
+        "ex": [
+            {
+                "en": "We watched the inexorable tide creep towards our sandcastle.",
+                "zh": "Durdurulamaz gelgitin kumdan kaleye yavaşça yaklaşmasını izledik."
+            },
+            {
+                "en": "The inexorable rise in demand for electricity highlights the need for investment in renewable energy.",
+                "zh": "Elektrik talebindeki durdurulamaz artış, yenilenebilir enerjiye yatırım yapmanın gerekliliğini gözler önüne seriyor."
+            }
+        ],
+        "col": [
+            "inexorable rise｜durdurulamaz büyüme",
+            "inexorable decline｜durdurulamaz gerileme",
+            "inexorable march of time｜zamanın durdurulamaz akışı"
+        ],
+        "fam": [
+            "inexorably (adv.)",
+            "inexorability (n.)"
+        ],
+        "syn": [
+            "unstoppable",
+            "relentless"
+        ],
+        "ant": [],
+        "tip": "Bir eğilimin veya sürecin durdurulamaz olduğunu vurgular; yalnızca 'acımasız' anlamına gelmez.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "inexorable",
+        "m": 15
+    },
+    {
+        "w": "constitutive",
+        "uk": "/ˈkɒnstɪtjuːtɪv/",
+        "us": "/ˈkɑːnstətuːtɪv/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "kurucu; bileşen niteliğinde",
+                "en": "Helping to form something or define its essential nature."
+            }
+        ],
+        "ex": [
+            {
+                "en": "For our club, cooperation is constitutive of its identity.",
+                "zh": "Kulübümüz için işbirliği ruhu, kimliğinin temel bir bileşenidir."
+            },
+            {
+                "en": "Shared customs are constitutive of cultural identity, rather than merely optional features of community life.",
+                "zh": "Ortak gelenekler, topluluk yaşamının isteğe bağlı bir özelliği değil, kültürel kimliğin temel bir bileşenidir."
+            }
+        ],
+        "col": [
+            "constitutive of｜… oluşturan",
+            "constitutive elements｜kurucu unsur",
+            "constitutive role｜kurucu rol"
+        ],
+        "fam": [
+            "constitute (v.)",
+            "constitution (n.)",
+            "constitutional (adj.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Bir şeyin özünü oluşturan anlamındadır; 'anayasal' için constitutional kullanılır.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "constitutive",
+        "m": 15
+    },
+    {
+        "w": "furrow",
+        "uk": "/ˈfʌrəʊ/",
+        "us": "/ˈfɝːoʊ/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "karık",
+                "en": "A long narrow channel cut into soil by a plough"
+            },
+            {
+                "pos": "n.",
+                "zh": "derin kırışık; oluk",
+                "en": "A deep line in skin or another surface"
+            },
+            {
+                "pos": "v.",
+                "zh": "kaşlarını çatmak; kırıştırmak",
+                "en": "Make deep lines in something, especially the forehead"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The farmer dropped seeds into a freshly ploughed furrow.",
+                "zh": "Çiftçi tohumları yeni sürülmüş karıklara saçtı."
+            },
+            {
+                "en": "Planting along furrows that follow the contours of hills can help farmers reduce soil erosion.",
+                "zh": "Yamaç eğrilerine uyan karıklar boyunca ekim yapmak, çiftçilerin toprak erozyonunu azaltmasına yardımcı olur."
+            }
+        ],
+        "col": [
+            "plough a furrow｜bir karık açmak",
+            "a deep furrow｜derin oluk; derin kırışık",
+            "furrow your brow｜kaşlarını çatmak"
+        ],
+        "fam": [
+            "furrowed (adj.)"
+        ],
+        "syn": [
+            "groove"
+        ],
+        "ant": [],
+        "tip": "furrow your brow yaygın bir kalıptır ve kaşlarını çatmak anlamına gelir.",
+        "cefr": "C2",
+        "topic": "nature",
+        "note": "",
+        "id": "furrow",
+        "m": 15
+    },
+    {
+        "w": "harangue",
+        "uk": "/həˈræŋ/",
+        "us": "/həˈræŋ/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "uzun sert azar",
+                "en": "A long, forceful speech expressing anger or strong criticism."
+            },
+            {
+                "pos": "v.",
+                "zh": "uzun uzun azarlamak",
+                "en": "To speak angrily and at length to someone."
+            }
+        ],
+        "ex": [
+            {
+                "en": "His harangue about dirty dishes spoiled our quiet breakfast.",
+                "zh": "Yıkanmamış bulaşıklar yüzünden uzun uzun azarlayıp durdu ve kahvaltımızın huzurunu kaçırdı."
+            },
+            {
+                "en": "A lengthy harangue is unlikely to persuade citizens who expect constructive debate about public spending.",
+                "zh": "Kamu harcamaları üzerine yapıcı bir tartışma bekleyen vatandaşlar için uzun ve sert bir azar ikna edici olmaktan uzaktır."
+            }
+        ],
+        "col": [
+            "a lengthy harangue｜uzun azar",
+            "launch into a harangue｜uzun bir azara başlamak",
+            "harangue someone about something｜birini bir şey için uzun uzun azarlamak"
+        ],
+        "fam": [],
+        "syn": [
+            "tirade",
+            "diatribe"
+        ],
+        "ant": [],
+        "tip": "Olumsuz bir anlam taşır; sıradan bir konuşma değil, uzun ve sert bir nutuk olduğunu vurgular.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "harangue",
+        "m": 15
+    },
+    {
+        "w": "countermand",
+        "uk": "/ˌkaʊntəˈmɑːnd/",
+        "us": "/ˌkaʊntɚˈmænd/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "emri iptal etmek; talimatı geri almak",
+                "en": "to officially cancel an earlier order"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The manager countermanded the order to close the shop.",
+                "zh": "Müdür, mağazanın kapatılması emrini iptal etti."
+            },
+            {
+                "en": "Local officials may countermand evacuation orders only when reliable evidence shows that the danger has passed.",
+                "zh": "Yerel yetkililer, ancak güvenilir kanıtlar tehlikenin geçtiğini gösterdiğinde tahliye emrini iptal edebilir."
+            }
+        ],
+        "col": [
+            "countermand an order｜emri iptal etmek",
+            "countermand an instruction｜talimatı iptal etmek"
+        ],
+        "fam": [],
+        "syn": [
+            "revoke",
+            "rescind",
+            "cancel"
+        ],
+        "ant": [
+            "issue"
+        ],
+        "tip": "Resmi bir ifadedir; nesnesi genellikle order veya instruction'dır.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "countermand",
+        "m": 15
+    },
+    {
+        "w": "perverse",
+        "uk": "/pəˈvɜːs/",
+        "us": "/pɚˈvɝːs/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "inatla karşı çıkan; ters",
+                "en": "Deliberately contrary to what is reasonable, expected, or wanted."
+            },
+            {
+                "pos": "adj.",
+                "zh": "ters tepki veren; aksi sonuçlanan",
+                "en": "Producing effects opposite to those intended or considered desirable."
+            }
+        ],
+        "ex": [
+            {
+                "en": "He took perverse pleasure in disagreeing with every suggestion.",
+                "zh": "Her öneriye karşı çıkmaktan zevk alıyordu; bu zevk anlaşılması güçtü."
+            },
+            {
+                "en": "Poorly designed subsidies can create perverse incentives, encouraging companies to increase pollution rather than invest in cleaner production.",
+                "zh": "Kötü tasarlanmış sübvansiyonlar, işletmeleri daha temiz üretim yöntemlerine yatırım yapmak yerine kirliliği artırmaya teşvik eden ters etkiler yaratabilir."
+            }
+        ],
+        "col": [
+            "perverse pleasure｜anormal zevk",
+            "perverse incentives｜ters teşvik",
+            "perverse effect｜ters etki"
+        ],
+        "fam": [
+            "perversely (adv.)",
+            "perversity (n.)"
+        ],
+        "syn": [
+            "contrary",
+            "unreasonable"
+        ],
+        "ant": [
+            "reasonable"
+        ],
+        "tip": "Genel olarak uygunsuz anlamına gelmez; sıklıkla kasten karşıt davranmayı veya sonucun ters tepmesini belirtir.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "perverse",
+        "m": 15
+    },
+    {
+        "w": "alluvial",
+        "uk": "/əˈluːviəl/",
+        "us": "/əˈluːviəl/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "alüvyal",
+                "en": "formed from soil or sand deposited by flowing water"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our vegetables grow well in the rich alluvial soil.",
+                "zh": "Sebzelerimiz verimli alüvyal toprakta iyi yetişiyor."
+            },
+            {
+                "en": "Alluvial plains often support intensive agriculture because rivers deposit fertile sediment across these lowland areas.",
+                "zh": "Alüvyal ovalar genellikle yoğun tarıma elverişlidir, çünkü nehirler bu alçak arazilerde verimli alüvyon biriktirir."
+            }
+        ],
+        "col": [
+            "alluvial soil｜alüvyal toprak",
+            "alluvial deposits｜alüvyal çökelti",
+            "alluvial plain｜alüvyal ova"
+        ],
+        "fam": [
+            "alluvium (n.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Sıklıkla soil, plain ve deposits sözcüklerini nitelendirir; akarsu birikimiyle oluştuğunu vurgular.",
+        "cefr": "C2",
+        "topic": "nature",
+        "note": "",
+        "id": "alluvial",
+        "m": 15
+    },
+    {
+        "w": "superstructure",
+        "uk": "/ˈsuːpəstrʌktʃə/",
+        "us": "/ˈsuːpərstrʌktʃər/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "üst yapı",
+                "en": "The part of a structure built above its base or deck."
+            },
+            {
+                "pos": "n.",
+                "zh": "toplumsal üst yapı",
+                "en": "Institutions and beliefs supported by a society's economic system."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Workers painted the ship's superstructure white before its departure.",
+                "zh": "İşçiler, gemi yola çıkmadan önce geminin üst yapısını beyaza boyadı."
+            },
+            {
+                "en": "Engineers must ensure that a building's foundations can safely support its entire superstructure under varying environmental conditions.",
+                "zh": "Mühendisler, bina temelinin farklı çevresel koşullar altında tüm üst yapıyı güvenle taşımasını sağlamalıdır."
+            }
+        ],
+        "col": [
+            "ship's superstructure｜gemi üst yapısı",
+            "steel superstructure｜çelik üst yapı",
+            "ideological superstructure｜ideolojik üst yapı"
+        ],
+        "fam": [
+            "structure (n.)",
+            "structural (adj.)"
+        ],
+        "syn": [],
+        "ant": [
+            "substructure"
+        ],
+        "tip": "Mimarlıkta temelin üzerindeki kısmı belirtir; gemilerde güvertenin üzerindeki kısmı belirtir.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "superstructure",
+        "m": 15
+    },
+    {
+        "w": "antonymous",
+        "uk": "/ænˈtɒnɪməs/",
+        "us": "/ænˈtɑːnɪməs/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "karşıt anlamlı; zıt anlamlı",
+                "en": "Having opposite meanings, as two words do."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our teacher used pictures to explain several antonymous pairs.",
+                "zh": "Öğretmen birkaç karşıt anlamlı sözcük grubunu resimlerle açıkladı."
+            },
+            {
+                "en": "Learning antonymous adjectives together can help language students distinguish contrasting meanings and expand their descriptive vocabulary.",
+                "zh": "Karşıt anlamlı sıfatları birlikte öğrenmek, dil öğrenenlerin zıt anlamları ayırt etmesine ve betimleyici sözcük dağarcığını genişletmesine yardımcı olur."
+            }
+        ],
+        "col": [
+            "antonymous pairs｜karşıt anlamlı çift",
+            "antonymous adjectives｜karşıt anlamlı sıfat",
+            "antonymous meanings｜karşıt anlam"
+        ],
+        "fam": [
+            "antonym (n.)",
+            "antonymy (n.)"
+        ],
+        "syn": [],
+        "ant": [
+            "synonymous"
+        ],
+        "tip": "Dilbilimsel bir terimdir; günlük dilde daha sık opposite in meaning denir.",
+        "cefr": "C2",
+        "topic": "education",
+        "note": "",
+        "id": "antonymous",
+        "m": 15
+    },
+    {
+        "w": "coinage",
+        "uk": "/ˈkɔɪnɪdʒ/",
+        "us": "/ˈkɔɪnɪdʒ/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "yeni sözcük; sözcük türetme",
+                "en": "a newly invented word, or the creation of new words"
+            },
+            {
+                "pos": "n.",
+                "zh": "madeni para; para basma",
+                "en": "coins used in a country, or the process of making them"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Her playful coinage quickly became popular among her friends.",
+                "zh": "Aniden uydurduğu esprili yeni sözcük kısa sürede arkadaşları arasında yaygınlaştı."
+            },
+            {
+                "en": "The rapid growth of digital technology encourages the coinage of terms for previously unfamiliar experiences.",
+                "zh": "Dijital teknolojinin hızlı gelişimi, insanları daha önce yabancı olan deneyimleri tanımlamak için yeni sözcükler yaratmaya yöneltti."
+            }
+        ],
+        "col": [
+            "a recent coinage｜yeni türetilmiş sözcük",
+            "the coinage of new words｜yeni sözcük türetimi",
+            "decimal coinage｜ondalık madeni para sistemi"
+        ],
+        "fam": [
+            "coin (n.)",
+            "coin (v.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Belirli bir yeni türetilmiş sözcük için sayılabilir; sözcük türetme veya madeni para basma süreci için sayılamaz.",
+        "cefr": "C2",
+        "topic": "education",
+        "note": "",
+        "id": "coinage",
+        "m": 15
+    },
+    {
+        "w": "flagstone",
+        "uk": "/ˈflæɡstəʊn/",
+        "us": "/ˈflæɡstoʊn/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "döşeme taşı",
+                "en": "A flat stone slab used for paths or floors."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Rainwater collected in the cracks between the old flagstones.",
+                "zh": "Yağmur suyu eski taş döşemeler arasındaki boşluklarda birikti."
+            },
+            {
+                "en": "Using locally sourced flagstones for public paths can preserve regional character while reducing transport emissions.",
+                "zh": "Kamusal yürüyüş yollarında yerel olarak çıkarılan taş döşemeler kullanmak, hem bölgesel özelliği korur hem de taşıma emisyonlarını azaltır."
+            }
+        ],
+        "col": [
+            "a flagstone floor｜taş döşeme",
+            "a flagstone path｜taş döşeli yol",
+            "lay flagstones｜taş döşemek"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Yalnızca yol veya zemin döşemek için kullanılan düz taş levhaları belirtir; tüm taş parçalarını genel olarak kapsamaz.",
+        "cefr": "C2",
+        "topic": "city",
+        "note": "",
+        "id": "flagstone",
+        "m": 15
+    },
+    {
+        "w": "hoe",
+        "uk": "/həʊ/",
+        "us": "/hoʊ/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "çapalamak",
+                "en": "to loosen soil or remove weeds using a hoe"
+            },
+            {
+                "pos": "n.",
+                "zh": "çapa",
+                "en": "a long-handled garden tool with a flat blade for working soil"
+            }
+        ],
+        "ex": [
+            {
+                "en": "We hoed the vegetable patch before planting the beans.",
+                "zh": "Fasulye ekmeden önce sebze bahçesini bir kez çapaladık."
+            },
+            {
+                "en": "Farmers who hoe between crop rows can control weeds while reducing their dependence on chemical herbicides.",
+                "zh": "Sıralar arasında çapa yapan çiftçiler yabancı otları kontrol edebilir ve aynı zamanda kimyasal herbisitlere bağımlılığı azaltabilir."
+            }
+        ],
+        "col": [
+            "hoe the soil｜toprağı çapalamak",
+            "hoe weeds｜otları çapalamak",
+            "garden hoe｜bahçe çapası"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Hem çapa hem de çapalama anlamına gelir; şimdiki zaman ortacı hoeing'dir.",
+        "cefr": "C2",
+        "topic": "nature",
+        "note": "",
+        "id": "hoe",
+        "m": 15
+    },
+    {
+        "w": "pertinence",
+        "uk": "/ˈpɜːtɪnəns/",
+        "us": "/ˈpɜːrtnəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "ilgililik; konuya uygunluk",
+                "en": "the quality of being directly relevant to a particular matter"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The teacher questioned the pertinence of my final paragraph.",
+                "zh": "Öğretmen son paragrafımın konuyla ilgili olup olmadığını sorguladı."
+            },
+            {
+                "en": "The pertinence of historical evidence to current policy debates depends partly on how closely the social conditions resemble ours.",
+                "zh": "Tarihsel kanıtların güncel politika tartışmalarıyla ilgisi, kısmen o dönemin toplumsal koşullarının bugünkülere ne kadar benzediğine bağlıdır."
+            }
+        ],
+        "col": [
+            "pertinence to the topic｜konuyla ilgililik",
+            "question the pertinence of｜……ilgililiğini sorgulamak"
+        ],
+        "fam": [
+            "pertinent (adj.)",
+            "pertinently (adv.)"
+        ],
+        "syn": [
+            "relevance"
+        ],
+        "ant": [
+            "irrelevance"
+        ],
+        "tip": "Resmî ve daha az yaygın; genellikle relevance kullanmak daha doğaldır.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "pertinence",
+        "m": 15
+    },
+    {
+        "w": "seclude",
+        "uk": "/sɪˈkluːd/",
+        "us": "/sɪˈkluːd/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "tecrit etmek; inzivaya çekmek",
+                "en": "To keep someone away from other people."
+            }
+        ],
+        "ex": [
+            {
+                "en": "She secluded herself in the cottage to finish painting.",
+                "zh": "Kulübede yalnız başına kalıp resmini rahatsız edilmeden tamamladı."
+            },
+            {
+                "en": "Some writers seclude themselves in remote locations to avoid distractions and concentrate on their work.",
+                "zh": "Bazı yazarlar dikkatlerini dağıtmadan yaratıcı çalışmalarına odaklanmak için uzak bölgelerde inzivaya çekilir."
+            }
+        ],
+        "col": [
+            "seclude oneself｜yalnızlık; inziva",
+            "seclude oneself from others｜başkalarından tecrit edilmiş"
+        ],
+        "fam": [
+            "secluded (adj.)",
+            "seclusion (n.)"
+        ],
+        "syn": [
+            "isolate"
+        ],
+        "ant": [],
+        "tip": "Genellikle seclude oneself kullanılır; kişinin kendini başkalarından uzak tutmasını anlatır.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "seclude",
+        "m": 15
+    },
+    {
+        "w": "inapt",
+        "uk": "/ɪnˈæpt/",
+        "us": "/ɪnˈæpt/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "uygunsuz; yersiz",
+                "en": "Not suitable or appropriate for a particular situation."
+            }
+        ],
+        "ex": [
+            {
+                "en": "His inapt joke made everyone at dinner feel uncomfortable.",
+                "zh": "Yersiz şakası yemekteki herkesi utandırdı."
+            },
+            {
+                "en": "Comparing schools solely by examination results is inapt when their students have very different social backgrounds.",
+                "zh": "Öğrencilerin sosyal geçmişleri büyük ölçüde farklılaştığında okulları yalnızca sınav sonuçlarına göre karşılaştırmak uygun değildir."
+            }
+        ],
+        "col": [
+            "an inapt comparison｜yersiz karşılaştırma",
+            "an inapt remark｜uygunsuz yorum",
+            "an inapt description｜yersiz betimleme"
+        ],
+        "fam": [
+            "inaptly (adv.)",
+            "inaptness (n.)",
+            "apt (adj.)"
+        ],
+        "syn": [
+            "inappropriate",
+            "unsuitable",
+            "inapposite"
+        ],
+        "ant": [
+            "apt",
+            "appropriate"
+        ],
+        "tip": "Daha resmî ve az görülür; yetersizlik anlamındaki inept ile karıştırmayın.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "inapt",
+        "m": 15
+    },
+    {
+        "w": "peroxide",
+        "uk": "/pəˈrɒksaɪd/",
+        "us": "/pəˈrɑːksaɪd/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "hidrojen peroksit; peroksit",
+                "en": "Hydrogen peroxide, or a compound containing an oxygen–oxygen bond"
+            },
+            {
+                "pos": "v.",
+                "zh": "hidrojen peroksitle ağartmak",
+                "en": "To bleach hair using hydrogen peroxide"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The hairdresser used peroxide to lighten her hair.",
+                "zh": "Kuaför saç rengini hidrojen peroksit ile açtı."
+            },
+            {
+                "en": "Hydrogen peroxide is used in some industrial processes to bleach paper and treat wastewater.",
+                "zh": "Hidrojen peroksit, kağıdı ağartmak ve atık suyu işlemek için bazı endüstriyel süreçlerde kullanılır."
+            }
+        ],
+        "col": [
+            "hydrogen peroxide｜hidrojen peroksit",
+            "peroxide solution｜hidrojen peroksit çözeltisi",
+            "peroxide blonde｜ağartılmış sarışın kadın"
+        ],
+        "fam": [
+            "peroxided (adj.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Günlük kullanımda genellikle hidrojen peroksiti, kimyada ise genel olarak peroksitleri ifade eder.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "peroxide",
+        "m": 15
+    },
+    {
+        "w": "partake",
+        "uk": "/pɑːˈteɪk/",
+        "us": "/pɑːrˈteɪk/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "katılmak; iştirak etmek",
+                "en": "to take part in an activity"
+            },
+            {
+                "pos": "v.",
+                "zh": "tadını çıkarmak; yiyip içmek",
+                "en": "to eat or drink something, especially when offered"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Everyone was invited to partake in the evening games.",
+                "zh": "Herkes akşamki oyun etkinliğine davetliydi."
+            },
+            {
+                "en": "Community centres enable residents of different ages to partake in activities that strengthen social connections.",
+                "zh": "Toplum merkezi, farklı yaşlardaki sakinlerin sosyal bağları güçlendiren etkinliklere katılmasını sağlar."
+            }
+        ],
+        "col": [
+            "partake in activities｜etkinliğe katılmak",
+            "partake in celebrations｜kutlamalara katılmak",
+            "partake of refreshments｜ikramların tadını çıkarmak"
+        ],
+        "fam": [],
+        "syn": [
+            "participate",
+            "join in"
+        ],
+        "ant": [],
+        "tip": "Daha resmî; katılma anlamında in, yararlanma anlamında of kullanılır; geçmiş zamanı partook'tur.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "partake",
+        "m": 15
+    },
+    {
+        "w": "fortitude",
+        "uk": "/ˈfɔːtɪtjuːd/",
+        "us": "/ˈfɔːrtətuːd/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "metanet; zorluklarda cesaret",
+                "en": "Courage and mental strength during pain or difficulty."
+            }
+        ],
+        "ex": [
+            {
+                "en": "She faced months of painful treatment with remarkable fortitude.",
+                "zh": "Aylarca süren acı verici tedaviye olağanüstü bir dayanıklılıkla göğüs gerdi."
+            },
+            {
+                "en": "Communities affected by natural disasters often show extraordinary fortitude while rebuilding their homes and livelihoods.",
+                "zh": "Doğal afetlerden etkilenen topluluklar evlerini ve geçim kaynaklarını yeniden inşa ederken genellikle olağanüstü bir metanet gösterir."
+            }
+        ],
+        "col": [
+            "show fortitude｜metanet göstermek",
+            "mental fortitude｜ruhsal metanet",
+            "with remarkable fortitude｜olağanüstü bir metanetle"
+        ],
+        "fam": [],
+        "syn": [
+            "resilience",
+            "courage"
+        ],
+        "ant": [],
+        "tip": "Resmî bir sözcük, sayılamaz; acıya veya zorluğa katlanmayı vurgular.",
+        "cefr": "C2",
+        "topic": "emotion",
+        "note": "",
+        "id": "fortitude",
+        "m": 15
+    },
+    {
+        "w": "impost",
+        "uk": "/ˈɪmpəʊst/",
+        "us": "/ˈɪmpoʊst/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "vergi; gümrük vergisi",
+                "en": "A tax, especially one charged on imported goods."
+            },
+            {
+                "pos": "n.",
+                "zh": "kemer ayağı",
+                "en": "A projecting support from which an arch rises."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The guide explained the old impost on imported tea.",
+                "zh": "Rehber, geçmişte ithal çaya uygulanan vergiyi anlattı."
+            },
+            {
+                "en": "An impost on imported grain could protect domestic farmers while increasing food costs for urban consumers.",
+                "zh": "İthal tahıla vergi koymak yerli çiftçileri koruyabilir, ancak şehirli tüketicilerin gıda harcamalarını da artırabilir."
+            }
+        ],
+        "col": [
+            "an impost on imports｜ithalat vergisi",
+            "levy an impost｜vergilendirme",
+            "impost block｜kemer ayağı taşı"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Vergi anlamı daha eski veya tekniktir; modern kullanımda genellikle tax ya da duty tercih edilir.",
+        "cefr": "C2",
+        "topic": "economy",
+        "note": "",
+        "id": "impost",
+        "m": 15
+    },
+    {
+        "w": "teem",
+        "uk": "/tiːm/",
+        "us": "/tiːm/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "dolu olmak; kaynamak",
+                "en": "to contain large quantities of living things or moving people"
+            },
+            {
+                "pos": "v.",
+                "zh": "bardaktan boşanırcasına yağmak",
+                "en": "to rain very heavily"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The pond was teeming with tiny fish this morning.",
+                "zh": "Bu sabah gölet küçük balıklarla doluydu."
+            },
+            {
+                "en": "Healthy coral reefs teem with marine life, making their protection essential for maintaining ocean biodiversity.",
+                "zh": "Sağlıklı mercan resifleri çok sayıda deniz canlısına ev sahipliği yapar; bu nedenle resifleri korumak deniz biyoçeşitliliğini sürdürmek için hayati önem taşır."
+            }
+        ],
+        "col": [
+            "teem with life｜hayat dolu",
+            "teem with visitors｜turistlerle dolu",
+            "teem down｜bardaktan boşanırcasına yağmak"
+        ],
+        "fam": [
+            "teeming (adj.)"
+        ],
+        "syn": [
+            "abound"
+        ],
+        "ant": [],
+        "tip": "Genellikle teem with kullanılır; canlılar, insanlar veya etkinliklerle dolu olmayı anlatır.",
+        "cefr": "C2",
+        "topic": "nature",
+        "note": "",
+        "id": "teem",
+        "m": 15
+    },
+    {
+        "w": "hereof",
+        "uk": "/ˌhɪərˈɒv/",
+        "us": "/ˌhɪrˈʌv/",
+        "senses": [
+            {
+                "pos": "adv.",
+                "zh": "bu belgede; bu konuda",
+                "en": "Of this document, statement, or matter."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Our lease says, “Keep a copy hereof for your records.”",
+                "zh": "Kira sözleşmemizde şöyle yazıyor: “Lütfen bu belgenin bir kopyasını kayıt için saklayın.”"
+            },
+            {
+                "en": "The housing agreement states that the provisions hereof apply equally to all tenants in the building.",
+                "zh": "Konut sözleşmesi, bu sözleşmenin hükümlerinin binadaki tüm kiracılara eşit şekilde uygulanacağını belirtir."
+            }
+        ],
+        "col": [
+            "the provisions hereof｜bu belgenin hükümleri",
+            "a copy hereof｜bu belgenin kopyası",
+            "the terms hereof｜bu belgenin koşulları"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Hukuki üsluba özgü bir sözcük; of this anlamına gelir, here ile aynı değildir.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "hereof",
+        "m": 15
+    },
+    {
+        "w": "abrogate",
+        "uk": "/ˈæbrəɡeɪt/",
+        "us": "/ˈæbrəɡeɪt/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "resmen yürürlükten kaldırmak; iptal etmek",
+                "en": "To officially end a law, agreement, or established right."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The council voted to abrogate the outdated parking regulation.",
+                "zh": "Konsey, eskiyen otopark düzenlemesini yürürlükten kaldırmaya karar verdi."
+            },
+            {
+                "en": "Governments should not abrogate international agreements without carefully considering the consequences for regional stability and public trust.",
+                "zh": "Hükümet, bölgesel istikrar ve kamu güveni üzerindeki etkilerini ciddi şekilde değerlendirmeden uluslararası anlaşmaları feshetmemelidir."
+            }
+        ],
+        "col": [
+            "abrogate a treaty｜antlaşmayı yürürlükten kaldırmak",
+            "abrogate an agreement｜anlaşmayı yürürlükten kaldırmak",
+            "abrogate a law｜yasayı yürürlükten kaldırmak"
+        ],
+        "fam": [
+            "abrogation (n.)"
+        ],
+        "syn": [
+            "repeal",
+            "revoke",
+            "annul"
+        ],
+        "ant": [],
+        "tip": "Resmî bir sözcük; nesnesi genellikle yasa, antlaşma veya anlaşmadır.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "abrogate",
+        "m": 15
+    },
+    {
+        "w": "rescind",
+        "uk": "/rɪˈsɪnd/",
+        "us": "/rɪˈsɪnd/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "resmen iptal etmek; yürürlükten kaldırmak",
+                "en": "Officially cancel a decision, agreement, or rule."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The club rescinded its decision to close the pool.",
+                "zh": "Kulüp, yüzme havuzunu kapatma kararını geri aldı."
+            },
+            {
+                "en": "The council agreed to rescind the parking restrictions after residents raised concerns about access to local shops.",
+                "zh": "Sakinler yerel mağazalara erişim kolaylığıyla ilgili endişelerini dile getirdikten sonra yerel konsey otopark kısıtlamalarını geri çekmeyi kabul etti."
+            }
+        ],
+        "col": [
+            "rescind a decision｜kararı iptal etmek",
+            "rescind an offer｜öneriyi geri çekmek",
+            "rescind a contract｜sözleşmeyi iptal etmek"
+        ],
+        "fam": [
+            "rescission (n.)"
+        ],
+        "syn": [
+            "revoke",
+            "cancel",
+            "annul"
+        ],
+        "ant": [],
+        "tip": "Resmî dilde bir fiildir; genellikle para iadesi anlamına gelmez.",
+        "cefr": "C2",
+        "topic": "government",
+        "note": "",
+        "id": "rescind",
+        "m": 15
+    },
+    {
+        "w": "fastidious",
+        "uk": "/fæˈstɪdiəs/",
+        "us": "/fæˈstɪdiəs/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "titiz; müşkülpesent",
+                "en": "Very attentive to detail and difficult to satisfy."
+            }
+        ],
+        "ex": [
+            {
+                "en": "My brother is fastidious about keeping his shoes spotless.",
+                "zh": "Ağabeyim ayakkabı temizliği konusunda çok titizdir; her zaman lekesiz kalmalarını ister."
+            },
+            {
+                "en": "Fastidious attention to hygiene in food preparation can reduce contamination risks and help maintain public confidence in restaurants.",
+                "zh": "Yemek hazırlarken hijyene titizlikle dikkat etmek bulaşma riskini azaltabilir ve halkın restoranlara güvenini sürdürmeye yardımcı olabilir."
+            }
+        ],
+        "col": [
+            "fastidious about cleanliness｜temizlik konusunda aşırı titiz",
+            "fastidious attention to detail｜ayrıntılarda titizlik",
+            "a fastidious eater｜yemek seçen kişi"
+        ],
+        "fam": [
+            "fastidiously (adv.)",
+            "fastidiousness (n.)"
+        ],
+        "syn": [
+            "meticulous",
+            "particular",
+            "fussy"
+        ],
+        "ant": [
+            "careless"
+        ],
+        "tip": "Olumlu ya da olumsuz olabilir: hem titiz ve özenli hem de aşırı eleştirel anlamına gelir.",
+        "cefr": "C2",
+        "topic": "daily",
+        "note": "",
+        "id": "fastidious",
+        "m": 15
+    },
+    {
+        "w": "hinterland",
+        "uk": "/ˈhɪntəlænd/",
+        "us": "/ˈhɪntərlænd/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "iç bölge; hinterland",
+                "en": "the inland area beyond a coast or major city"
+            }
+        ],
+        "ex": [
+            {
+                "en": "We drove into the hinterland and found quiet villages.",
+                "zh": "Arabayla iç bölgelere doğru ilerleyip birkaç huzurlu köy keşfettik."
+            },
+            {
+                "en": "Improved transport links between ports and their hinterlands can support regional trade and agricultural development.",
+                "zh": "Liman ile hinterlandı arasındaki ulaşım bağlantılarını iyileştirmek bölgesel ticareti ve tarımsal kalkınmayı destekleyebilir."
+            }
+        ],
+        "col": [
+            "rural hinterland｜kırsal hinterland",
+            "coastal hinterland｜kıyı hinterlandı",
+            "vast hinterland｜geniş hinterland"
+        ],
+        "fam": [],
+        "syn": [],
+        "ant": [],
+        "tip": "Genellikle bir limanın, kıyı bölgesinin veya büyük şehrin arkasındaki iç bölgeyi ifade eder.",
+        "cefr": "C2",
+        "topic": "travel",
+        "note": "",
+        "id": "hinterland",
+        "m": 15
+    },
+    {
+        "w": "continuance",
+        "uk": "/kənˈtɪnjuəns/",
+        "us": "/kənˈtɪnjuəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "devam; süreklilik",
+                "en": "The state of continuing or being kept in existence."
+            },
+            {
+                "pos": "n.",
+                "zh": "davanın ertelenmesi",
+                "en": "An official postponement of a court hearing or trial."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The club's continuance depends on help from local volunteers.",
+                "zh": "Kulübün faaliyetlerini sürdürüp sürdüremeyeceği yerel gönüllülerin yardımına bağlıdır."
+            },
+            {
+                "en": "The continuance of public funding is essential if rural libraries are to remain open.",
+                "zh": "Kırsal kütüphanelerin açık kalması için kamu finansmanı desteğinin sürmesi gerekir."
+            }
+        ],
+        "col": [
+            "continuance of support｜desteğin sürmesi",
+            "continued existence and continuance｜varlığını sürdürme ve devam",
+            "grant a continuance｜davanın ertelenmesine izin vermek"
+        ],
+        "fam": [
+            "continue (v.)",
+            "continuation (n.)",
+            "continuous (adj.)",
+            "continuity (n.)"
+        ],
+        "syn": [
+            "continuation"
+        ],
+        "ant": [
+            "discontinuance",
+            "cessation"
+        ],
+        "tip": "Resmî bir sözcük; hukuki anlamdaki “dava ertelemesi” çoğunlukla Amerikan İngilizcesinde kullanılır.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "continuance",
+        "m": 15
+    },
+    {
+        "w": "actuality",
+        "uk": "/ˌæktʃuˈæləti/",
+        "us": "/ˌæktʃuˈæləti/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "gerçek durum; gerçeklik",
+                "en": "What really exists or happens, rather than what is imagined."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The flat looked spacious, but in actuality it was tiny.",
+                "zh": "O daire geniş görünüyor, ama aslında çok küçük."
+            },
+            {
+                "en": "Although online services appear universally accessible, in actuality many rural communities still lack reliable internet connections.",
+                "zh": "Çevrimiçi hizmetler herkesin kullanımına açık görünse de gerçekte birçok kırsal topluluk hâlâ güvenilir internet bağlantısından yoksundur."
+            }
+        ],
+        "col": [
+            "in actuality｜aslında",
+            "turn into actuality｜gerçeğe dönüşmek"
+        ],
+        "fam": [
+            "actual (adj.)",
+            "actually (adv.)",
+            "actualise (v.)",
+            "actualisation (n.)"
+        ],
+        "syn": [
+            "reality"
+        ],
+        "ant": [
+            "fantasy"
+        ],
+        "tip": "in actuality daha resmîdir; günlük anlatımda genellikle actually kullanılır.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "actuality",
+        "m": 15
+    },
+    {
+        "w": "subliminal",
+        "uk": "/sʌbˈlɪmɪnəl/",
+        "us": "/sʌbˈlɪmənəl/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "bilinçaltı",
+                "en": "affecting your mind without you consciously noticing it"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The film used subliminal images that viewers barely noticed.",
+                "zh": "Film, izleyicilerin neredeyse fark etmediği bilinçaltına yönelik görüntüler kullandı."
+            },
+            {
+                "en": "Researchers continue to investigate whether subliminal cues can influence consumer choices under ordinary shopping conditions.",
+                "zh": "Araştırmacılar, günlük alışveriş ortamlarında bilinçaltı ipuçlarının tüketici seçimlerini etkileyip etkilemediğini hâlâ araştırıyor."
+            }
+        ],
+        "col": [
+            "subliminal message｜bilinçaltı mesajı",
+            "subliminal advertising｜bilinçaltı reklam",
+            "subliminal perception｜eşik altı algı"
+        ],
+        "fam": [
+            "subliminally (adv.)"
+        ],
+        "syn": [],
+        "ant": [],
+        "tip": "Bilinçli farkındalık eşiğinin altında olmayı ifade eder; genel olarak bilinçsiz davranış anlamına gelmez.",
+        "cefr": "C2",
+        "topic": "media",
+        "note": "",
+        "id": "subliminal",
+        "m": 15
+    },
+    {
+        "w": "deliverance",
+        "uk": "/dɪˈlɪvərəns/",
+        "us": "/dɪˈlɪvərəns/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "kurtuluş; kurtarma",
+                "en": "The act of being freed from danger, suffering, or oppression"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The rescue boat brought deliverance from the rising flood.",
+                "zh": "Kurtarma gemisi insanları yükselen sel tehdidinden kurtardı."
+            },
+            {
+                "en": "For isolated communities, the arrival of emergency supplies can represent deliverance from prolonged hunger and hardship.",
+                "zh": "Dış dünyadan kopmuş topluluklar için acil yardım malzemelerinin ulaşması, uzun süreli açlık ve sıkıntıdan kurtulmak anlamına gelebilir."
+            }
+        ],
+        "col": [
+            "deliverance from danger｜tehlikeden kurtulma",
+            "pray for deliverance｜kurtuluş için dua etmek",
+            "bring deliverance｜kurtuluş getirmek"
+        ],
+        "fam": [
+            "deliver (v.)",
+            "deliverer (n.)"
+        ],
+        "syn": [
+            "rescue",
+            "liberation"
+        ],
+        "ant": [
+            "captivity"
+        ],
+        "tip": "Daha resmî; edebî veya dinî bağlamlarda sık görülür; genellikle from ile kullanılır.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "deliverance",
+        "m": 15
+    },
+    {
+        "w": "excrement",
+        "uk": "/ˈekskrɪmənt/",
+        "us": "/ˈekskrɪmənt/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "dışkı; atık",
+                "en": "Solid waste passed out of a person's or animal's body."
+            }
+        ],
+        "ex": [
+            {
+                "en": "We found bird excrement on the garden bench.",
+                "zh": "Bahçe bankında kuş pisliği bulduk."
+            },
+            {
+                "en": "Untreated animal excrement can contaminate local water supplies and pose serious risks to public health.",
+                "zh": "İşlenmemiş hayvan gübresi yerel su kaynaklarını kirletebilir ve halk sağlığına ciddi zarar verebilir."
+            }
+        ],
+        "col": [
+            "animal excrement｜hayvan dışkısı",
+            "human excrement｜insan dışkısı",
+            "bird excrement｜kuş gübresi"
+        ],
+        "fam": [],
+        "syn": [
+            "faeces"
+        ],
+        "ant": [],
+        "tip": "Sayılamaz bir isim, üslubu resmîdir; günlük dilde genellikle poo kullanılır.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "excrement",
+        "m": 15
+    },
+    {
+        "w": "ruinous",
+        "uk": "/ˈruːɪnəs/",
+        "us": "/ˈruːɪnəs/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "yıkıcı; iflasa sürükleyen",
+                "en": "Causing severe damage, especially financial loss."
+            },
+            {
+                "pos": "adj.",
+                "zh": "harap; çökmüş",
+                "en": "Badly damaged and falling apart."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The repairs were so ruinous that we sold the house.",
+                "zh": "Onarım masrafları karşılayamayacağımız kadar yüksekti, bu yüzden evi satmak zorunda kaldık."
+            },
+            {
+                "en": "Prolonged drought can have ruinous consequences for farming communities that depend entirely on seasonal rainfall.",
+                "zh": "Tamamen mevsimsel yağışlara bağlı tarım toplulukları için uzun süreli kuraklık yıkıcı sonuçlar doğurabilir."
+            }
+        ],
+        "col": [
+            "ruinous costs｜katlanılmaz maliyet",
+            "ruinous consequences｜yıkıcı sonuçlar",
+            "financially ruinous｜finansal çöküşe yol açan"
+        ],
+        "fam": [
+            "ruin (v.)",
+            "ruin (n.)",
+            "ruined (adj.)",
+            "ruinously (adv.)"
+        ],
+        "syn": [
+            "disastrous",
+            "devastating"
+        ],
+        "ant": [],
+        "tip": "Genellikle ekonomik olarak karşılanamaz olmayı vurgular; yalnızca genel anlamda pahalı değildir.",
+        "cefr": "C2",
+        "topic": "economy",
+        "note": "",
+        "id": "ruinous",
+        "m": 15
+    },
+    {
+        "w": "sneer",
+        "uk": "/snɪə/",
+        "us": "/snɪr/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "alay etmek; küçümsemek",
+                "en": "show disrespect through an unkind smile or remark"
+            },
+            {
+                "pos": "n.",
+                "zh": "alay; alaycı ifade",
+                "en": "an unkind expression or remark showing disrespect"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Don't sneer at someone for asking a simple question.",
+                "zh": "Birisi basit bir soru sordu diye onunla alay etmeyin."
+            },
+            {
+                "en": "When colleagues sneer at unfamiliar ideas, employees may become less willing to suggest innovative solutions.",
+                "zh": "İş arkadaşları yabancı fikirlerle alay ettiğinde çalışanlar yenilikçi çözümler önermeye daha isteksiz olabilir."
+            }
+        ],
+        "col": [
+            "sneer at someone｜biriyle alay etmek",
+            "a contemptuous sneer｜küçümseyen alaycı gülüş",
+            "with a sneer｜alaycı bir tavırla"
+        ],
+        "fam": [
+            "sneering (adj.)",
+            "sneeringly (adv.)"
+        ],
+        "syn": [
+            "mock",
+            "scoff"
+        ],
+        "ant": [],
+        "tip": "Genellikle sneer at kullanılır; küçümsemeyi anlatır, sıradan bir gülümseme değildir.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "sneer",
+        "m": 15
+    },
+    {
+        "w": "epoch-making",
+        "uk": "/ˈiː.pɒkˌmeɪ.kɪŋ/",
+        "us": "/ˈep.əkˌmeɪ.kɪŋ/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "çığır açan",
+                "en": "So important that it begins a new historical period"
+            }
+        ],
+        "ex": [
+            {
+                "en": "We watched a documentary about that epoch-making scientific discovery.",
+                "zh": "O çığır açan bilimsel keşif hakkında bir belgesel izledik."
+            },
+            {
+                "en": "The development of printing was an epoch-making advance that transformed education and widened access to knowledge.",
+                "zh": "Matbaanın gelişimi çığır açan bir ilerlemeydi; eğitimi değiştirdi ve daha fazla insanın bilgiye erişmesini sağladı."
+            }
+        ],
+        "col": [
+            "an epoch-making discovery｜çığır açan keşif",
+            "an epoch-making invention｜çığır açan buluş",
+            "an epoch-making event｜çığır açan olay"
+        ],
+        "fam": [
+            "epoch (n.)"
+        ],
+        "syn": [
+            "historic",
+            "groundbreaking"
+        ],
+        "ant": [],
+        "tip": "Çok güçlü bir ifadedir; yeni bir çağ açmayı anlatır, genel anlamda önemli olmayı değil.",
+        "cefr": "C2",
+        "topic": "history",
+        "note": "",
+        "id": "epoch-making",
+        "m": 15
+    },
+    {
+        "w": "pliable",
+        "uk": "/ˈplaɪəbl/",
+        "us": "/ˈplaɪəbl/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "esnek; bükülebilir",
+                "en": "Easy to bend or shape without breaking."
+            },
+            {
+                "pos": "adj.",
+                "zh": "etkilenebilir; kolay yönlendirilebilir",
+                "en": "Easily influenced or controlled by other people."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Warm the clay until it becomes soft and pliable.",
+                "zh": "Kili yumuşayıp kolayca şekil alana kadar ısıtın."
+            },
+            {
+                "en": "Pliable materials allow designers to create lightweight products that can be folded for easier storage and transport.",
+                "zh": "Esnek malzemeler, tasarımcıların depolaması ve taşıması kolay katlanabilir hafif ürünler üretmesini sağlar."
+            }
+        ],
+        "col": [
+            "soft and pliable｜yumuşak ve bükülebilir",
+            "pliable materials｜esnek malzeme",
+            "keep something pliable｜bir şeyi esnek tutmak"
+        ],
+        "fam": [
+            "pliability (n.)",
+            "pliably (adv.)"
+        ],
+        "syn": [
+            "flexible",
+            "supple"
+        ],
+        "ant": [
+            "rigid",
+            "inflexible"
+        ],
+        "tip": "Malzemeler için esnek anlamına gelir; insanlar için genellikle kolayca yönlendirilebilir demektir.",
+        "cefr": "C2",
+        "topic": "science",
+        "note": "",
+        "id": "pliable",
+        "m": 15
+    },
+    {
+        "w": "pathos",
+        "uk": "/ˈpeɪθɒs/",
+        "us": "/ˈpeɪθɑːs/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "acıma uyandırma gücü; hüzün",
+                "en": "A quality that makes people feel pity or sadness."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The abandoned toy gave the photograph a quiet pathos.",
+                "zh": "Terk edilmiş oyuncak, fotoğrafa sessiz bir hüzün kattı."
+            },
+            {
+                "en": "The pathos of personal stories can make documentaries about social inequality more emotionally engaging.",
+                "zh": "Kişisel hikâyelerdeki acıma uyandıran güç, toplumsal eşitsizlikle ilgili belgeselleri daha etkileyici kılabilir."
+            }
+        ],
+        "col": [
+            "full of pathos｜hüzünle dolu",
+            "a sense of pathos｜bir acıma duygusu",
+            "humour and pathos｜mizah ve hüzün"
+        ],
+        "fam": [],
+        "syn": [
+            "poignancy"
+        ],
+        "ant": [],
+        "tip": "Genellikle sayılamaz; acıma veya üzüntü uyandıran duygusal gücü vurgular.",
+        "cefr": "C2",
+        "topic": "arts",
+        "note": "",
+        "id": "pathos",
+        "m": 15
+    },
+    {
+        "w": "meteoric",
+        "uk": "/ˌmiːtiˈɒrɪk/",
+        "us": "/ˌmiːtiˈɔːrɪk/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "hızlı ve çarpıcı",
+                "en": "Developing or becoming successful with remarkable speed"
+            },
+            {
+                "pos": "adj.",
+                "zh": "meteorla ilgili",
+                "en": "Relating to meteors"
+            }
+        ],
+        "ex": [
+            {
+                "en": "Her meteoric rise surprised everyone at the small theatre.",
+                "zh": "Hızla üne kavuşması küçük tiyatrodaki herkesi şaşırttı."
+            },
+            {
+                "en": "The meteoric growth of online shopping has transformed consumer habits and increased demand for delivery services.",
+                "zh": "Çevrimiçi alışverişin hızlı yükselişi tüketim alışkanlıklarını değiştirdi ve teslimat hizmetlerine olan talebi artırdı."
+            }
+        ],
+        "col": [
+            "a meteoric rise｜hızlı yükseliş",
+            "meteoric growth｜hızlı artış",
+            "meteoric success｜hızlı kazanılan başarı"
+        ],
+        "fam": [
+            "meteor (n.)",
+            "meteorically (adv.)"
+        ],
+        "syn": [
+            "rapid",
+            "spectacular"
+        ],
+        "ant": [
+            "gradual"
+        ],
+        "tip": "Genellikle rise ile kullanılır; hızlı yükselişi vurgular, illa kısa süreli olduğunu değil.",
+        "cefr": "C2",
+        "topic": "work",
+        "note": "",
+        "id": "meteoric",
+        "m": 15
+    },
+    {
+        "w": "mariner",
+        "uk": "/ˈmærɪnə/",
+        "us": "/ˈmærɪnər/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "denizci; gemici",
+                "en": "Someone who sails or works on a ship at sea."
+            }
+        ],
+        "ex": [
+            {
+                "en": "The experienced mariner guided our boat safely into harbour.",
+                "zh": "Deneyimli denizci gemimizi güvenle limana yönlendirdi."
+            },
+            {
+                "en": "Before modern navigation systems existed, mariners relied on stars and coastal landmarks to determine their position.",
+                "zh": "Modern navigasyon sistemlerinden önce denizciler konumlarını yıldızlara ve kıyıdaki işaretlere göre belirlerdi."
+            }
+        ],
+        "col": [
+            "an experienced mariner｜deneyimli denizci",
+            "a merchant mariner｜ticaret gemisi denizcisi",
+            "a master mariner｜belgeli açık deniz kaptanı"
+        ],
+        "fam": [
+            "marine (adj.)"
+        ],
+        "syn": [
+            "sailor",
+            "seafarer"
+        ],
+        "ant": [],
+        "tip": "sailor'dan daha resmîdir; denizcilik veya tarih bağlamlarında sık görülür.",
+        "cefr": "C2",
+        "topic": "travel",
+        "note": "",
+        "id": "mariner",
+        "m": 15
+    },
+    {
+        "w": "fatuous",
+        "uk": "/ˈfætʃ.u.əs/",
+        "us": "/ˈfætʃ.u.əs/",
+        "senses": [
+            {
+                "pos": "adj.",
+                "zh": "aptal ve kendini beğenmiş",
+                "en": "Foolish and unreasonable, often with misplaced confidence"
+            }
+        ],
+        "ex": [
+            {
+                "en": "His fatuous suggestion was to water plants with lemonade.",
+                "zh": "Kendini beğenmiş bir şekilde çiçekleri limonatayla sulamayı önerdi."
+            },
+            {
+                "en": "The fatuous assumption that technology alone can solve poverty ignores the importance of education and effective governance.",
+                "zh": "Yalnızca teknolojinin yoksulluğu çözebileceğine dair aptalca varsayım, eğitimin ve etkili yönetişimin önemini göz ardı ediyor."
+            }
+        ],
+        "col": [
+            "a fatuous remark｜aptalca sözler",
+            "a fatuous argument｜aptalca argüman",
+            "a fatuous assumption｜aptalca varsayım"
+        ],
+        "fam": [
+            "fatuously (adv.)",
+            "fatuousness (n.)"
+        ],
+        "syn": [
+            "foolish",
+            "inane",
+            "silly"
+        ],
+        "ant": [
+            "sensible"
+        ],
+        "tip": "Resmî ve aşağılayıcı; genellikle aptalca ve kendini beğenmiş sözleri veya fikirleri eleştirir.",
+        "cefr": "C2",
+        "topic": "thinking",
+        "note": "",
+        "id": "fatuous",
+        "m": 15
+    },
+    {
+        "w": "mien",
+        "uk": "/miːn/",
+        "us": "/miːn/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "tavır; yüz ifadesi",
+                "en": "A person's appearance or manner, especially showing mood or character."
+            }
+        ],
+        "ex": [
+            {
+                "en": "Her cheerful mien brightened the room as she entered.",
+                "zh": "O içeri girdiğinde neşeli ifadesi bütün odayı aydınlattı."
+            },
+            {
+                "en": "Despite his stern mien, the headteacher encouraged students to discuss their concerns openly and without fear.",
+                "zh": "Müdürün ciddi ifadesine rağmen öğrencileri endişelerini korkusuzca ve açıkça tartışmaya teşvik etti."
+            }
+        ],
+        "col": [
+            "a serious mien｜ciddi bir ifade",
+            "a cheerful mien｜neşeli bir ifade",
+            "a dignified mien｜ağırbaşlı tavır"
+        ],
+        "fam": [],
+        "syn": [
+            "demeanour",
+            "bearing"
+        ],
+        "ant": [],
+        "tip": "Resmî veya edebî bir sözcük; mean ile aynı sesle okunur ve yüz ifadesini ya da tavrı belirtir.",
+        "cefr": "C2",
+        "topic": "arts",
+        "note": "",
+        "id": "mien",
+        "m": 15
+    },
+    {
+        "w": "pharmaceutist",
+        "uk": "/ˌfɑːməˈsjuːtɪst/",
+        "us": "/ˌfɑːrməˈsuːtɪst/",
+        "senses": [
+            {
+                "pos": "n.",
+                "zh": "eczacı; eczaneci",
+                "en": "A professional qualified to prepare and supply medicines"
+            }
+        ],
+        "ex": [
+            {
+                "en": "The pharmaceutist carefully prepared the medicine for her patient.",
+                "zh": "Eczacı hastası için ilacı dikkatle hazırladı."
+            },
+            {
+                "en": "In historical accounts of healthcare, the pharmaceutist often appears as an important provider of medicines and practical advice.",
+                "zh": "Sağlık hizmetlerinin tarihsel anlatımlarında eczacılar genellikle ilaç ve pratik tavsiye sunan önemli kişiler olarak yer alır."
+            }
+        ],
+        "col": [
+            "a qualified pharmaceutist｜vasıflı eczacı",
+            "a practising pharmaceutist｜ruhsatlı eczacı"
+        ],
+        "fam": [
+            "pharmacy (n.)",
+            "pharmacist (n.)",
+            "pharmaceutical (adj.)"
+        ],
+        "syn": [
+            "pharmacist"
+        ],
+        "ant": [],
+        "tip": "Nadir ve eski bir sözcük; modern İngilizcede genellikle pharmacist kullanılır.",
+        "cefr": "C2",
+        "topic": "health",
+        "note": "",
+        "id": "pharmaceutist",
+        "m": 15
+    },
+    {
+        "w": "profess",
+        "uk": "/prəˈfes/",
+        "us": "/prəˈfes/",
+        "senses": [
+            {
+                "pos": "v.",
+                "zh": "iddia etmek; açıkça beyan etmek",
+                "en": "to openly claim a feeling or belief, sometimes without sincerity"
+            },
+            {
+                "pos": "v.",
+                "zh": "inanmak; inancını açıklamak",
+                "en": "to declare that you follow a particular religion"
+            }
+        ],
+        "ex": [
+            {
+                "en": "My cousins profess to love cooking but always order takeaway.",
+                "zh": "Kuzenlerim yemek yapmayı sevdiklerini söylüyor, ama hep dışarıdan sipariş veriyorlar."
+            },
+            {
+                "en": "Many companies profess a commitment to sustainability, yet their production methods continue to generate substantial waste.",
+                "zh": "Birçok işletme sürdürülebilirliğe bağlı olduğunu iddia ediyor, ancak üretim yöntemleri hâlâ büyük miktarda atık üretmeye devam ediyor."
+            }
+        ],
+        "col": [
+            "profess to know｜bildiğini iddia etmek",
+            "profess ignorance｜haberi olmadığını iddia etmek",
+            "profess a belief｜inancını açıkça ifade etmek",
+            "profess a religion｜bir dine inanmak"
+        ],
+        "fam": [
+            "professed (adj.)"
+        ],
+        "syn": [
+            "claim",
+            "declare"
+        ],
+        "ant": [],
+        "tip": "Resmî bir sözcük; profess to do genellikle iddianın doğru olmayabileceğini ima eder.",
+        "cefr": "C2",
+        "topic": "society",
+        "note": "",
+        "id": "profess",
+        "m": 15
+    }
+]
