@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../providers.dart';
 import '../theme.dart';
 import 'lesson.dart';
+import 'reading.dart';
+import 'shadowing.dart';
 import 'time_attack.dart';
 
 /// Practice hub: review, training, mistakes, listening, daily
@@ -166,6 +168,26 @@ class ReviewScreen extends ConsumerWidget {
           enabled: progress.learnedCount >= 5,
           onTap: () => Navigator.of(context).push(MaterialPageRoute(
               builder: (_) => const TimeAttackScreen())),
+        ),
+        _modeCard(
+          context,
+          icon: Icons.record_voice_over,
+          color: AppTheme.red,
+          title: 'Konuşma Pratiği',
+          subtitle: 'Cümleyi dinle, sesli tekrarla, skor al',
+          enabled: progress.learnedCount >= 3,
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(
+              builder: (_) => const ShadowingScreen())),
+        ),
+        _modeCard(
+          context,
+          icon: Icons.menu_book,
+          color: AppTheme.purple,
+          title: 'Mini Okuma',
+          subtitle: 'Örnek cümlelerden kısa paragraf',
+          enabled: true,
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(
+              builder: (_) => const ReadingScreen())),
         ),
         const SizedBox(height: 12),
         Center(

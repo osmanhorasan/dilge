@@ -10,6 +10,17 @@ import 'progress.dart';
 
 /// Daily reminder + periodic word notifications (lock-screen learning)
 /// + Android home-screen widget sync.
+/// Background isolate handler for notification actions.
+/// 'Biliyorum' grades the word as correct without opening the app.
+@pragma('vm:entry-point')
+Future<void> _onBgNotifResponse(NotificationResponse res) async {
+  if (res.actionId == 'bilge_know' &&
+      res.payload != null &&
+      res.payload!.isNotEmpty) {
+    await ProgressStore.applyBackgroundGrade(res.payload!, true);
+  }
+}
+
 class NotificationService {
   final _plugin = FlutterLocalNotificationsPlugin();
   bool _ready = false;
@@ -30,7 +41,9 @@ class NotificationService {
     const android = AndroidInitializationSettings('@mipmap/ic_launcher');
     const ios = DarwinInitializationSettings();
     await _plugin.initialize(
-        settings: const InitializationSettings(android: android, iOS: ios));
+      settings: const InitializationSettings(android: android, iOS: ios),
+      onDidReceiveBackgroundNotificationResponse: _onBgNotifResponse,
+    );
     if (_isAndroid) {
       await _plugin
           .resolvePlatformSpecificImplementation<
@@ -109,10 +122,18 @@ class NotificationService {
         id: 200 + i,
         title: pick.word,
         body: pick.zh,
+        payload: pick.id,
         scheduledDate: now.add(Duration(hours: (i + 1) * 2)),
         notificationDetails: const NotificationDetails(
           android: AndroidNotificationDetails(_channelWord, 'Kelime Düşüşü',
-              importance: Importance.low, showWhen: false),
+              importance: Importance.low,
+              showWhen: false,
+              actions: [
+                AndroidNotificationAction('bilge_know', 'Biliyorum ✓',
+                    showsUserInterface: false),
+                AndroidNotificationAction('bilge_open', 'Aç',
+                    showsUserInterface: true),
+              ]),
           iOS: DarwinNotificationDetails(),
         ),
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,

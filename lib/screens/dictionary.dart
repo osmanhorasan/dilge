@@ -289,9 +289,24 @@ class WordDetailScreen extends ConsumerStatefulWidget {
 class _WordDetailScreenState extends ConsumerState<WordDetailScreen> {
   final _boundary = GlobalKey();
   final _speech = SpeechToText();
+  late final TextEditingController _noteCtrl;
   bool _listening = false;
   String _heard = '';
   bool? _spokenOk;
+
+  @override
+  void initState() {
+    super.initState();
+    _noteCtrl = TextEditingController(
+        text: ref.read(progressProvider).notes[widget.entry.id] ?? '');
+  }
+
+  @override
+  void dispose() {
+    _noteCtrl.dispose();
+    _speech.stop();
+    super.dispose();
+  }
 
   WordEntry get w => widget.entry;
 
@@ -441,6 +456,23 @@ class _WordDetailScreenState extends ConsumerState<WordDetailScreen> {
                                 : AppTheme.textMuted))
                 : Text('Mikrofona dokun ve kelimeyi söyle'),
             onTap: _toggleListen,
+          ),
+        ),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(
+                horizontal: 16, vertical: 8),
+            child: TextField(
+              controller: _noteCtrl,
+              maxLines: 2,
+              decoration: const InputDecoration(
+                icon: Icon(Icons.edit_note),
+                hintText: 'Kendi notun (örn. nasıl hatırlıyorsun?)',
+                border: InputBorder.none,
+              ),
+              onChanged: (v) =>
+                  ref.read(progressProvider).setNote(w.id, v),
+            ),
           ),
         ),
         const SizedBox(height: 20),

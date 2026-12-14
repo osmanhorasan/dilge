@@ -1,7 +1,9 @@
 import 'dart:convert';
+import 'dart:ui' as ui;
 import 'package:file_picker/file_picker.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:share_plus/share_plus.dart';
 import '../progress.dart';
@@ -9,6 +11,7 @@ import '../providers.dart';
 import '../sfx.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'collection.dart';
 
 class ProfileScreen extends ConsumerWidget {
   const ProfileScreen({super.key});
@@ -153,6 +156,22 @@ class ProfileScreen extends ConsumerWidget {
           value: p.lightMode,
           onChanged: (v) => p.setLightMode(v),
         ),
+        ListTile(
+          leading: Icon(Icons.format_size, color: AppTheme.textMuted),
+          title: Text('Yazı boyutu'),
+          subtitle: Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: SegmentedButton<double>(
+              segments: const [
+                ButtonSegment(value: 0.85, label: Text('A')),
+                ButtonSegment(value: 1.0, label: Text('A+')),
+                ButtonSegment(value: 1.2, label: Text('A++')),
+              ],
+              selected: {p.fontScale},
+              onSelectionChanged: (s) => p.setFontScale(s.first),
+            ),
+          ),
+        ),
         const Divider(height: 1, indent: 16, endIndent: 16),
         ListTile(
           leading: Icon(Icons.music_note,
@@ -186,6 +205,47 @@ class ProfileScreen extends ConsumerWidget {
               color: AppTheme.textMuted),
           title: Text('Yedeği geri yükle'),
           onTap: () => _importProgress(context, ref),
+        ),
+          ]),
+        ),
+        const SizedBox(height: 12),
+        const SectionTitle('Paylaşım'),
+        Card(
+          child: Column(children: [
+        ListTile(
+          leading: Icon(Icons.collections_bookmark,
+              color: AppTheme.textMuted),
+          title: Text('Koleksiyon'),
+          subtitle: Text(
+              '${p.masteredCount} ustalaşmış / ${p.learnedCount} kart'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(
+              builder: (_) => const CollectionScreen())),
+        ),
+        const Divider(height: 1, indent: 16, endIndent: 16),
+        ListTile(
+          leading: Icon(Icons.local_fire_department,
+              color: AppTheme.textMuted),
+          title: Text('Seri kartını paylaş'),
+          subtitle: Text('🔥 ${p.streak} gün — görsel olarak paylaş'),
+          onTap: () => _shareStreak(context, p),
+        ),
+        const Divider(height: 1, indent: 16, endIndent: 16),
+        ListTile(
+          leading: Icon(Icons.handshake_outlined,
+              color: AppTheme.textMuted),
+          title: Text('Arkadaş kodu'),
+          subtitle: Text(p.friends.isEmpty
+              ? 'Kodunu paylaş, ligde yarışın'
+              : '${p.friends.length} arkadaş ligde'),
+          onTap: () => _friendDialog(context, p),
+        ),
+        const Divider(height: 1, indent: 16, endIndent: 16),
+        ListTile(
+          leading: Icon(Icons.favorite_border,
+              color: AppTheme.textMuted),
+          title: Text('Favori destesini paylaş'),
+          subtitle: Text('${p.favorites.length} kelime — kod ile gönder/al'),
+          onTap: () => _deckDialog(context, ref),
         ),
           ]),
         ),
@@ -317,6 +377,192 @@ class ProfileScreen extends ConsumerWidget {
       ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(content: Text('Dosya okunamadı')));
     }
+  }
+
+  Future<void> _shareStreak(
+      BuildContext context, ProgressStore p) async {
+    final key = GlobalKey();
+    await showDialog(
+      context: context,
+      builder: (ctx) => Dialog(
+        backgroundColor: Colors.transparent,
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          RepaintBoundary(key: key, child: _streakCard(p)),
+          const SizedBox(height: 14),
+          DuoButton(
+            color: AppTheme.blue,
+            onPressed: () async {
+              final boundary = key.currentContext!.findRenderObject()
+                  as RenderRepaintBoundary;
+              final img = await boundary.toImage(pixelRatio: 3);
+              final bytes =
+                  (await img.toByteData(format: ui.ImageByteFormat.png))!
+                      .buffer
+                      .asUint8List();
+              await SharePlus.instance.share(ShareParams(
+                files: [
+                  XFile.fromData(bytes,
+                      mimeType: 'image/png', name: 'bilge-seri.png')
+                ],
+                text: '🔥 ${p.streak} gün seri #Bilge',
+              ));
+            },
+            child: const Text('Paylaş',
+                style: TextStyle(
+                    color: Colors.white,
+                    fontWeight: FontWeight.w800,
+                    fontSize: 16)),
+          ),
+        ]),
+      ),
+    );
+  }
+
+  Widget _streakCard(ProgressStore p) => Container(
+        width: 300,
+        padding: const EdgeInsets.all(24),
+        decoration: BoxDecoration(
+          gradient: const LinearGradient(
+              colors: [Color(0xFF1B2233), Color(0xFF0E1621)],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight),
+          borderRadius: BorderRadius.circular(20),
+        ),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Image.asset('assets/icon/icon.png', width: 64, height: 64,
+              errorBuilder: (_, _, _) =>
+                  const Icon(Icons.public, size: 64)),
+          const SizedBox(height: 10),
+          const Text('Bilge',
+              style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800)),
+          const SizedBox(height: 14),
+          Text('🔥 ${p.streak} gün',
+              style: const TextStyle(
+                  color: Color(0xFFFF9600),
+                  fontSize: 34,
+                  fontWeight: FontWeight.w900)),
+          const SizedBox(height: 6),
+          Text(
+              '${p.xp} XP • ${p.masteredCount} ustalaşmış kelime • '
+              '${p.completedLevels} seviye',
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: Color(0xFF8FA3B0))),
+        ]),
+      );
+
+  /// Friend codes: `BG1F:name:weeklyXp` — backend-free league.
+  Future<void> _friendDialog(
+      BuildContext context, ProgressStore p) async {
+    final ctrl = TextEditingController();
+    final myCode = 'BG1F:Ben:${p.weekXp}';
+    await showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Arkadaş kodu'),
+        content: Column(mainAxisSize: MainAxisSize.min, children: [
+          SelectableText('Senin kodun:\n$myCode',
+              textAlign: TextAlign.center),
+          const SizedBox(height: 12),
+          TextField(
+            controller: ctrl,
+            decoration: const InputDecoration(
+                labelText: 'Arkadaşının kodu',
+                hintText: 'BG1F:İsim:123'),
+          ),
+        ]),
+        actions: [
+          TextButton(
+              onPressed: () async {
+                await SharePlus.instance.share(
+                    ShareParams(text: 'Bilge arkadaş kodum: $myCode'));
+              },
+              child: const Text('Kodumu paylaş')),
+          FilledButton(
+              onPressed: () {
+                final parts = ctrl.text.trim().split(':');
+                if (parts.length == 3 &&
+                    parts[0] == 'BG1F' &&
+                    int.tryParse(parts[2]) != null) {
+                  p.addFriend(parts[1], int.parse(parts[2]));
+                  Navigator.of(ctx).pop();
+                } else {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(
+                          content: Text('Kod anlaşılamadı')));
+                }
+              },
+              child: const Text('Ekle')),
+        ],
+      ),
+    );
+  }
+
+  /// Deck codes: `BG1D:id1,id2,...` — share a favorites deck.
+  Future<void> _deckDialog(
+      BuildContext context, WidgetRef ref) async {
+    final p = ref.read(progressProvider);
+    final ctrl = TextEditingController();
+    final myCode = 'BG1D:${p.favorites.join(',')}';
+    await showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Deste kodu'),
+        content: Column(mainAxisSize: MainAxisSize.min, children: [
+          if (p.favorites.isEmpty)
+            const Text('Favori desten boş — önce sözlükte ❤️ ekle')
+          else
+            SelectableText(
+                '${p.favorites.length} kelimelik kodun hazır',
+                textAlign: TextAlign.center),
+          const SizedBox(height: 12),
+          TextField(
+            controller: ctrl,
+            decoration: const InputDecoration(
+                labelText: 'Deste kodu', hintText: 'BG1D:...'),
+          ),
+        ]),
+        actions: [
+          TextButton(
+              onPressed: p.favorites.isEmpty
+                  ? null
+                  : () async {
+                      await SharePlus.instance.share(ShareParams(
+                          text: 'Bilge destem: $myCode'));
+                    },
+              child: const Text('Kodumu paylaş')),
+          FilledButton(
+              onPressed: () async {
+                final code = ctrl.text.trim();
+                if (!code.startsWith('BG1D:')) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(
+                          content: Text('Kod anlaşılamadı')));
+                  return;
+                }
+                final ds = ref.read(datasetReadyProvider).value!;
+                final ids = code.substring(5).split(',');
+                var added = 0;
+                for (final id in ids) {
+                  if (id.isNotEmpty &&
+                      (await ds.entryById(id)) != null) {
+                    p.favorites.add(id);
+                    added++;
+                  }
+                }
+                p.persistFavorites();
+                if (ctx.mounted) Navigator.of(ctx).pop();
+                if (context.mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                      content: Text('$added kelime favorilere eklendi')));
+                }
+              },
+              child: const Text('Al')),
+        ],
+      ),
+    );
   }
 
   Widget _statCard(

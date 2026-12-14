@@ -24,6 +24,11 @@ class BilgeApp extends ConsumerWidget {
       title: 'Bilge',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.themeFor(p.themeId, p.lightMode),
+      builder: (ctx, child) => MediaQuery(
+        data: MediaQuery.of(ctx)
+            .copyWith(textScaler: TextScaler.linear(p.fontScale)),
+        child: child!,
+      ),
       home: const Bootstrap(),
     );
   }

@@ -134,6 +134,9 @@ class ProgressStore extends ChangeNotifier {
   static const _kChallBest = 'challBest';
   static const _kTimeBest = 'timeBest';
   static const _kGoal = 'dailyGoalV';
+  static const _kNotes = 'notes';
+  static const _kFontScale = 'fontScale';
+  static const _kFriends = 'friends';
 
   late SharedPreferences _p;
 
@@ -162,6 +165,9 @@ class ProgressStore extends ChangeNotifier {
   int challengeBest = 0;
   int timeAttackBest = 0;
   final Set<String> favorites = {};
+  final Map<String, String> notes = {};
+  final List<String> friends = []; // "name|weeklyXp" paylaşım kodları
+  double fontScale = 1.0;
   String lastDay = '';
   String dailyXpDay = '';
 
@@ -173,6 +179,56 @@ class ProgressStore extends ChangeNotifier {
     dailyGoal = v;
     _p.setInt(_kGoal, v);
     notifyListeners();
+  }
+
+  void setNote(String id, String text) {
+    if (text.trim().isEmpty) {
+      notes.remove(id);
+    } else {
+      notes[id] = text.trim();
+    }
+    _p.setString(_kNotes, jsonEncode(notes));
+    notifyListeners();
+  }
+
+  void setFontScale(double v) {
+    fontScale = v;
+    _p.setDouble(_kFontScale, v);
+    notifyListeners();
+  }
+
+  void persistFavorites() {
+    _p.setStringList(_kFavs, favorites.toList());
+    notifyListeners();
+  }
+
+  void addFriend(String name, int weeklyXp) {
+    friends.removeWhere((f) => f.split('|').first == name);
+    friends.add('$name|$weeklyXp');
+    _p.setStringList(_kFriends, friends);
+    notifyListeners();
+  }
+
+  void removeFriend(String name) {
+    friends.removeWhere((f) => f.split('|').first == name);
+    _p.setStringList(_kFriends, friends);
+    notifyListeners();
+  }
+
+  /// Notification-action grading: runs in a background isolate where
+  /// no ProgressStore exists — updates the 'srs' pref directly.
+  static Future<void> applyBackgroundGrade(String id, bool ok) async {
+    final p = await SharedPreferences.getInstance();
+    final sr = p.getString(_kSrs);
+    final map = sr == null
+        ? <String, dynamic>{}
+        : Map<String, dynamic>.from(jsonDecode(sr) as Map);
+    final rec = map.containsKey(id)
+        ? SrsRecord.fromJson(Map<String, dynamic>.from(map[id] as Map))
+        : SrsRecord();
+    rec.grade(ok);
+    map[id] = rec.toJson();
+    await p.setString(_kSrs, jsonEncode(map));
   }
 
   Future<void> load() async {
@@ -202,6 +258,13 @@ class ProgressStore extends ChangeNotifier {
     timeAttackBest = _p.getInt(_kTimeBest) ?? 0;
     dailyGoal = _p.getInt(_kGoal) ?? 50;
     questsDay = _p.getString(_kQuestsDay) ?? '';
+    fontScale = _p.getDouble(_kFontScale) ?? 1.0;
+    friends.addAll(_p.getStringList(_kFriends) ?? const []);
+    final nt = _p.getString(_kNotes);
+    if (nt != null) {
+      (jsonDecode(nt) as Map<String, dynamic>)
+          .forEach((k, v) => notes[k] = '$v');
+    }
 
     final hist = _p.getString(_kXpHistory);
     if (hist != null) {
@@ -524,6 +587,8 @@ class ProgressStore extends ChangeNotifier {
         'freezes': streakFreezes,
         'placementDone': placementDone,
         'favs': favorites.toList(),
+        'notes': notes,
+        'friends': friends,
         'challBest': challengeBest,
         'timeBest': timeAttackBest,
         'onboarded': onboarded,
@@ -551,6 +616,13 @@ class ProgressStore extends ChangeNotifier {
     favorites
       ..clear()
       ..addAll((j['favs'] as List? ?? []).cast<String>());
+    notes
+      ..clear()
+      ..addAll((j['notes'] as Map? ?? {})
+          .map((k, v) => MapEntry('$k', '$v')));
+    friends
+      ..clear()
+      ..addAll((j['friends'] as List? ?? []).cast<String>());
     challengeBest = j['challBest'] ?? 0;
     timeAttackBest = j['timeBest'] ?? 0;
     onboarded = j['onboarded'] ?? false;
@@ -570,6 +642,8 @@ class ProgressStore extends ChangeNotifier {
     _p.setInt(_kTimeBest, timeAttackBest);
     _p.setBool(_kOnboarded, onboarded);
     _p.setStringList(_kFavs, favorites.toList());
+    _p.setString(_kNotes, jsonEncode(notes));
+    _p.setStringList(_kFriends, friends);
     _p.setString(_kXpHistory, jsonEncode(xpHistory));
     _p.setString(_kLevels,
         jsonEncode(levels.map((k, v) => MapEntry(k.toString(), v.toJson()))));
@@ -615,6 +689,11 @@ class ProgressStore extends ChangeNotifier {
       rows.add((n, weekly, false));
     }
     rows.add(('Sen', weekXp, true));
+    for (final f in friends) {
+      final parts = f.split('|');
+      final fxp = int.tryParse(parts.length > 1 ? parts[1] : '') ?? 0;
+      rows.add(('${parts.first} 🤝', fxp, false));
+    }
     rows.sort((a, b) => b.$2.compareTo(a.$2));
     return rows;
   }
