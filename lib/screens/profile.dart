@@ -179,7 +179,7 @@ class ProfileScreen extends ConsumerWidget {
               color: AppTheme.textMuted),
           title: Text('Seslendirmen'),
           subtitle: Text(
-              '${TtsService.voices[p.voiceId.clamp(0, TtsService.voices.length - 1)].$2} — ${TtsService.voices[p.voiceId.clamp(0, TtsService.voices.length - 1)].$3}'),
+              '${TtsService.genderLabels[p.voiceGender] ?? ''} — ${TtsService.ageLabels[p.voiceAge] ?? ''}'),
           onTap: () => _pickVoice(context, ref),
         ),
         ListTile(
@@ -296,39 +296,79 @@ class ProfileScreen extends ConsumerWidget {
     );
   }
 
-  /// Voice picker: 8 Kokoro personas with live preview.
+  /// Voice picker: gender x age grid with live preview.
   void _pickVoice(BuildContext context, WidgetRef ref) {
     final p = ref.read(progressProvider);
     final tts = ref.read(ttsProvider);
+    String gender = p.voiceGender;
+    String age = p.voiceAge;
     showDialog(
       context: context,
-      builder: (ctx) => SimpleDialog(
-        title: const Text('Seslendirmen seç'),
-        children: [
-          for (var i = 0; i < TtsService.voices.length; i++)
-            ListTile(
-              leading: Icon(Icons.person,
-                  color: p.voiceId == i
-                      ? AppTheme.green
-                      : AppTheme.textMuted),
-              title: Text(TtsService.voices[i].$2),
-              subtitle: Text(TtsService.voices[i].$3),
-              trailing: IconButton(
-                icon: const Icon(Icons.play_circle_outline,
-                    color: AppTheme.blue),
-                onPressed: () {
-                  tts.setVoice(i);
-                  tts.speak('Hello! Let\'s learn English together.');
-                },
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, setD) {
+          void apply({String? g, String? a}) {
+            if (g != null) gender = g;
+            if (a != null) age = a;
+            tts.setVoice(gender: gender, age: age);
+            setD(() {});
+          }
+
+          return SimpleDialog(
+            title: const Text('Seslendirmen'),
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                    horizontal: 24, vertical: 4),
+                child: SegmentedButton<String>(
+                  segments: [
+                    for (final g in TtsService.genders)
+                      ButtonSegment(
+                          value: g,
+                          label:
+                              Text(TtsService.genderLabels[g]!),
+                          icon: Icon(g == 'f'
+                              ? Icons.female
+                              : Icons.male)),
+                  ],
+                  selected: {gender},
+                  onSelectionChanged: (s) =>
+                      apply(g: s.first),
+                ),
               ),
-              selected: p.voiceId == i,
-              onTap: () {
-                p.setVoiceId(i);
-                tts.setVoice(i);
-                Navigator.of(ctx).pop();
-              },
-            ),
-        ],
+              for (final a in TtsService.ages)
+                ListTile(
+                  leading: Icon(
+                    a == 'child'
+                        ? Icons.child_care
+                        : a == 'young'
+                            ? Icons.face
+                            : a == 'adult'
+                                ? Icons.person
+                                : Icons.elderly,
+                    color: age == a
+                        ? AppTheme.green
+                        : AppTheme.textMuted,
+                  ),
+                  title: Text(TtsService.ageLabels[a]!),
+                  trailing: IconButton(
+                    icon: const Icon(
+                        Icons.play_circle_outline,
+                        color: AppTheme.blue),
+                    onPressed: () {
+                      apply(a: a);
+                      tts.speak(
+                          'Hello! Let\'s learn English together.');
+                    },
+                  ),
+                  selected: age == a,
+                  onTap: () {
+                    p.setVoice(gender: gender, age: a);
+                    Navigator.of(ctx).pop();
+                  },
+                ),
+            ],
+          );
+        },
       ),
     );
   }

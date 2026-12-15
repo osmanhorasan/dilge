@@ -80,7 +80,8 @@ flutter:
     - assets/data/
     - assets/data/entries/
     - assets/img/
-    - assets/tts/kokoro/
+    - assets/tts/pocket/
+    - assets/tts/pocket/refs/
     - assets/sfx/
     - assets/brand/
 
