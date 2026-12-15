@@ -344,7 +344,7 @@ class ProgressStore extends ChangeNotifier {
       ('correct25', '25 doğru cevap', 25, 25),
       ('lesson', '1 ders tamamla', 1, 20),
       ('lesson3', '3 ders tamamla', 3, 40),
-      ('xp30', '30 XP kazan', 30, 15),
+      ('xp30', '30 puan kazan', 30, 15),
       ('review', '5 kelime tekrar et', 5, 20),
       ('perfect', 'Hatasız ders bitir', 1, 30),
     ];
@@ -755,7 +755,7 @@ class ProgressStore extends ChangeNotifier {
           learnedCount >= 500),
       (const Achievement('master50', 'Bahçıvan', '50 kelimeyi ustalaştır'),
           masteredCount >= 50),
-      (const Achievement('xp1000', 'Şampiyon', '1000 toplam XP'), xp >= 1000),
+      (const Achievement('xp1000', 'Şampiyon', '1000 toplam puan'), xp >= 1000),
       (const Achievement('rich', 'Koleksiyoncu', '500 elmas biriktir'),
           gems >= 500),
     ];

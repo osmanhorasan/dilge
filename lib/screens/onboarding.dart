@@ -103,10 +103,10 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
         title: 'Günlük hedefin ne olsun?',
         child: Column(children: [
           for (final (label, xp) in [
-            ('Rahat — 30 XP', 30),
-            ('Normal — 50 XP', 50),
-            ('Ciddi — 100 XP', 100),
-            ('Yoğun — 200 XP', 200),
+            ('Rahat — 30 puan', 30),
+            ('Normal — 50 puan', 50),
+            ('Ciddi — 100 puan', 100),
+            ('Yoğun — 200 puan', 200),
           ])
             Padding(
               padding: const EdgeInsets.only(bottom: 10),

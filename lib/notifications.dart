@@ -87,7 +87,7 @@ class NotificationService {
       id: 300,
       title: 'Haftalık özetin 📊',
       body:
-          'Bu hafta ${p.weekXp} XP kazandın, ${p.learnedCount} kelime öğrendin. Devam!',
+          'Bu hafta ${p.weekXp} puan kazandın, ${p.learnedCount} kelime öğrendin. Devam!',
       scheduledDate: sun,
       notificationDetails: const NotificationDetails(
         android: AndroidNotificationDetails(_channelReminder,
@@ -172,7 +172,7 @@ class NotificationService {
       final w = words[Random().nextInt(words.length)];
       await HomeWidget.saveWidgetData('word', '${w.word} — ${w.zh}');
       await HomeWidget.saveWidgetData(
-          'stats', '${p.streak} gün seri • ${p.xp} XP • ${p.dueCount} tekrar');
+          'stats', '${p.streak} gün seri • ${p.xp} puan • ${p.dueCount} tekrar');
       await HomeWidget.updateWidget(androidName: 'WordWidgetProvider');
     } catch (_) {
       // widget not added — fine

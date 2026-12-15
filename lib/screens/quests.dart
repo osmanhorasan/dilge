@@ -45,7 +45,7 @@ class QuestsScreen extends ConsumerWidget {
         _shopTile(
           icon: Icons.electric_bolt,
           color: AppTheme.gold,
-          title: '2x XP Boost',
+          title: '2x Puan Desteği',
           subtitle: 'Sonraki dersin bitiş bonusu 2 katına çıkar',
           price: 30,
           onBuy: () => p.buyXpBoost(),
@@ -300,7 +300,7 @@ class QuestsScreen extends ConsumerWidget {
                   style: TextStyle(
                       fontWeight:
                           rows[i].$3 ? FontWeight.w800 : FontWeight.normal)),
-              trailing: Text('${rows[i].$2} XP',
+              trailing: Text('${rows[i].$2} puan',
                   style: TextStyle(color: AppTheme.textMuted)),
             ),
           ),

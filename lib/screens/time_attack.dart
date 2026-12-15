@@ -230,7 +230,7 @@ class _TimeAttackState extends ConsumerState<TimeAttackScreen> {
               else
                 Text('Rekor: $best',
                     style: TextStyle(color: AppTheme.textMuted)),
-              Text('+${_correct * 2} XP',
+              Text('+${_correct * 2} puan',
                   style: TextStyle(
                       color: AppTheme.gold,
                       fontWeight: FontWeight.w700)),

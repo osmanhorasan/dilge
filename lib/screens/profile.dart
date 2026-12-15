@@ -61,7 +61,7 @@ class ProfileScreen extends ConsumerWidget {
                     ),
                   ),
                   const SizedBox(height: 4),
-                  Text('${p.dailyXp} / $goal XP',
+                  Text('${p.dailyXp} / $goal puan',
                       style: TextStyle(color: AppTheme.textMuted)),
                 ]),
           ),
@@ -70,7 +70,7 @@ class ProfileScreen extends ConsumerWidget {
         Row(children: [
           _statCard(Icons.local_fire_department, 'Seri', '${p.streak} gün',
               AppTheme.orange),
-          _statCard(Icons.bolt, 'Toplam XP', '${p.xp}', AppTheme.gold),
+          _statCard(Icons.bolt, 'Toplam Puan', '${p.xp}', AppTheme.gold),
         ]),
         Row(children: [
           _statCard(Icons.flag, 'Seviye', '${p.completedLevels}',
@@ -85,7 +85,7 @@ class ProfileScreen extends ConsumerWidget {
             child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('Son 7 gün — XP',
+                  Text('Son 7 gün — puan',
                       style: TextStyle(fontWeight: FontWeight.bold)),
                   const SizedBox(height: 12),
                   SizedBox(height: 140, child: _XpChart(p: p)),
@@ -545,7 +545,7 @@ class ProfileScreen extends ConsumerWidget {
                   fontWeight: FontWeight.w900)),
           const SizedBox(height: 6),
           Text(
-              '${p.xp} XP • ${p.masteredCount} ustalaşmış kelime • '
+              '${p.xp} puan • ${p.masteredCount} ustalaşmış kelime • '
               '${p.completedLevels} seviye',
               textAlign: TextAlign.center,
               style: const TextStyle(color: Color(0xFF8FA3B0))),
@@ -861,7 +861,7 @@ class _XpChart extends StatelessWidget {
         barTouchData: BarTouchData(
           touchTooltipData: BarTouchTooltipData(
             getTooltipItem: (g, gi, r, ri) => BarTooltipItem(
-              '${r.toY.round()} XP',
+              '${r.toY.round()} puan',
               TextStyle(
                   color: Colors.white, fontWeight: FontWeight.bold),
             ),

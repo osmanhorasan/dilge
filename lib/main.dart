@@ -137,7 +137,7 @@ class _AppShellState extends ConsumerState<AppShell> {
         if (due > 0)
           'Bugün $due kelime tekrar bekliyor.'
         else
-          'Bugünkü hedefin ${p.dailyGoal} XP.',
+          'Bugünkü hedefin ${p.dailyGoal} puan.',
       ];
       await tts.speakTr(parts.join(' '));
     });

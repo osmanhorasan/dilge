@@ -50,7 +50,7 @@ class HomeScreen extends ConsumerWidget {
                 onTap: () {
                   final p = ref.read(progressProvider);
                   ref.read(ttsProvider).speakTr(
-                      'Merhaba! Serin ${p.streak} günde, toplam ${p.xp} XP\'n var. Harika gidiyorsun!');
+                      'Merhaba! Serin ${p.streak} günde, toplam ${p.xp} puanın var. Harika gidiyorsun!');
                 },
                 child: CircleAvatar(
                   radius: 16,

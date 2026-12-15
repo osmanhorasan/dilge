@@ -1117,7 +1117,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                         curve: Curves.easeOutBack),
             ]),
             const SizedBox(height: 16),
-            _resultChip(Icons.bolt, 'XP', '+$_xpGained', Colors.amber),
+            _resultChip(Icons.bolt, 'Puan', '+$_xpGained', Colors.amber),
             _resultChip(Icons.gps_fixed, 'Doğruluk', '%$acc', Colors.blue),
             _resultChip(Icons.check_circle, 'Doğru',
                 '$_correctCount/$_answeredCount', Colors.green),
