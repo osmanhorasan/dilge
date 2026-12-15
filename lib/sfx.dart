@@ -17,8 +17,6 @@ class Sfx {
   static const twinkle = 'twinkle';
   static const splashDoor = 'splash-door';
   static const splashBurst = 'splash-burst';
-  static const voiceHello = 'voice-galaxy-hello';
-  static const voiceLit = 'voice-galaxy-lit';
 
   static const ambienceFiles = {
     'rain': 'amb-rain',

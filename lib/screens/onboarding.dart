@@ -26,7 +26,8 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      ref.read(sfxProvider).play(Sfx.voiceHello);
+      ref.read(ttsProvider).speakTr(
+          'Bilge\'ye hoş geldin! İngilizce kelime yolculuğuna hazır mısın?');
     });
   }
 

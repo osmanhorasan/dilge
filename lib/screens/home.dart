@@ -4,7 +4,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../dataset.dart';
 import '../progress.dart';
 import '../providers.dart';
-import '../sfx.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'lesson.dart';
@@ -49,7 +48,9 @@ class HomeScreen extends ConsumerWidget {
             title: Row(children: [
               GestureDetector(
                 onTap: () {
-                  ref.read(sfxProvider).play(Sfx.voiceLit);
+                  final p = ref.read(progressProvider);
+                  ref.read(ttsProvider).speakTr(
+                      'Merhaba! Serin ${p.streak} günde, toplam ${p.xp} XP\'n var. Harika gidiyorsun!');
                 },
                 child: CircleAvatar(
                   radius: 16,
