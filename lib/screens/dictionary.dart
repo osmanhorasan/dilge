@@ -491,6 +491,12 @@ class _WordDetailScreenState extends ConsumerState<WordDetailScreen> {
                       style:
                           TextStyle(fontWeight: FontWeight.w600)),
                   subtitle: Text(w.senses[i].en),
+                  trailing: IconButton(
+                      icon: Icon(Icons.volume_up,
+                          size: 20, color: AppTheme.green),
+                      tooltip: 'Türkçe dinle',
+                      onPressed: () =>
+                          tts.speakTr(w.senses[i].zh)),
                 ),
               ],
             ]),
@@ -506,10 +512,19 @@ class _WordDetailScreenState extends ConsumerState<WordDetailScreen> {
                   dense: true,
                   title: Text(w.ex[i].en),
                   subtitle: Text(w.ex[i].zh),
-                  trailing: IconButton(
-                      icon: Icon(Icons.volume_up,
-                          size: 20, color: AppTheme.blue),
-                      onPressed: () => tts.speakExample(w, i)),
+                  trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+                    IconButton(
+                        icon: Icon(Icons.volume_up,
+                            size: 20, color: AppTheme.blue),
+                        tooltip: 'İngilizce dinle',
+                        onPressed: () => tts.speakExample(w, i)),
+                    IconButton(
+                        icon: Icon(Icons.volume_up,
+                            size: 20, color: AppTheme.green),
+                        tooltip: 'Türkçe dinle',
+                        onPressed: () =>
+                            tts.speakTr(w.ex[i].zh)),
+                  ]),
                 ),
               ],
             ]),
