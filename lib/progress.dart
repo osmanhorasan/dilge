@@ -140,6 +140,7 @@ class ProgressStore extends ChangeNotifier {
   static const _kVoiceId = 'voiceId';
   static const _kVoiceGender = 'voiceGender';
   static const _kVoiceAge = 'voiceAge';
+  static const _kOnlineVoice = 'onlineVoice';
 
   late SharedPreferences _p;
 
@@ -167,6 +168,7 @@ class ProgressStore extends ChangeNotifier {
   int voiceId = 0; // eski kokoro seçici (migrasyon için okunur)
   String voiceGender = 'f'; // 'f' | 'm'
   String voiceAge = 'adult'; // 'child' | 'young' | 'adult' | 'elder'
+  bool onlineVoice = true; // Edge-TTS HQ motor (internet gerekir)
   String challengeDay = '';
   int challengeBest = 0;
   int timeAttackBest = 0;
@@ -208,6 +210,12 @@ class ProgressStore extends ChangeNotifier {
     if (age != null) voiceAge = age;
     _p.setString(_kVoiceGender, voiceGender);
     _p.setString(_kVoiceAge, voiceAge);
+    notifyListeners();
+  }
+
+  void setOnlineVoice(bool v) {
+    onlineVoice = v;
+    _p.setBool(_kOnlineVoice, v);
     notifyListeners();
   }
 
@@ -284,6 +292,7 @@ class ProgressStore extends ChangeNotifier {
         (voiceId >= 5 ? 'm' : 'f');
     voiceAge = _p.getString(_kVoiceAge) ??
         (const [1, 4].contains(voiceId) ? 'young' : 'adult');
+    onlineVoice = _p.getBool(_kOnlineVoice) ?? true;
     friends.addAll(_p.getStringList(_kFriends) ?? const []);
     final nt = _p.getString(_kNotes);
     if (nt != null) {

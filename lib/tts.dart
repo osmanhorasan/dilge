@@ -8,6 +8,7 @@ import 'package:flutter_tts/flutter_tts.dart';
 import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as sherpa;
+import 'edge_tts.dart';
 import 'models.dart';
 
 /// Speech service: on-device Pocket TTS via sherpa-onnx (MIT, Kyutai).
@@ -40,6 +41,7 @@ class TtsService {
 
   String _gender = 'f';
   String _age = 'adult';
+  bool onlineVoice = true; // Edge-TTS when network available
   String get gender => _gender;
   String get age => _age;
 
@@ -73,9 +75,9 @@ class TtsService {
             pocket: sherpa.OfflineTtsPocketModelConfig(
               lmFlow: '$modelDir/lm_flow.int8.onnx',
               lmMain: '$modelDir/lm_main.int8.onnx',
-              encoder: '$modelDir/encoder.onnx',
+              encoder: '$modelDir/encoder.int8.onnx',
               decoder: '$modelDir/decoder.int8.onnx',
-              textConditioner: '$modelDir/text_conditioner.onnx',
+              textConditioner: '$modelDir/text_conditioner.int8.onnx',
               vocabJson: '$modelDir/vocab.json',
               tokenScoresJson: '$modelDir/token_scores.json',
             ),
@@ -92,7 +94,7 @@ class TtsService {
   /// sherpa-onnx needs real file paths — copy bundled model assets
   /// to app storage once (marker file skips re-copies).
   Future<void> _copyModelAssets(String dest) async {
-    final marker = File('$dest/.copied');
+    final marker = File('$dest/.copied_pocket_int8');
     if (marker.existsSync()) return;
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     for (final key in manifest.listAssets()) {
@@ -105,6 +107,11 @@ class TtsService {
         await out.writeAsBytes(
             data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
       }
+    }
+    // Drop superseded fp32 variants from earlier installs.
+    for (final f in ['encoder.onnx', 'text_conditioner.onnx']) {
+      final old = File('$dest/$f');
+      if (old.existsSync()) old.deleteSync();
     }
     await marker.create(recursive: true);
   }
@@ -154,6 +161,35 @@ class TtsService {
     if (age != null && ages.contains(age)) _age = age;
   }
 
+  /// Online (Edge-TTS) voice + prosody per persona.
+  static const Map<String, (String, String, String)> _edgeVoices = {
+    'child_f': ('en-US-AnaNeural', '+0Hz', '+0%'),
+    'child_m': ('en-US-GuyNeural', '+80Hz', '+0%'),
+    'young_f': ('en-GB-LibbyNeural', '+0Hz', '+0%'),
+    'young_m': ('en-GB-RyanNeural', '+0Hz', '+0%'),
+    'adult_f': ('en-US-AriaNeural', '+0Hz', '+0%'),
+    'adult_m': ('en-US-ChristopherNeural', '+0Hz', '+0%'),
+    'elder_f': ('en-GB-SoniaNeural', '-30Hz', '-15%'),
+    'elder_m': ('en-US-DavisNeural', '-40Hz', '-15%'),
+  };
+
+  /// Turkish online voices (meanings, dialogs).
+  String get _trVoice =>
+      _gender == 'm' ? 'tr-TR-AhmetNeural' : 'tr-TR-EmelNeural';
+
+  /// Turkish text — Edge voice online, system TTS offline.
+  Future<void> speakTr(String text) async {
+    final t = text.trim();
+    if (t.isEmpty) return;
+    if (onlineVoice) {
+      final mp3 = await EdgeTts.synthesize(t, voice: _trVoice);
+      if (mp3 != null) return _playBytes(mp3, 'tr_${t.hashCode}');
+    }
+    await _fallback.setLanguage('tr-TR');
+    await _fallback.speak(t);
+    await _fallback.setLanguage(british ? 'en-GB' : 'en-US');
+  }
+
   /// Word pronunciation — generated and cached per word+persona.
   Future<void> speakWord(WordEntry w) =>
       _speak(w.w, cacheKey: 'w_${w.id}');
@@ -166,17 +202,42 @@ class TtsService {
   /// Arbitrary text (collocations, options, dialogs).
   Future<void> speak(String text) => _speak(text);
 
+  Future<void> _playBytes(Uint8List bytes, String key) async {
+    final dir = await getTemporaryDirectory();
+    final file = File('${dir.path}/tts_${key}_$persona.mp3');
+    await file.writeAsBytes(bytes, flush: true);
+    await _player.setFilePath(file.path);
+    unawaited(_player.play());
+  }
+
   Future<void> _speak(String text, {String? cacheKey}) async {
     final t = text.trim();
     if (t.isEmpty) return;
-    if (!_ready || _tts == null) {
-      await _fallback.speak(t);
-      return;
-    }
     try {
       final dir = await getTemporaryDirectory();
-      final file = File(
-          '${dir.path}/tts_${cacheKey ?? t.hashCode}_$persona.wav');
+      final key = '${dir.path}/tts_${cacheKey ?? t.hashCode}_$persona';
+      final mp3 = File('$key.mp3');
+      if (mp3.existsSync()) {
+        await _player.setFilePath(mp3.path);
+        unawaited(_player.play());
+        return;
+      }
+      // Online HQ engine first.
+      if (onlineVoice) {
+        final v = _edgeVoices[persona];
+        final bytes = await EdgeTts.synthesize(t,
+            voice: v?.$1 ?? 'en-US-AriaNeural',
+            pitch: v?.$2 ?? '+0Hz',
+            rate: v?.$3 ?? '+0%');
+        if (bytes != null) {
+          return await _playBytes(bytes, '${cacheKey ?? t.hashCode}');
+        }
+      }
+      if (!_ready || _tts == null) {
+        await _fallback.speak(t);
+        return;
+      }
+      final file = File('$key.wav');
       if (!file.existsSync()) {
         final ref = await _refSamples();
         if (ref == null) {

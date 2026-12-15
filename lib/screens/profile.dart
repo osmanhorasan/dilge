@@ -182,6 +182,19 @@ class ProfileScreen extends ConsumerWidget {
               '${TtsService.genderLabels[p.voiceGender] ?? ''} — ${TtsService.ageLabels[p.voiceAge] ?? ''}'),
           onTap: () => _pickVoice(context, ref),
         ),
+        SwitchListTile(
+          secondary: Icon(Icons.graphic_eq,
+              color: AppTheme.textMuted),
+          title: Text('Yüksek kalite ses'),
+          subtitle: Text(p.onlineVoice
+              ? 'Açık — internetle stüdyo kalitesi'
+              : 'Kapalı — tamamen offline ses'),
+          value: p.onlineVoice,
+          onChanged: (v) {
+            p.setOnlineVoice(v);
+            ref.read(ttsProvider).onlineVoice = v;
+          },
+        ),
         ListTile(
           leading: Icon(Icons.music_note,
               color: AppTheme.textMuted),

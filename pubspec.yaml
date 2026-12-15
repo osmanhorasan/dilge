@@ -51,6 +51,8 @@ dependencies:
   file_picker: 13.6.3
   sherpa_onnx: ^2.0.4
   path_provider: ^2.1.6
+  crypto: ^3.0.8
+  edge_tts: ^0.1.5
 
 dev_dependencies:
   flutter_test:
