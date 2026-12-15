@@ -86,6 +86,7 @@ class Bootstrap extends ConsumerWidget {
     ref.read(ttsProvider).init();
     _syncBackground(ref);
     final p = ref.read(progressProvider);
+    ref.read(ttsProvider).setVoice(p.voiceId);
     if (!p.onboarded) {
       return const OnboardingScreen();
     }

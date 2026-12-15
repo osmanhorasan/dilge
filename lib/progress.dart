@@ -137,6 +137,7 @@ class ProgressStore extends ChangeNotifier {
   static const _kNotes = 'notes';
   static const _kFontScale = 'fontScale';
   static const _kFriends = 'friends';
+  static const _kVoiceId = 'voiceId';
 
   late SharedPreferences _p;
 
@@ -161,6 +162,7 @@ class ProgressStore extends ChangeNotifier {
   bool lightMode = false;
   bool onboarded = false;
   bool overlayOn = false;
+  int voiceId = 0; // TtsService.voices indexi
   String challengeDay = '';
   int challengeBest = 0;
   int timeAttackBest = 0;
@@ -188,6 +190,12 @@ class ProgressStore extends ChangeNotifier {
       notes[id] = text.trim();
     }
     _p.setString(_kNotes, jsonEncode(notes));
+    notifyListeners();
+  }
+
+  void setVoiceId(int v) {
+    voiceId = v;
+    _p.setInt(_kVoiceId, v);
     notifyListeners();
   }
 
@@ -259,6 +267,7 @@ class ProgressStore extends ChangeNotifier {
     dailyGoal = _p.getInt(_kGoal) ?? 50;
     questsDay = _p.getString(_kQuestsDay) ?? '';
     fontScale = _p.getDouble(_kFontScale) ?? 1.0;
+    voiceId = _p.getInt(_kVoiceId) ?? 0;
     friends.addAll(_p.getStringList(_kFriends) ?? const []);
     final nt = _p.getString(_kNotes);
     if (nt != null) {

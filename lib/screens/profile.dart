@@ -10,6 +10,7 @@ import '../progress.dart';
 import '../providers.dart';
 import '../sfx.dart';
 import '../theme.dart';
+import '../tts.dart';
 import '../widgets.dart';
 import 'collection.dart';
 
@@ -174,6 +175,14 @@ class ProfileScreen extends ConsumerWidget {
         ),
         const Divider(height: 1, indent: 16, endIndent: 16),
         ListTile(
+          leading: Icon(Icons.record_voice_over,
+              color: AppTheme.textMuted),
+          title: Text('Seslendirmen'),
+          subtitle: Text(
+              '${TtsService.voices[p.voiceId.clamp(0, TtsService.voices.length - 1)].$2} — ${TtsService.voices[p.voiceId.clamp(0, TtsService.voices.length - 1)].$3}'),
+          onTap: () => _pickVoice(context, ref),
+        ),
+        ListTile(
           leading: Icon(Icons.music_note,
               color: AppTheme.textMuted),
           title: Text('Ortam sesi (odak)'),
@@ -284,6 +293,43 @@ class ProfileScreen extends ConsumerWidget {
           ]),
         ),
       ]),
+    );
+  }
+
+  /// Voice picker: 8 Kokoro personas with live preview.
+  void _pickVoice(BuildContext context, WidgetRef ref) {
+    final p = ref.read(progressProvider);
+    final tts = ref.read(ttsProvider);
+    showDialog(
+      context: context,
+      builder: (ctx) => SimpleDialog(
+        title: const Text('Seslendirmen seç'),
+        children: [
+          for (var i = 0; i < TtsService.voices.length; i++)
+            ListTile(
+              leading: Icon(Icons.person,
+                  color: p.voiceId == i
+                      ? AppTheme.green
+                      : AppTheme.textMuted),
+              title: Text(TtsService.voices[i].$2),
+              subtitle: Text(TtsService.voices[i].$3),
+              trailing: IconButton(
+                icon: const Icon(Icons.play_circle_outline,
+                    color: AppTheme.blue),
+                onPressed: () {
+                  tts.setVoice(i);
+                  tts.speak('Hello! Let\'s learn English together.');
+                },
+              ),
+              selected: p.voiceId == i,
+              onTap: () {
+                p.setVoiceId(i);
+                tts.setVoice(i);
+                Navigator.of(ctx).pop();
+              },
+            ),
+        ],
+      ),
     );
   }
 
