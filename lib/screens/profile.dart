@@ -284,14 +284,16 @@ class ProfileScreen extends ConsumerWidget {
             applicationName: 'Bilge',
             applicationVersion: '1.0.0',
             children: const [
-              Text(
-                  'Bu uygulama "Word Atlas (Türkçe)" veri kümesini kullanır. '
-                  'Veri kümesi CC BY 4.0 lisansı ile lisanslanmıştır: '
-                  'paylaşabilir ve uyarlayabilirsiniz; atıf vermek zorunludur.'),
+              Text('Kelime veri kümesi, illüstrasyonlar ve ses '
+                  'efektleri: Word Atlas contributors — CC BY 4.0 '
+                  '(creativecommons.org/licenses/by/4.0). '
+                  'İçerik bu uygulama için Türkçeye çevrilmiş ve '
+                  'düzenlenmiştir.'),
               SizedBox(height: 12),
               Text(
-                  'Yazı tipi: Nunito (SIL OFL). İkonlar: Material Icons '
-                  '(Apache-2.0).'),
+                  'Ses motoru: Pocket TTS (MIT) + sherpa-onnx '
+                  '(Apache-2.0). Yazı tipi: Nunito (SIL OFL 1.1). '
+                  'İkonlar: Material Icons (Apache-2.0).'),
             ],
           ),
         ),

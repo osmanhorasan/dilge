@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 /// Design system. Accent colors are fixed; neutrals + primary switch
 /// per palette (theme packs) and brightness (light/dark).
@@ -69,7 +68,7 @@ class AppTheme {
     final base = ThemeData(
         brightness: lightMode ? Brightness.light : Brightness.dark,
         useMaterial3: true);
-    final text = GoogleFonts.nunitoTextTheme(base.textTheme);
+    final text = base.textTheme.apply(fontFamily: 'Nunito');
     return base.copyWith(
       scaffoldBackgroundColor: bg,
       colorScheme: (lightMode
