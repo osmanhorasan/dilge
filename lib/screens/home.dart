@@ -47,11 +47,7 @@ class HomeScreen extends ConsumerWidget {
             pinned: true,
             title: Row(children: [
               GestureDetector(
-                onTap: () {
-                  final p = ref.read(progressProvider);
-                  ref.read(ttsProvider).speakTr(
-                      'Merhaba! Serin ${p.streak} günde, toplam ${p.xp} puanın var. Harika gidiyorsun!');
-                },
+                onTap: () {},
                 child: CircleAvatar(
                   radius: 16,
                   backgroundColor: AppTheme.surfaceAlt,

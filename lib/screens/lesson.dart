@@ -189,11 +189,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     }
     _stars = stars;
     _confetti.play();
-    if (perfect) {
-      ref.read(ttsProvider).speak('Perfect! Amazing job!');
-    } else {
-      ref.read(sfxProvider).play(Sfx.complete);
-    }
+    ref.read(sfxProvider).play(Sfx.complete);
     if (widget.challenge) {
       progress.saveChallengeScore(_correctCount * 10);
     }

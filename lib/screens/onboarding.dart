@@ -22,15 +22,6 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
   String _ambience = '';
   bool _notif = true;
 
-  @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      ref.read(ttsProvider).speakTr(
-          'Bilge\'ye hoş geldin! İngilizce kelime yolculuğuna hazır mısın?');
-    });
-  }
-
   void _finish() async {
     final p = ref.read(progressProvider);
     p.setDailyGoal(_goal);

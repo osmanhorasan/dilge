@@ -124,23 +124,6 @@ class _AppShellState extends ConsumerState<AppShell> {
   @override
   void initState() {
     super.initState();
-    // Turkish spoken greeting with today's data — once per launch.
-    WidgetsBinding.instance.addPostFrameCallback((_) async {
-      final p = ref.read(progressProvider);
-      if (!p.sfxOn) return;
-      await Future.delayed(const Duration(milliseconds: 900));
-      final tts = ref.read(ttsProvider);
-      final due = p.dueCount;
-      final parts = [
-        'Bilge\'ye hoş geldin!',
-        if (p.streak > 1) 'Serin ${p.streak} günde.',
-        if (due > 0)
-          'Bugün $due kelime tekrar bekliyor.'
-        else
-          'Bugünkü hedefin ${p.dailyGoal} puan.',
-      ];
-      await tts.speakTr(parts.join(' '));
-    });
   }
 
   @override
