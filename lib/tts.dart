@@ -23,18 +23,18 @@ class TtsService {
     await _tts.setLanguage(british ? 'en-GB' : 'en-US');
   }
 
-  /// Word pronunciation: assets/audio/{uk|us}/{id}.mp3
+  /// Word pronunciation: assets/audio/{uk|us}/{id}.ogg
   Future<void> speakWord(WordEntry w) async {
     final dir = _british ? 'uk' : 'us';
-    await _play('assets/audio/$dir/${w.id}.mp3', fallback: () => _speak(w.w));
+    await _play('assets/audio/$dir/${w.id}.ogg', fallback: () => _speak(w.w));
   }
 
-  /// Example sentence audio. index 0 -> ex/{id}.mp3, index 1 -> ex2/{id}.mp3
+  /// Example sentence audio. index 0 -> ex/{id}.ogg, index 1 -> ex2/{id}.ogg
   /// (ex2 only exists when media bitmask bit 16 is set).
   Future<void> speakExample(WordEntry w, int index) async {
     final path = index == 0
-        ? 'assets/audio/ex/${w.id}.mp3'
-        : 'assets/audio/ex2/${w.id}.mp3';
+        ? 'assets/audio/ex/${w.id}.ogg'
+        : 'assets/audio/ex2/${w.id}.ogg';
     final text = index < w.ex.length ? w.ex[index].en : '';
     if (index == 1 && (w.m & 16) == 0) {
       // no recorded ex2 — read it with TTS instead
