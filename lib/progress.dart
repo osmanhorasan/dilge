@@ -138,9 +138,6 @@ class ProgressStore extends ChangeNotifier {
   static const _kFontScale = 'fontScale';
   static const _kFriends = 'friends';
   static const _kVoiceId = 'voiceId';
-  static const _kVoiceGender = 'voiceGender';
-  static const _kVoiceAge = 'voiceAge';
-  static const _kOnlineVoice = 'onlineVoice';
 
   late SharedPreferences _p;
 
@@ -165,10 +162,7 @@ class ProgressStore extends ChangeNotifier {
   bool lightMode = false;
   bool onboarded = false;
   bool overlayOn = false;
-  int voiceId = 0; // eski kokoro seçici (migrasyon için okunur)
-  String voiceGender = 'f'; // 'f' | 'm'
-  String voiceAge = 'adult'; // 'child' | 'young' | 'adult' | 'elder'
-  bool onlineVoice = true; // Edge-TTS HQ motor (internet gerekir)
+  int voiceId = 0; // eski seçici (migrasyon için okunur)
   String challengeDay = '';
   int challengeBest = 0;
   int timeAttackBest = 0;
@@ -205,19 +199,6 @@ class ProgressStore extends ChangeNotifier {
     notifyListeners();
   }
 
-  void setVoice({String? gender, String? age}) {
-    if (gender != null) voiceGender = gender;
-    if (age != null) voiceAge = age;
-    _p.setString(_kVoiceGender, voiceGender);
-    _p.setString(_kVoiceAge, voiceAge);
-    notifyListeners();
-  }
-
-  void setOnlineVoice(bool v) {
-    onlineVoice = v;
-    _p.setBool(_kOnlineVoice, v);
-    notifyListeners();
-  }
 
   void setFontScale(double v) {
     fontScale = v;
@@ -288,11 +269,6 @@ class ProgressStore extends ChangeNotifier {
     questsDay = _p.getString(_kQuestsDay) ?? '';
     fontScale = _p.getDouble(_kFontScale) ?? 1.0;
     voiceId = _p.getInt(_kVoiceId) ?? 0;
-    voiceGender = _p.getString(_kVoiceGender) ??
-        (voiceId >= 5 ? 'm' : 'f');
-    voiceAge = _p.getString(_kVoiceAge) ??
-        (const [1, 4].contains(voiceId) ? 'young' : 'adult');
-    onlineVoice = _p.getBool(_kOnlineVoice) ?? true;
     friends.addAll(_p.getStringList(_kFriends) ?? const []);
     final nt = _p.getString(_kNotes);
     if (nt != null) {

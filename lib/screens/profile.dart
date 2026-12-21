@@ -10,7 +10,6 @@ import '../progress.dart';
 import '../providers.dart';
 import '../sfx.dart';
 import '../theme.dart';
-import '../tts.dart';
 import '../widgets.dart';
 import 'collection.dart';
 
@@ -175,27 +174,6 @@ class ProfileScreen extends ConsumerWidget {
         ),
         const Divider(height: 1, indent: 16, endIndent: 16),
         ListTile(
-          leading: Icon(Icons.record_voice_over,
-              color: AppTheme.textMuted),
-          title: Text('Seslendirmen'),
-          subtitle: Text(
-              '${TtsService.genderLabels[p.voiceGender] ?? ''} — ${TtsService.ageLabels[p.voiceAge] ?? ''}'),
-          onTap: () => _pickVoice(context, ref),
-        ),
-        SwitchListTile(
-          secondary: Icon(Icons.graphic_eq,
-              color: AppTheme.textMuted),
-          title: Text('Yüksek kalite ses'),
-          subtitle: Text(p.onlineVoice
-              ? 'Açık — internetle stüdyo kalitesi'
-              : 'Kapalı — tamamen offline ses'),
-          value: p.onlineVoice,
-          onChanged: (v) {
-            p.setOnlineVoice(v);
-            ref.read(ttsProvider).onlineVoice = v;
-          },
-        ),
-        ListTile(
           leading: Icon(Icons.music_note,
               color: AppTheme.textMuted),
           title: Text('Ortam sesi (odak)'),
@@ -291,9 +269,9 @@ class ProfileScreen extends ConsumerWidget {
                   'düzenlenmiştir.'),
               SizedBox(height: 12),
               Text(
-                  'Ses motoru: Pocket TTS (MIT) + sherpa-onnx '
-                  '(Apache-2.0). Yazı tipi: Nunito (SIL OFL 1.1). '
-                  'İkonlar: Material Icons (Apache-2.0).'),
+                  'Kelime ve cümle ses kayıtları veri kümesinin '
+                  'parçasıdır (CC BY 4.0). Yazı tipi: Nunito (SIL OFL '
+                  '1.1). İkonlar: Material Icons (Apache-2.0).'),
             ],
           ),
         ),
@@ -308,83 +286,6 @@ class ProfileScreen extends ConsumerWidget {
           ]),
         ),
       ]),
-    );
-  }
-
-  /// Voice picker: gender x age grid with live preview.
-  void _pickVoice(BuildContext context, WidgetRef ref) {
-    final p = ref.read(progressProvider);
-    final tts = ref.read(ttsProvider);
-    String gender = p.voiceGender;
-    String age = p.voiceAge;
-    showDialog(
-      context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setD) {
-          void apply({String? g, String? a}) {
-            if (g != null) gender = g;
-            if (a != null) age = a;
-            tts.setVoice(gender: gender, age: age);
-            setD(() {});
-          }
-
-          return SimpleDialog(
-            title: const Text('Seslendirmen'),
-            children: [
-              Padding(
-                padding: const EdgeInsets.symmetric(
-                    horizontal: 24, vertical: 4),
-                child: SegmentedButton<String>(
-                  segments: [
-                    for (final g in TtsService.genders)
-                      ButtonSegment(
-                          value: g,
-                          label:
-                              Text(TtsService.genderLabels[g]!),
-                          icon: Icon(g == 'f'
-                              ? Icons.female
-                              : Icons.male)),
-                  ],
-                  selected: {gender},
-                  onSelectionChanged: (s) =>
-                      apply(g: s.first),
-                ),
-              ),
-              for (final a in TtsService.ages)
-                ListTile(
-                  leading: Icon(
-                    a == 'child'
-                        ? Icons.child_care
-                        : a == 'young'
-                            ? Icons.face
-                            : a == 'adult'
-                                ? Icons.person
-                                : Icons.elderly,
-                    color: age == a
-                        ? AppTheme.green
-                        : AppTheme.textMuted,
-                  ),
-                  title: Text(TtsService.ageLabels[a]!),
-                  trailing: IconButton(
-                    icon: const Icon(
-                        Icons.play_circle_outline,
-                        color: AppTheme.blue),
-                    onPressed: () {
-                      apply(a: a);
-                      tts.speak(
-                          'Hello! Let\'s learn English together.');
-                    },
-                  ),
-                  selected: age == a,
-                  onTap: () {
-                    p.setVoice(gender: gender, age: a);
-                    Navigator.of(ctx).pop();
-                  },
-                ),
-            ],
-          );
-        },
-      ),
     );
   }
 
