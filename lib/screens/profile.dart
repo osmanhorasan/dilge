@@ -88,6 +88,13 @@ class ProfileScreen extends ConsumerWidget {
                       style: TextStyle(fontWeight: FontWeight.bold)),
                   const SizedBox(height: 12),
                   SizedBox(height: 140, child: _XpChart(p: p)),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Bu hafta ${p.weekXp} puan • '
+                    '${p.xpSeries(days: 7).where((e) => e.$2 > 0).length}/7 aktif gün',
+                    style:
+                        TextStyle(color: AppTheme.textMuted, fontSize: 12),
+                  ),
                 ]),
           ),
         ),

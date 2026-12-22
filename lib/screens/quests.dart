@@ -55,6 +55,7 @@ class QuestsScreen extends ConsumerWidget {
         _themeShopRow(p),
         const SizedBox(height: 16),
         const SectionTitle('Haftalık Lig'),
+        if (p.friends.isNotEmpty) _duels(p),
         _league(p),
         const SizedBox(height: 16),
         const SectionTitle('Başarımlar'),
@@ -277,6 +278,63 @@ class QuestsScreen extends ConsumerWidget {
           ),
         ]),
       ),
+    );
+  }
+
+  /// Friend head-to-head: who's ahead this week + how to refresh.
+  Widget _duels(dynamic p) {
+    final duels = p.friendDuels();
+    return Card(
+      child: Column(children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+          child: Row(children: [
+            Icon(Icons.handshake_outlined,
+                size: 16, color: AppTheme.textMuted),
+            const SizedBox(width: 6),
+            Expanded(
+              child: Text('Arkadaş Meydan Okuması',
+                  style: TextStyle(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.textMuted)),
+            ),
+          ]),
+        ),
+        for (final (name, fxp, diff) in duels)
+          ListTile(
+            dense: true,
+            leading: Icon(
+                diff >= 0 ? Icons.emoji_events : Icons.trending_down,
+                color: diff >= 0 ? AppTheme.gold : AppTheme.red,
+                size: 20),
+            title: Text(name,
+                style: const TextStyle(fontWeight: FontWeight.w600)),
+            subtitle: Text('Onlar: $fxp puan',
+                style: TextStyle(
+                    fontSize: 11, color: AppTheme.textMuted)),
+            trailing: Text(
+              diff == 0
+                  ? 'Berabere'
+                  : diff > 0
+                      ? '+$diff öndesin'
+                      : '${diff.abs()} geridesin',
+              style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: diff >= 0 ? AppTheme.green : AppTheme.red),
+            ),
+          ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+          child: Text(
+            'Puanlar arkadaşının paylaştığı son kod anlık görüntüsü — '
+            'güncel kodu Profil → Arkadaş kodundan tekrar ekle.',
+            style:
+                TextStyle(fontSize: 10, color: AppTheme.textMuted),
+          ),
+        ),
+      ]),
     );
   }
 

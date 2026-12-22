@@ -25,6 +25,15 @@ class NotificationService {
   final _plugin = FlutterLocalNotificationsPlugin();
   bool _ready = false;
 
+  /// Word id carried by a tapped notification; consumed by the shell.
+  String? pendingWordId;
+
+  void _onResponse(NotificationResponse res) {
+    if (res.payload != null && res.payload!.isNotEmpty) {
+      pendingWordId = res.payload;
+    }
+  }
+
   bool get _isAndroid =>
       !kIsWeb && defaultTargetPlatform == TargetPlatform.android;
   bool get _supported =>
@@ -43,6 +52,7 @@ class NotificationService {
     await _plugin.initialize(
       settings: const InitializationSettings(android: android, iOS: ios),
       onDidReceiveBackgroundNotificationResponse: _onBgNotifResponse,
+      onDidReceiveNotificationResponse: _onResponse,
     );
     if (_isAndroid) {
       await _plugin

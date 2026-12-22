@@ -18,6 +18,7 @@ class OnboardingScreen extends ConsumerStatefulWidget {
 class _OnboardingState extends ConsumerState<OnboardingScreen> {
   int _page = 0;
   int _goal = 50;
+  String _age = 'adult'; // 'child' | 'teen' | 'adult' | 'senior'
   bool _british = false;
   String _ambience = '';
   bool _notif = true;
@@ -25,6 +26,11 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
   void _finish() async {
     final p = ref.read(progressProvider);
     p.setDailyGoal(_goal);
+    p.setAgeGroup(_age);
+    // younger learners get larger text by default
+    if ((_age == 'child' || _age == 'teen') && p.fontScale < 1.15) {
+      p.setFontScale(1.15);
+    }
     p.setAmbience(_ambience);
     p.setNotif(_notif);
     p.setOnboarded();
@@ -54,8 +60,9 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
           child: switch (_page) {
             0 => _welcome(),
             1 => _pickGoal(),
-            2 => _pickAccent(),
-            3 => _pickAmbience(),
+            2 => _pickAge(),
+            3 => _pickAccent(),
+            4 => _pickAmbience(),
             _ => _pickNotif(),
           },
         ),
@@ -111,6 +118,24 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
         onNext: () => setState(() => _page = 2),
       );
 
+  Widget _pickAge() => _step(
+        title: 'Kaç yaşındasın?',
+        child: Column(children: [
+          _choice('Çocuk (12 ve altı)', _age == 'child',
+              () => setState(() => _age = 'child')),
+          const SizedBox(height: 10),
+          _choice('Genç (13-17)', _age == 'teen',
+              () => setState(() => _age = 'teen')),
+          const SizedBox(height: 10),
+          _choice('Yetişkin (18-64)', _age == 'adult',
+              () => setState(() => _age = 'adult')),
+          const SizedBox(height: 10),
+          _choice('Yaşlı (65+)', _age == 'senior',
+              () => setState(() => _age = 'senior')),
+        ]),
+        onNext: () => setState(() => _page = 3),
+      );
+
   Widget _pickAccent() => _step(
         title: 'Hangi aksanı tercih edersin?',
         child: Column(children: [
@@ -120,7 +145,7 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
           _choice('İngiliz İngilizcesi (UK)', _british,
               () => setState(() => _british = true)),
         ]),
-        onNext: () => setState(() => _page = 3),
+        onNext: () => setState(() => _page = 4),
       );
 
   Widget _pickAmbience() => _step(
@@ -145,7 +170,7 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
           ]),
         ]),
         onNext: () {
-          setState(() => _page = 4);
+          setState(() => _page = 5);
         },
       );
 

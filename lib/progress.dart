@@ -136,6 +136,7 @@ class ProgressStore extends ChangeNotifier {
   static const _kGoal = 'dailyGoalV';
   static const _kNotes = 'notes';
   static const _kFontScale = 'fontScale';
+  static const _kAgeGroup = 'ageGroup';
   static const _kFriends = 'friends';
   static const _kVoiceId = 'voiceId';
 
@@ -170,6 +171,7 @@ class ProgressStore extends ChangeNotifier {
   final Map<String, String> notes = {};
   final List<String> friends = []; // "name|weeklyXp" paylaşım kodları
   double fontScale = 1.0;
+  String ageGroup = 'adult'; // 'child' | 'teen' | 'adult' | 'senior'
   String lastDay = '';
   String dailyXpDay = '';
 
@@ -203,6 +205,12 @@ class ProgressStore extends ChangeNotifier {
   void setFontScale(double v) {
     fontScale = v;
     _p.setDouble(_kFontScale, v);
+    notifyListeners();
+  }
+
+  void setAgeGroup(String v) {
+    ageGroup = v;
+    _p.setString(_kAgeGroup, v);
     notifyListeners();
   }
 
@@ -268,6 +276,7 @@ class ProgressStore extends ChangeNotifier {
     dailyGoal = _p.getInt(_kGoal) ?? 50;
     questsDay = _p.getString(_kQuestsDay) ?? '';
     fontScale = _p.getDouble(_kFontScale) ?? 1.0;
+    ageGroup = _p.getString(_kAgeGroup) ?? 'adult';
     voiceId = _p.getInt(_kVoiceId) ?? 0;
     friends.addAll(_p.getStringList(_kFriends) ?? const []);
     final nt = _p.getString(_kNotes);
@@ -299,6 +308,10 @@ class ProgressStore extends ChangeNotifier {
   }
 
   String _today() => DateTime.now().toIso8601String().substring(0, 10);
+  String get today => _today();
+  bool get streakAtRisk => streak > 0 && lastDay != today;
+  double get dailyGoalPct =>
+      dailyGoal <= 0 ? 0 : (dailyXp / dailyGoal).clamp(0.0, 1.0);
 
   void _rollDay() {
     final today = _today();
@@ -706,6 +719,18 @@ class ProgressStore extends ChangeNotifier {
     }
     rows.sort((a, b) => b.$2.compareTo(a.$2));
     return rows;
+  }
+
+  /// Head-to-head vs each friend: (name, theirXp, diff = mine - theirs).
+  List<(String, int, int)> friendDuels() {
+    final out = <(String, int, int)>[];
+    for (final f in friends) {
+      final parts = f.split('|');
+      final fxp = int.tryParse(parts.length > 1 ? parts[1] : '') ?? 0;
+      out.add((parts.first, fxp, weekXp - fxp));
+    }
+    out.sort((a, b) => b.$3.compareTo(a.$3)); // closest rivals first
+    return out;
   }
 
   int _isoWeek() {

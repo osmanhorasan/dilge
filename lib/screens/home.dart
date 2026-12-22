@@ -117,12 +117,84 @@ class HomeScreen extends ConsumerWidget {
                 ),
               ),
             ),
+          if (progress.streakAtRisk)
+            SliverToBoxAdapter(child: _streakCard(context, progress)),
           for (var w = 0; w < ds.cefr.length; w++) ...[
             _worldHeader(ds, w, progress),
             _worldPath(ds, w, progress),
           ],
           const SliverToBoxAdapter(child: SizedBox(height: 80)),
         ],
+      ),
+    );
+  }
+
+  /// Streak-at-risk banner: series is alive but today isn't done yet.
+  Widget _streakCard(BuildContext context, ProgressStore p) {
+    return Card(
+      margin: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+      color: AppTheme.orange.withValues(alpha: 0.12),
+      child: ListTile(
+        leading: Icon(Icons.local_fire_department,
+            color: AppTheme.orange, size: 32),
+        title: Text('Serin ${p.streak} günde!',
+            style: const TextStyle(fontWeight: FontWeight.w800)),
+        subtitle: Text(p.streakFreezes > 0
+            ? 'Bugün dersini tamamla — ${p.streakFreezes} dondurma yedeğin var'
+            : 'Bugün dersini tamamla, serin devam etsin'),
+        trailing: TextButton(
+          onPressed: () => _freezeSheet(context, p),
+          child: const Text('Seri Dondur'),
+        ),
+      ),
+    );
+  }
+
+  void _freezeSheet(BuildContext context, ProgressStore p) {
+    showModalBottomSheet(
+      context: context,
+      builder: (ctx) => SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 20),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Container(
+              width: 40,
+              height: 4,
+              decoration: BoxDecoration(
+                color: AppTheme.border,
+                borderRadius: BorderRadius.circular(2),
+              ),
+            ),
+            const SizedBox(height: 16),
+            Text('Seri Dondurma',
+                style:
+                    TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
+            const SizedBox(height: 8),
+            Text(
+              'Dondurma, bir gün ders yapamadığında serini korur. '
+              'Ders tamamladığında otomatik kullanılır.\n\n'
+              'Sende ${p.streakFreezes} adet var. Yeni dondurma: ${ProgressStore.freezePrice} puan',
+              textAlign: TextAlign.center,
+              style: TextStyle(color: AppTheme.textMuted, fontSize: 13),
+            ),
+            const SizedBox(height: 16),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton.icon(
+                icon: const Icon(Icons.ac_unit),
+                label: Text('Dondurma Al — ${ProgressStore.freezePrice} puan'),
+                onPressed: p.gems >= ProgressStore.freezePrice
+                    ? () {
+                        if (p.buyStreakFreeze()) {
+                          Navigator.pop(ctx);
+                        }
+                      }
+                    : null,
+              ),
+            ),
+            const SizedBox(height: 8),
+          ]),
+        ),
       ),
     );
   }
@@ -214,15 +286,53 @@ class HomeScreen extends ConsumerWidget {
     final nextIdx = levels.indexWhere(
         (l) => !(progress.levels[l.index]?.completed ?? false));
     const offsets = [0.0, -0.35, -0.5, -0.35, 0.0, 0.35, 0.5, 0.35];
+
+    // Group levels into chapters of 5 with a small section divider —
+    // the Duolingo-style "path sections" feel.
+    // (level, levelOrdinal) for nodes; (null, chapterNo) for headers.
+    final items = <(LevelInfo?, int)>[];
+    var ord = 0;
+    for (var g = 0, i = 0; i < levels.length; g++, i += 5) {
+      if (g > 0) items.add((null, g));
+      for (var j = i; j < i + 5 && j < levels.length; j++) {
+        items.add((levels[j], ord++));
+      }
+    }
+
     return SliverList(
       delegate: SliverChildBuilderDelegate(
         (context, i) {
-          final level = levels[i];
+          final (level, tag) = items[i];
+          if (level == null) {
+            return Padding(
+              padding: const EdgeInsets.fromLTRB(16, 14, 16, 2),
+              child: Row(children: [
+                Container(
+                  width: 8,
+                  height: 8,
+                  decoration: BoxDecoration(
+                      color: worldColors[
+                              cefrIndex % worldColors.length]
+                          .withValues(alpha: 0.6),
+                      shape: BoxShape.circle),
+                ),
+                const SizedBox(width: 8),
+                Text('Bölüm ${tag + 1}',
+                    style: TextStyle(
+                        color: AppTheme.textMuted,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
+                        letterSpacing: 0.6)),
+              ]),
+            );
+          }
+          final i2 = tag;
           final state = progress.levels[level.index];
           final unlocked = progress.isLevelUnlocked(level.index);
-          final isNext = unlocked && i == nextIdx;
+          final isNext = unlocked && i2 == nextIdx;
           return Align(
-            alignment: Alignment(offsets[i % offsets.length], 0),
+            alignment:
+                Alignment(offsets[i2 % offsets.length], 0),
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 8),
               child: _LevelNode(
@@ -239,7 +349,7 @@ class HomeScreen extends ConsumerWidget {
             ),
           );
         },
-        childCount: levels.length,
+        childCount: items.length,
       ),
     );
   }

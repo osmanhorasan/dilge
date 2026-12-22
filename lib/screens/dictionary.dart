@@ -23,6 +23,40 @@ final _stageColors = [
 ];
 const _stageLabels = ['Yeni', 'Tohum', 'Filiz', 'Ustalaşmış'];
 
+/// Folds Turkish diacritics so 's' matches 'ş', 'i' matches 'ı'...
+String _fold(String s) {
+  const m = {
+    'ş': 's', 'ğ': 'g', 'ı': 'i', 'ö': 'o', 'ü': 'u', 'ç': 'c',
+    'Ş': 's', 'Ğ': 'g', 'Ö': 'o', 'Ü': 'u', 'Ç': 'c', 'İ': 'i',
+  };
+  final b = StringBuffer();
+  for (final ch in s.toLowerCase().split('')) {
+    b.write(m[ch] ?? ch);
+  }
+  return b.toString();
+}
+
+/// True if strings differ by at most [max] edits (early-exit DP).
+bool _lev(String a, String b, int max) {
+  if ((a.length - b.length).abs() > max) return false;
+  var prev = List.generate(b.length + 1, (i) => i);
+  for (var i = 1; i <= a.length; i++) {
+    var cur = List.filled(b.length + 1, 0)..[0] = i;
+    var rowMin = cur[0];
+    for (var j = 1; j <= b.length; j++) {
+      cur[j] = [
+        prev[j] + 1,
+        cur[j - 1] + 1,
+        prev[j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1),
+      ].reduce((x, y) => x < y ? x : y);
+      if (cur[j] < rowMin) rowMin = cur[j];
+    }
+    if (rowMin > max) return false;
+    prev = cur;
+  }
+  return prev[b.length] <= max;
+}
+
 class DictionaryScreen extends ConsumerStatefulWidget {
   const DictionaryScreen({super.key});
 
@@ -41,13 +75,18 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
   Widget build(BuildContext context) {
     final ds = ref.watch(datasetReadyProvider).value!;
     final progress = ref.watch(progressProvider);
-    final q = _query.toLowerCase();
+    final q = _fold(_query.trim());
 
     final filtered = ds.words.where((w) {
-      if (q.isNotEmpty &&
-          !w.word.toLowerCase().contains(q) &&
-          !w.zh.toLowerCase().contains(q)) {
-        return false;
+      if (q.isNotEmpty) {
+        final wf = _fold(w.word);
+        final zf = _fold(w.zh);
+        final hit = wf.contains(q) ||
+            zf.contains(q) ||
+            // typo tolerance: 1 edit on 4+ char queries
+            (q.length >= 4 &&
+                (_lev(q, wf, 1) || (zf.length <= 20 && _lev(q, zf, 1))));
+        if (!hit) return false;
       }
       if (_cefrFilter != null && w.cefrIndex != _cefrFilter) return false;
       if (_topicFilter != null && w.topicIndex != _topicFilter) return false;

@@ -6,6 +6,7 @@ import 'lesson.dart';
 import 'reading.dart';
 import 'shadowing.dart';
 import 'time_attack.dart';
+import 'word_speaking.dart';
 
 /// Practice hub: review, training, mistakes, listening, daily
 /// challenge, time attack — all non-map game modes.
@@ -18,7 +19,8 @@ class ReviewScreen extends ConsumerWidget {
       bool mistakes = false,
       bool listening = false,
       bool boss = false,
-      bool challenge = false}) async {
+      bool challenge = false,
+      bool mixed = false}) async {
     final ds = ref.read(datasetReadyProvider).value!;
     final progress = ref.read(progressProvider);
 
@@ -52,6 +54,26 @@ class ReviewScreen extends ConsumerWidget {
               : challenge
                   ? 'Günlük Meydan'
                   : 'Antrenman';
+    } else if (mixed) {
+      // SRS-due first, then weak (stage<=1) and random seen words
+      final dueIds = progress.srs.entries
+          .where((e) => e.value.isDue)
+          .map((e) => e.key)
+          .toList();
+      final weakIds = progress.srs.entries
+          .where((e) => e.value.seen && e.value.stage <= 1)
+          .map((e) => e.key)
+          .toList()
+        ..shuffle();
+      final seenIds = progress.srs.keys.toList()..shuffle();
+      ids = <String>{
+        ...dueIds,
+        ...weakIds.take(8),
+        ...seenIds.take(8),
+      }.toList()
+        ..shuffle();
+      ids = ids.take(15).toList();
+      title = 'Karma Tekrar';
     } else {
       ids = progress.srs.entries
           .where((e) => e.value.isDue)
@@ -106,6 +128,15 @@ class ReviewScreen extends ConsumerWidget {
           badge: due > 0 ? '$due' : null,
           enabled: due > 0,
           onTap: () => _start(context, ref),
+        ),
+        _modeCard(
+          context,
+          icon: Icons.shuffle,
+          color: AppTheme.blue,
+          title: 'Karma Tekrar',
+          subtitle: 'Sırası gelen + zayıf + rastgele karışık',
+          enabled: progress.learnedCount >= 5,
+          onTap: () => _start(context, ref, mixed: true),
         ),
         _modeCard(
           context,
@@ -178,6 +209,16 @@ class ReviewScreen extends ConsumerWidget {
           enabled: progress.learnedCount >= 3,
           onTap: () => Navigator.of(context).push(MaterialPageRoute(
               builder: (_) => const ShadowingScreen())),
+        ),
+        _modeCard(
+          context,
+          icon: Icons.mic,
+          color: AppTheme.green,
+          title: 'Sesli Telaffuz',
+          subtitle: 'Kelimeyi dinle, aynısını söyle — STT doğrular',
+          enabled: progress.learnedCount >= 5,
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(
+              builder: (_) => const WordSpeakingScreen())),
         ),
         _modeCard(
           context,

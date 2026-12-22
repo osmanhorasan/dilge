@@ -121,6 +121,22 @@ class _AppShellState extends ConsumerState<AppShell> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _checkNotifWord());
+  }
+
+  /// A tapped word-drop notification lands here: open its detail + speak.
+  Future<void> _checkNotifWord() async {
+    final n = ref.read(notificationProvider);
+    final id = n.pendingWordId;
+    if (id == null) return;
+    n.pendingWordId = null;
+    final ds = ref.read(datasetReadyProvider).value;
+    if (ds == null) return;
+    final e = await ds.entryById(id);
+    if (e == null || !mounted) return;
+    Navigator.of(context).push(MaterialPageRoute(
+        builder: (_) => WordDetailScreen(entry: e)));
+    ref.read(ttsProvider).speakWord(e);
   }
 
   @override

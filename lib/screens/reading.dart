@@ -19,6 +19,7 @@ class _ReadingState extends ConsumerState<ReadingScreen> {
   List<WordEntry> _words = [];
   bool _loading = true;
   final Set<int> _revealed = {};
+  Map<String, WordSummary> _wordMap = {};
 
   @override
   void initState() {
@@ -36,6 +37,7 @@ class _ReadingState extends ConsumerState<ReadingScreen> {
     final entries =
         await ds.entriesByIds(summaries.map((s) => s.id).take(30));
     _words = entries.where((w) => w.ex.isNotEmpty).take(6).toList();
+    _wordMap = {for (final w in ds.words) w.word.toLowerCase(): w};
     if (mounted) setState(() => _loading = false);
   }
 
@@ -96,6 +98,43 @@ class _ReadingState extends ConsumerState<ReadingScreen> {
     );
   }
 
+  /// Sentence with each known word tappable → word detail.
+  Widget _sentenceText(String en) {
+    final parts = en.split(' ');
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
+      children: [
+        for (final p in parts)
+          Builder(builder: (_) {
+            final clean = p
+                .replaceAll(RegExp(r"[^\w'’-]"), '')
+                .toLowerCase();
+            final hit = _wordMap[clean];
+            final text = Text('$p ',
+                style: TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.w600,
+                    color: hit != null
+                        ? AppTheme.blue
+                        : AppTheme.textPrimary));
+            if (hit == null) return text;
+            return GestureDetector(
+              onTap: () => _openWord(hit),
+              child: text,
+            );
+          }),
+      ],
+    );
+  }
+
+  Future<void> _openWord(WordSummary s) async {
+    final ds = ref.read(datasetReadyProvider).value!;
+    final e = await ds.entryById(s.id);
+    if (e == null || !mounted) return;
+    Navigator.of(context).push(
+        MaterialPageRoute(builder: (_) => WordDetailScreen(entry: e)));
+  }
+
   Widget _sentenceCard(int i, WordEntry w, dynamic tts) {
     final ex = w.ex.first;
     final revealed = _revealed.contains(i);
@@ -112,9 +151,7 @@ class _ReadingState extends ConsumerState<ReadingScreen> {
               child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(ex.en,
-                        style: const TextStyle(
-                            fontSize: 17, fontWeight: FontWeight.w600)),
+                    _sentenceText(ex.en),
                     if (revealed) ...[
                       const SizedBox(height: 6),
                       Text(ex.zh,
