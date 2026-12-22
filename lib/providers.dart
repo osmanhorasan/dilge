@@ -19,7 +19,10 @@ final progressProvider = ChangeNotifierProvider<ProgressStore>((ref) {
 });
 
 final progressReadyProvider = FutureProvider<ProgressStore>((ref) async {
-  final p = ref.watch(progressProvider);
+  // .notifier: take the instance without subscribing to its
+  // notifications — otherwise every settings change would re-run
+  // this future, flash the loading screen and reset the nav tab.
+  final p = ref.watch(progressProvider.notifier);
   await p.load();
   return p;
 });
