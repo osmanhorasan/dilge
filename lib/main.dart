@@ -11,17 +11,17 @@ import 'screens/profile.dart';
 import 'screens/onboarding.dart';
 
 void main() {
-  runApp(const ProviderScope(child: BilgeApp()));
+  runApp(const ProviderScope(child: DilgeApp()));
 }
 
-class BilgeApp extends ConsumerWidget {
-  const BilgeApp({super.key});
+class DilgeApp extends ConsumerWidget {
+  const DilgeApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final p = ref.watch(progressProvider);
     return MaterialApp(
-      title: 'Bilge',
+      title: 'Dilge',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.themeFor(p.themeId, p.lightMode),
       builder: (ctx, child) => MediaQuery(
@@ -60,7 +60,7 @@ class Bootstrap extends ConsumerWidget {
               ).animate(onPlay: (c) => c.repeat(reverse: true))
                   .scaleXY(begin: 1.0, end: 1.08, duration: 900.ms),
               const SizedBox(height: 16),
-              Text('Bilge',
+              Text('Dilge',
                   style: TextStyle(
                       fontSize: 30,
                       fontWeight: FontWeight.w900,

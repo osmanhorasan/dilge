@@ -1,4 +1,4 @@
-// Data models matching the Bilge dataset schema.
+// Data models matching the Dilge dataset schema.
 
 class Sense {
   final String pos; // n., v., adj. ...

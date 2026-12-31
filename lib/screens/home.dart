@@ -63,7 +63,7 @@ class HomeScreen extends ConsumerWidget {
               ).animate(onPlay: (c) => c.repeat(reverse: true))
                   .scaleXY(begin: 1, end: 1.06, duration: 1600.ms),
               const SizedBox(width: 8),
-              Text('Bilge',
+              Text('Dilge',
                   style: TextStyle(fontWeight: FontWeight.w800)),
             ]),
             actions: [

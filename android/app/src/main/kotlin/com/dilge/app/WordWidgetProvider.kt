@@ -1,4 +1,4 @@
-package com.wordatlas.word_atlas
+package com.dilge.app
 
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
@@ -19,7 +19,7 @@ class WordWidgetProvider : HomeWidgetProvider() {
             val views = RemoteViews(context.packageName, R.layout.widget_word)
             views.setTextViewText(
                 R.id.widget_word,
-                widgetData.getString("word", "Bilge")
+                widgetData.getString("word", "Dilge")
             )
             views.setTextViewText(
                 R.id.widget_stats,

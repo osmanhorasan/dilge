@@ -1,6 +1,6 @@
 # Üçüncü Taraf İçerikler ve Lisanslar
 
-Bilge aşağıdaki üçüncü taraf içerikleri kullanır. Kaynak kod MIT lisansı
+Dilge aşağıdaki üçüncü taraf içerikleri kullanır. Kaynak kod MIT lisansı
 ile yayımlanır (bkz. `LICENSE`); içerikler kendi lisanslarına tabidir.
 
 ## Veri Kümesi — CC BY 4.0

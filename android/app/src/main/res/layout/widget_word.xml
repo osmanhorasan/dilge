@@ -12,7 +12,7 @@
         android:id="@+id/widget_word"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Bilge"
+        android:text="Dilge"
         android:textColor="#F3F7FA"
         android:textSize="18sp"
         android:textStyle="bold"

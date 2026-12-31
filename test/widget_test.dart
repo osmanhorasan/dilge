@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:bilge/quiz.dart';
-import 'package:bilge/models.dart';
+import 'package:dilge/quiz.dart';
+import 'package:dilge/models.dart';
 
 void main() {
   test('checkTyped normalizes input', () {

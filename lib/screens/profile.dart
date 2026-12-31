@@ -266,7 +266,7 @@ class ProfileScreen extends ConsumerWidget {
           subtitle: Text('Veri kümesi: CC BY 4.0'),
           onTap: () => showAboutDialog(
             context: context,
-            applicationName: 'Bilge',
+            applicationName: 'Dilge',
             applicationVersion: '1.0.0',
             children: const [
               Text('Kelime veri kümesi, illüstrasyonlar ve ses '
@@ -288,7 +288,7 @@ class ProfileScreen extends ConsumerWidget {
               color: AppTheme.textMuted),
           title: Text('Açık kaynak lisansları'),
           onTap: () => showLicensePage(
-              context: context, applicationName: 'Bilge'),
+              context: context, applicationName: 'Dilge'),
         ),
           ]),
         ),
@@ -364,9 +364,9 @@ class ProfileScreen extends ConsumerWidget {
     await SharePlus.instance.share(ShareParams(
       files: [
         XFile.fromData(utf8.encode(json),
-            mimeType: 'application/json', name: 'bilge-yedek.json')
+            mimeType: 'application/json', name: 'dilge-yedek.json')
       ],
-      text: 'Bilge ilerleme yedeği',
+      text: 'Dilge ilerleme yedeği',
     ));
   }
 
@@ -411,9 +411,9 @@ class ProfileScreen extends ConsumerWidget {
               await SharePlus.instance.share(ShareParams(
                 files: [
                   XFile.fromData(bytes,
-                      mimeType: 'image/png', name: 'bilge-seri.png')
+                      mimeType: 'image/png', name: 'dilge-seri.png')
                 ],
-                text: '🔥 ${p.streak} gün seri #Bilge',
+                text: '🔥 ${p.streak} gün seri #Dilge',
               ));
             },
             child: const Text('Paylaş',
@@ -442,7 +442,7 @@ class ProfileScreen extends ConsumerWidget {
               errorBuilder: (_, _, _) =>
                   const Icon(Icons.public, size: 64)),
           const SizedBox(height: 10),
-          const Text('Bilge',
+          const Text('Dilge',
               style: TextStyle(
                   color: Colors.white,
                   fontSize: 20,
@@ -462,11 +462,11 @@ class ProfileScreen extends ConsumerWidget {
         ]),
       );
 
-  /// Friend codes: `BG1F:name:weeklyXp` — backend-free league.
+  /// Friend codes: `DG1F:name:weeklyXp` — backend-free league.
   Future<void> _friendDialog(
       BuildContext context, ProgressStore p) async {
     final ctrl = TextEditingController();
-    final myCode = 'BG1F:Ben:${p.weekXp}';
+    final myCode = 'DG1F:Ben:${p.weekXp}';
     await showDialog(
       context: context,
       builder: (ctx) => AlertDialog(
@@ -479,21 +479,21 @@ class ProfileScreen extends ConsumerWidget {
             controller: ctrl,
             decoration: const InputDecoration(
                 labelText: 'Arkadaşının kodu',
-                hintText: 'BG1F:İsim:123'),
+                hintText: 'DG1F:İsim:123'),
           ),
         ]),
         actions: [
           TextButton(
               onPressed: () async {
                 await SharePlus.instance.share(
-                    ShareParams(text: 'Bilge arkadaş kodum: $myCode'));
+                    ShareParams(text: 'Dilge arkadaş kodum: $myCode'));
               },
               child: const Text('Kodumu paylaş')),
           FilledButton(
               onPressed: () {
                 final parts = ctrl.text.trim().split(':');
                 if (parts.length == 3 &&
-                    parts[0] == 'BG1F' &&
+                    parts[0] == 'DG1F' &&
                     int.tryParse(parts[2]) != null) {
                   p.addFriend(parts[1], int.parse(parts[2]));
                   Navigator.of(ctx).pop();
@@ -539,7 +539,7 @@ class ProfileScreen extends ConsumerWidget {
                   ? null
                   : () async {
                       await SharePlus.instance.share(ShareParams(
-                          text: 'Bilge destem: $myCode'));
+                          text: 'Dilge destem: $myCode'));
                     },
               child: const Text('Kodumu paylaş')),
           FilledButton(

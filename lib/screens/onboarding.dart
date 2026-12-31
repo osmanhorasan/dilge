@@ -81,7 +81,7 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
                   Icon(Icons.public, size: 140)),
         ).animate().fadeIn().scaleXY(begin: 0.9, end: 1),
         const SizedBox(height: 24),
-        Text('Bilge\'ye hoş geldin',
+        Text('Dilge\'ye hoş geldin',
             style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
         const SizedBox(height: 10),
         Text(

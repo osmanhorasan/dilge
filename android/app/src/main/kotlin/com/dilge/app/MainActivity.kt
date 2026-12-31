@@ -1,4 +1,4 @@
-package com.wordatlas.word_atlas
+package com.dilge.app
 
 import android.content.Intent
 import android.net.Uri

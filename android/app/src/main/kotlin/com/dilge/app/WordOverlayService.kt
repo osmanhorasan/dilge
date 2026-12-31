@@ -1,4 +1,4 @@
-package com.wordatlas.word_atlas
+package com.dilge.app
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -44,7 +44,7 @@ class WordOverlayService : Service() {
         startForeground(
             9,
             NotificationCompat.Builder(this, "overlay")
-                .setContentTitle("Bilge — kelime gösterimi aktif")
+                .setContentTitle("Dilge — kelime gösterimi aktif")
                 .setSmallIcon(R.mipmap.ic_launcher)
                 .build()
         )

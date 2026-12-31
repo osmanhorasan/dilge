@@ -360,7 +360,7 @@ class _WordDetailScreenState extends ConsumerState<WordDetailScreen> {
       files: [
         XFile.fromData(bytes, mimeType: 'image/png', name: '${w.id}.png')
       ],
-      text: '${w.w} — ${w.firstMeaning} #Bilge',
+      text: '${w.w} — ${w.firstMeaning} #Dilge',
     ));
   }
 

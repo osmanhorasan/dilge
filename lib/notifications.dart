@@ -14,7 +14,7 @@ import 'progress.dart';
 /// 'Biliyorum' grades the word as correct without opening the app.
 @pragma('vm:entry-point')
 Future<void> _onBgNotifResponse(NotificationResponse res) async {
-  if (res.actionId == 'bilge_know' &&
+  if (res.actionId == 'dilge_know' &&
       res.payload != null &&
       res.payload!.isNotEmpty) {
     await ProgressStore.applyBackgroundGrade(res.payload!, true);
@@ -73,7 +73,7 @@ class NotificationService {
     if (now.isAfter(at)) at = at.add(const Duration(days: 1));
     await _plugin.zonedSchedule(
       id: 100,
-      title: 'Bilge',
+      title: 'Dilge',
       body: p.dailyXp >= p.dailyGoal
           ? 'Bugünkü hedef tamam! Seriyi koru: ${p.streak} gün'
           : 'Günlük hedefin ${p.dailyXp}/${p.dailyGoal} XP — 5 dakikalık bir ders seni bekliyor.',
@@ -139,9 +139,9 @@ class NotificationService {
               importance: Importance.low,
               showWhen: false,
               actions: [
-                AndroidNotificationAction('bilge_know', 'Biliyorum ✓',
+                AndroidNotificationAction('dilge_know', 'Biliyorum ✓',
                     showsUserInterface: false),
-                AndroidNotificationAction('bilge_open', 'Aç',
+                AndroidNotificationAction('dilge_open', 'Aç',
                     showsUserInterface: true),
               ]),
           iOS: DarwinNotificationDetails(),
