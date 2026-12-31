@@ -20,7 +20,7 @@ Google Play package: `com.dilge.app` — **never change this after first Play up
 ## ⚠️ Play Store version code rule
 
 **Every upload consumes the versionCode forever, even if the release is never published.**
-Before each new AAB build for Play, bump `pubspec.yaml` `version: X.Y.Z+N` — the `+N` must be higher than any previously uploaded code. Uploaded so far: `1` (consumed, failed release), `2` (1.0.1+2).
+Before each new AAB build for Play, bump `pubspec.yaml` `version: X.Y.Z+N` — the `+N` must be higher than any previously uploaded code. Uploaded so far: `1` (consumed, failed release), `2` (1.0.1+2, overlay removal), `3` (1.0.1+3, exact-alarm removal).
 
 ## Release signing
 
@@ -35,6 +35,11 @@ Before each new AAB build for Play, bump `pubspec.yaml` `version: X.Y.Z+N` — t
 - Privacy policy hosted at https://osmanhorasan.github.io/dilge/ (GitHub Pages from `/docs`, source PRIVACY.md)
 - Icon is the green star-node + winding path (`assets/icon/icon.png`, PIL-generated; regenerate platform icons with `dart run flutter_launcher_icons` and splash with `dart run flutter_native_splash:create`). The old compass logo was dropped — too similar to another app's icon.
 - Declarations: ads=No, data safety=nothing collected, target audience 18+, IARC category "Diğer Tüm Uygulama Türleri" (Everyone), AI-generated content label = YES (illustrations are AI-generated)
+
+## Permissions — do NOT re-add without checking Play policy
+
+- **No exact alarms**: USE_EXACT_ALARM/SCHEDULE_EXACT_ALARM removed (Dec 2025) — Play only allows exact alarms for alarm-clock/calendar core-function apps. All notifications use `inexactAllowWhileIdle`, which is fine for reminders. Manifest has `tools:node="remove"` entries to strip plugin-merged copies.
+- **No foreground service / overlay** — see below.
 
 ## Architecture notes
 
