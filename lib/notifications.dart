@@ -1,6 +1,5 @@
 import 'dart:math';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:home_widget/home_widget.dart';
 import 'package:timezone/data/latest_all.dart' as tz;
@@ -149,28 +148,6 @@ class NotificationService {
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       );
     }
-  }
-
-  static const _overlayChannel = MethodChannel('bilge/overlay');
-
-  /// Lockscreen overlay service: push a word pool + start/stop service.
-  Future<void> syncOverlay(DatasetService ds, ProgressStore p) async {
-    if (!_isAndroid) return;
-    try {
-      if (!p.overlayOn) {
-        await _overlayChannel.invokeMethod('stop');
-        return;
-      }
-      final frontier = p.completedLevels.clamp(0, ds.levels.length - 1);
-      final words = ds
-          .levelWords(ds.levels[frontier])
-          .take(40)
-          .map((w) => '${w.word}|${w.zh}')
-          .toList();
-      await _overlayChannel
-          .invokeMethod('updateWords', {'words': words});
-      await _overlayChannel.invokeMethod('start');
-    } catch (_) {}
   }
 
   /// Android home-screen widget: streak / XP / due + a frontier word.

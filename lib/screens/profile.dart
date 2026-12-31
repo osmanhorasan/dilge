@@ -189,16 +189,6 @@ class ProfileScreen extends ConsumerWidget {
               : Sfx.ambienceNames[p.ambience] ?? ''),
           onTap: () => _pickAmbience(context, p, ref),
         ),
-        ListTile(
-          leading: Icon(Icons.lock_clock,
-              color: AppTheme.textMuted),
-          title: Text('Kilit ekranı kelimesi'),
-          subtitle: Text('Ekranı açtığında kelime göster (deneysel)'),
-          trailing: Switch(
-            value: p.overlayOn,
-            onChanged: (v) => _toggleOverlay(context, ref, v),
-          ),
-        ),
         const Divider(height: 1, indent: 16, endIndent: 16),
         ListTile(
           leading: Icon(Icons.upload_file,
@@ -334,27 +324,6 @@ class ProfileScreen extends ConsumerWidget {
         ),
       ),
     );
-  }
-
-  Future<void> _toggleOverlay(
-      BuildContext context, WidgetRef ref, bool v) async {
-    final p = ref.read(progressProvider);
-    p.setOverlayOn(v);
-    try {
-      final n = ref.read(notificationProvider);
-      final ds = ref.read(datasetReadyProvider).value!;
-      await n.syncOverlay(ds, p);
-      if (v && context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-            content: Text(
-                'İlk kullanımda "diğer uygulamalar üzerinde göster" izni istenir')));
-      }
-    } catch (_) {
-      if (context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-            content: Text('Bu özellik şu an sadece Android\'de')));
-      }
-    }
   }
 
   Future<void> _exportProgress(

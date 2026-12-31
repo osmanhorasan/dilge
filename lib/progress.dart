@@ -129,7 +129,6 @@ class ProgressStore extends ChangeNotifier {
   static const _kThemesOwned = 'themesOwned';
   static const _kLightMode = 'lightMode';
   static const _kOnboarded = 'onboarded';
-  static const _kOverlayOn = 'overlayOn';
   static const _kChallDay = 'challDay';
   static const _kChallBest = 'challBest';
   static const _kTimeBest = 'timeBest';
@@ -162,7 +161,6 @@ class ProgressStore extends ChangeNotifier {
   final Set<int> themesOwned = {0};
   bool lightMode = false;
   bool onboarded = false;
-  bool overlayOn = false;
   int voiceId = 0; // eski seçici (migrasyon için okunur)
   String challengeDay = '';
   int challengeBest = 0;
@@ -269,7 +267,6 @@ class ProgressStore extends ChangeNotifier {
         (_p.getStringList(_kThemesOwned) ?? const []).map(int.parse));
     lightMode = _p.getBool(_kLightMode) ?? false;
     onboarded = _p.getBool(_kOnboarded) ?? false;
-    overlayOn = _p.getBool(_kOverlayOn) ?? false;
     challengeDay = _p.getString(_kChallDay) ?? '';
     challengeBest = _p.getInt(_kChallBest) ?? 0;
     timeAttackBest = _p.getInt(_kTimeBest) ?? 0;
@@ -560,12 +557,6 @@ class ProgressStore extends ChangeNotifier {
   void setOnboarded() {
     onboarded = true;
     _p.setBool(_kOnboarded, true);
-    notifyListeners();
-  }
-
-  void setOverlayOn(bool v) {
-    overlayOn = v;
-    _p.setBool(_kOverlayOn, v);
     notifyListeners();
   }
 

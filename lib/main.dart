@@ -101,7 +101,6 @@ Future<void> _syncBackground(WidgetRef ref) async {
   await n.syncReminder(p);
   await n.syncWordDrops(ds, p);
   await n.syncWidget(ds, p);
-  await n.syncOverlay(ds, p);
   // ambient focus music (loops app-wide if enabled)
   if (p.ambience.isNotEmpty) {
     ref.read(sfxProvider).setAmbience(p.ambience);
